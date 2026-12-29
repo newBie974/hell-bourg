@@ -107,7 +107,10 @@ async function boot() {
   let wall = performance.now(), wAcc = 0, wFrames = 0, slow = 0, fast = 0, prLevel = -1;
   const setPR = (lv) => { prLevel = lv; renderer.setPixelRatio(lv < 0 ? PR_MAX : PR_STEPS[lv]); resize(); slow = fast = 0; };
   let images = -1;
+  // accueil sur telephone tenu a la verticale : le panneau couvre tout l'ecran, on ne calcule pas d'image derriere (defilement fluide, batterie)
+  const cache = matchMedia('(max-width:760px) and (orientation:portrait)'); let accueil = true, tirees = 0;
   function frame() {
+    if (accueil && cache.matches && tirees > 3) { clock.getDelta(); wall = performance.now(); requestAnimationFrame(frame); return; } tirees++;
     if (images >= 0 && (images < 4 || images === 30 || images === 300)) note('image ' + images); if (images >= 0) images++;
     const dt = Math.min(clock.getDelta(), 0.05); t += dt;
     const now = performance.now(), real = (now - wall) / 1000; wall = now;
@@ -166,7 +169,7 @@ async function boot() {
   $('howbtn').addEventListener('click', () => { const h = $('how'), v = h.hidden; h.hidden = !v; $('howbtn').setAttribute('aria-expanded', String(v)); });
   step('pret'); $('status').textContent = 'Prêt.'; $('bar').firstElementChild.style.width = '100%';
   const play = $('play'); play.disabled = false; play.textContent = 'Entrer dans le village';
-  const start = (libre = false) => { note('lancement'); images = 0; dispatchEvent(new Event('hb:jeu')); attract = false; ctx.freeCam = null; $('start').classList.add('gone'); $('hud').hidden = false; if (!input.touch && !libre) canvas.requestPointerLock?.()?.catch?.(() => {}); input.showTouch?.(true); mods.audio?.start?.(); };
+  const start = (libre = false) => { note('lancement'); images = 0; dispatchEvent(new Event('hb:jeu')); attract = false; accueil = false; ctx.freeCam = null; $('start').classList.add('gone'); $('hud').hidden = false; if (!input.touch && !libre) canvas.requestPointerLock?.()?.catch?.(() => {}); input.showTouch?.(true); mods.audio?.start?.(); };
   play.addEventListener('click', () => start());
   // mode exploration : survol libre, sans le chat ni la partie jeu (?vol ou ?vol=x,z,hauteur,cap,inclinaison)
   const voler = (pose) => { start(); mods.survol?.demarrer(pose); };
