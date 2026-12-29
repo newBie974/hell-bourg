@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0d1210">
+<title>Hell-Bourg — la balade du chat</title>
+<link rel="stylesheet" href="/src/ui/style.css">
+<script>if(/[?&](auto|vol|at)\b/.test(location.search))document.documentElement.classList.add('direct')</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud" hidden>
+  <div id="place"></div>
+  <div id="compass"><span id="needle">N</span></div>
+  <div id="found"></div>
+  <div id="toast"></div>
+  <div id="help">ZQSD&nbsp;: marcher · Maj&nbsp;: courir · Espace&nbsp;: sauter · C&nbsp;: s'asseoir · F&nbsp;: miauler · Molette&nbsp;: zoom · H&nbsp;: aide</div>
+</div>
+<div id="intro" role="status" aria-live="polite">
+  <svg class="cretes" viewBox="0 0 1600 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path class="c1" d="M0 330 L70 300 150 318 230 262 300 286 380 228 450 262 520 214 610 250 690 196 760 232 850 188 930 236 1010 204 1090 250 1180 210 1260 262 1340 232 1430 284 1510 256 1600 300 V600 H0Z"/>
+    <path class="c2" d="M0 420 L90 380 170 402 260 346 340 376 430 330 520 366 600 322 700 362 780 334 880 380 960 344 1050 392 1140 356 1230 402 1320 366 1410 410 1500 384 1600 420 V600 H0Z"/>
+    <path class="c3" d="M0 500 L110 468 200 486 300 444 400 474 500 440 610 478 700 452 810 490 900 462 1010 500 1110 470 1220 506 1320 480 1430 512 1520 492 1600 510 V600 H0Z"/>
+    <path class="c4" d="M0 560 L140 536 280 552 420 524 560 548 700 528 860 556 1000 534 1160 558 1300 540 1460 562 1600 546 V600 H0Z"/>
+  </svg>
+  <div class="texte">
+    <p class="l l1">Bienvenue à Hell-Bourg <svg class="rose" viewBox="0 0 24 40" aria-hidden="true" focusable="false"><path d="M12 39V18" stroke="#1f7a4d" stroke-width="1.6" fill="none"/><path d="M12 28c-4-1-6-4-6-7 4 0 6 3 6 7zm0-4c4-1 6-3 6-6-4 0-6 2-6 6z" fill="#1f7a4d"/><path d="M12 3c4 0 7 3 7 7.500s-3 8-7 8-7-3.500-7-8S8 3 12 3z" fill="#b3352b"/><path d="M12 6c2.500 0 4 2 4 4.500S14.500 15 12 15s-4-2-4-4.500C8 9 9.500 8 11 8.500c1.500.500 2 2 1 3" stroke="#f6f3ea" stroke-width="1" fill="none" stroke-linecap="round"/></svg></p>
+    <p class="l l2">Un village créole à 930 mètres d'altitude, au creux du cirque de Salazie, sur l'île de La Réunion.</p>
+    <p class="l l3">Ses rues, son relief et ses cases ont été reconstitués à partir du terrain et des plans réels.</p>
+    <p class="l l4">Ici, rien ne presse. On se promène à hauteur de chat, on écoute les oiseaux, on pousse jusqu'au bout de la rue.</p>
+    <p class="l l5">Le village arrive. Prenez votre temps.</p>
+    <button id="igo" type="button" disabled>Découvrir le village</button>
+  </div>
+  <div class="pied"><div id="ibar"><i></i></div><p id="istatus">Chargement…</p></div>
+</div>
+<button id="son" type="button" aria-pressed="false">Activer le son</button>
+<div id="start">
+  <div class="card">
+    <p class="over">Cirque de Salazie<br>altitude 930 m</p>
+    <h1>Hell-Bourg <svg class="rose" viewBox="0 0 24 40" width="20" height="34" aria-hidden="true" focusable="false"><path d="M12 39V18" stroke="#1f7a4d" stroke-width="1.6" fill="none"/><path d="M12 28c-4-1-6-4-6-7 4 0 6 3 6 7zm0-4c4-1 6-3 6-6-4 0-6 2-6 6z" fill="#1f7a4d"/><path d="M12 3c4 0 7 3 7 7.500s-3 8-7 8-7-3.500-7-8S8 3 12 3z" fill="#b3352b"/><path d="M12 6c2.500 0 4 2 4 4.500S14.500 15 12 15s-4-2-4-4.500C8 9 9.500 8 11 8.500c1.500.500 2 2 1 3" stroke="#f6f3ea" stroke-width="1" fill="none" stroke-linecap="round"/></svg></h1>
+    <p class="sub">la balade du chat</p>
+    <p class="lede">Un village créole du cirque de Salazie, reconstitué à partir du relief et du plan réels. Vous êtes un chat&nbsp;: flânez dans les rues, sautez sur les murets, et retrouvez ses treize lieux emblématiques, de la Maison Folio au cimetière paysager.</p>
+    <div id="bar"><i></i></div>
+    <p id="status">Chargement…</p>
+    <div class="actions">
+      <button id="play" disabled>Chargement du village…</button>
+      <button id="fly" class="ghost" type="button" disabled>Survoler le village</button>
+      <button id="howbtn" class="ghost" type="button" aria-expanded="false" aria-controls="how">Commandes</button>
+      <a class="ghost" href="/credits.html">Crédits</a>
+    </div>
+    <dl id="how" hidden>
+      <div class="kb"><dt>Z Q S D</dt><dd>marcher</dd></div>
+      <div class="kb"><dt>Souris</dt><dd>regarder</dd></div>
+      <div class="kb"><dt>Maj</dt><dd>courir</dd></div>
+      <div class="kb"><dt>Espace</dt><dd>sauter</dd></div>
+      <div class="kb"><dt>C</dt><dd>s'asseoir</dd></div>
+      <div class="kb"><dt>F</dt><dd>miauler</dd></div>
+      <div class="kb"><dt>Molette</dt><dd>zoom</dd></div>
+      <div class="kb"><dt>Tab</dt><dd>liste des lieux</dd></div>
+      <div class="kb"><dt>J</dt><dd>carnet</dd></div>
+      <div class="kb"><dt>N</dt><dd>grande carte</dd></div>
+      <div class="kb"><dt>P</dt><dd>mode photo</dd></div>
+      <div class="kb"><dt>V</dt><dd>survol libre</dd></div>
+      <div class="tc"><dt>Pouce gauche</dt><dd>diriger le chat</dd></div>
+      <div class="tc"><dt>Glisser à droite</dt><dd>tourner la vue</dd></div>
+      <div class="tc"><dt>Pincer</dt><dd>zoom</dd></div>
+      <div class="tc"><dt>Boutons</dt><dd>sauter, courir, s'asseoir, miauler</dd></div>
+    </dl>
+    <p class="credits">Relief et vues aériennes © IGN. Plan © les contributeurs d'OpenStreetMap. Projet indépendant, sans lien avec la commune ni les établissements cités.</p>
+  </div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

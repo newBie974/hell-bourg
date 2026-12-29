@@ -1,0 +1,7481 @@
+{
+ "generated": "2026-12-29",
+ "licence": "All assets are CC0 1.0 (public domain dedication). Sources: Poly Haven (polyhaven.com) and ambientCG (ambientcg.com).",
+ "conventions": {
+  "units": "metres, +Y up (glTF)",
+  "textures": "color.jpg = sRGB base colour; normal.jpg = tangent-space normal, OpenGL convention (+Y up); arm.jpg = linear, R=ambient occlusion, G=roughness, B=metalness; opacity.jpg (atlases only) = linear alpha mask",
+  "models": "One .glb per source asset. Each child node \"<id>_vN\" is one independent variant, re-centred so its base sits at the origin (x/z = centroid of the lowest 4% of its height, y min = 0). Plain glb: no Draco/meshopt compression, float attributes. Textures are embedded WebP (EXT_texture_webp, supported natively by three.js GLTFLoader). Foliage alpha comes from Poly Haven's separate alpha maps merged into the base-colour alpha channel; alphaMode is MASK (cutoff 0.5) so instances need no sorting.",
+  "sky": "Equirectangular Radiance .hdr. sunDirection is NOT from the Poly Haven API (it does not expose one): it was measured as the luminance-weighted centroid of the brightest 0.05% of pixels. dir is a unit vector for three.js equirect mapping (u = atan2(z,x)/2pi + 0.5, v = asin(y)/pi + 0.5, texture flipY)."
+ },
+ "textures": [
+  {
+   "id": "asphalt",
+   "path": "textures/asphalt/",
+   "files": {
+    "color": "textures/asphalt/color.jpg",
+    "normal": "textures/asphalt/normal.jpg",
+    "arm": "textures/asphalt/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "asphalt_02",
+   "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1086064,
+   "tileSizeMeters": [
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "id": "concrete",
+   "path": "textures/concrete/",
+   "files": {
+    "color": "textures/concrete/color.jpg",
+    "normal": "textures/concrete/normal.jpg",
+    "arm": "textures/concrete/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "concrete_floor_worn_001",
+   "sourceUrl": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "authors": [
+    "Dimitrios Savva",
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 350436,
+   "tileSizeMeters": [
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "id": "paving_stones",
+   "path": "textures/paving_stones/",
+   "files": {
+    "color": "textures/paving_stones/color.jpg",
+    "normal": "textures/paving_stones/normal.jpg",
+    "arm": "textures/paving_stones/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "volcanic_rock_tiles",
+   "sourceUrl": "https://polyhaven.com/a/volcanic_rock_tiles",
+   "authors": [
+    "Charlotte Baglioni"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 735861,
+   "tileSizeMeters": [
+    1.8,
+    1.8
+   ],
+   "notes": "dark volcanic rock paving"
+  },
+  {
+   "id": "cobblestone",
+   "path": "textures/cobblestone/",
+   "files": {
+    "color": "textures/cobblestone/color.jpg",
+    "normal": "textures/cobblestone/normal.jpg",
+    "arm": "textures/cobblestone/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "cobblestone_floor_04",
+   "sourceUrl": "https://polyhaven.com/a/cobblestone_floor_04",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 771500,
+   "tileSizeMeters": [
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "id": "gravel",
+   "path": "textures/gravel/",
+   "files": {
+    "color": "textures/gravel/color.jpg",
+    "normal": "textures/gravel/normal.jpg",
+    "arm": "textures/gravel/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "gravel_floor_02",
+   "sourceUrl": "https://polyhaven.com/a/gravel_floor_02",
+   "authors": [
+    "Dimitrios Savva",
+    "Jenelle van Heerden"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1374126,
+   "tileSizeMeters": [
+    2.0,
+    2.0
+   ]
+  },
+  {
+   "id": "dirt_red",
+   "path": "textures/dirt_red/",
+   "files": {
+    "color": "textures/dirt_red/color.jpg",
+    "normal": "textures/dirt_red/normal.jpg",
+    "arm": "textures/dirt_red/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "red_laterite_soil_stones",
+   "sourceUrl": "https://polyhaven.com/a/red_laterite_soil_stones",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1071482,
+   "tileSizeMeters": [
+    2.0,
+    2.0
+   ],
+   "notes": "red laterite soil with small stones"
+  },
+  {
+   "id": "dirt_mossy",
+   "path": "textures/dirt_mossy/",
+   "files": {
+    "color": "textures/dirt_mossy/color.jpg",
+    "normal": "textures/dirt_mossy/normal.jpg",
+    "arm": "textures/dirt_mossy/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "Ground068",
+   "sourceUrl": "https://ambientcg.com/a/Ground068",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1041674,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "reddish earth with moss patches"
+  },
+  {
+   "id": "forest_floor",
+   "path": "textures/forest_floor/",
+   "files": {
+    "color": "textures/forest_floor/color.jpg",
+    "normal": "textures/forest_floor/normal.jpg",
+    "arm": "textures/forest_floor/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "forest_leaves_02",
+   "sourceUrl": "https://polyhaven.com/a/forest_leaves_02",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1302302,
+   "tileSizeMeters": [
+    3.001,
+    3.001
+   ]
+  },
+  {
+   "id": "leaf_litter",
+   "path": "textures/leaf_litter/",
+   "files": {
+    "color": "textures/leaf_litter/color.jpg",
+    "normal": "textures/leaf_litter/normal.jpg",
+    "arm": "textures/leaf_litter/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "brown_mud_leaves_01",
+   "sourceUrl": "https://polyhaven.com/a/brown_mud_leaves_01",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1207574,
+   "tileSizeMeters": [
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "id": "grass",
+   "path": "textures/grass/",
+   "files": {
+    "color": "textures/grass/color.jpg",
+    "normal": "textures/grass/normal.jpg",
+    "arm": "textures/grass/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "Grass001",
+   "sourceUrl": "https://ambientcg.com/a/Grass001",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1174748,
+   "tileSizeMeters": [
+    1.4,
+    1.4
+   ],
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)"
+  },
+  {
+   "id": "grass_patchy",
+   "path": "textures/grass_patchy/",
+   "files": {
+    "color": "textures/grass_patchy/color.jpg",
+    "normal": "textures/grass_patchy/normal.jpg",
+    "arm": "textures/grass_patchy/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "Grass004",
+   "sourceUrl": "https://ambientcg.com/a/Grass004",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1293233,
+   "tileSizeMeters": [
+    1.4,
+    1.4
+   ],
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)"
+  },
+  {
+   "id": "moss",
+   "path": "textures/moss/",
+   "files": {
+    "color": "textures/moss/color.jpg",
+    "normal": "textures/moss/normal.jpg",
+    "arm": "textures/moss/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "Moss002",
+   "sourceUrl": "https://ambientcg.com/a/Moss002",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1260529,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)"
+  },
+  {
+   "id": "basalt",
+   "path": "textures/basalt/",
+   "files": {
+    "color": "textures/basalt/color.jpg",
+    "normal": "textures/basalt/normal.jpg",
+    "arm": "textures/basalt/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "lichen_rock",
+   "sourceUrl": "https://polyhaven.com/a/lichen_rock",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1009569,
+   "tileSizeMeters": [
+    2.0,
+    2.0
+   ],
+   "notes": "dark rock with lichen"
+  },
+  {
+   "id": "basalt_dark",
+   "path": "textures/basalt_dark/",
+   "files": {
+    "color": "textures/basalt_dark/color.jpg",
+    "normal": "textures/basalt_dark/normal.jpg",
+    "arm": "textures/basalt_dark/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "dark_rock_02",
+   "sourceUrl": "https://polyhaven.com/a/dark_rock_02",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 577677,
+   "tileSizeMeters": [
+    2.001,
+    2.001
+   ],
+   "notes": "dark layered rock"
+  },
+  {
+   "id": "stone_wall",
+   "path": "textures/stone_wall/",
+   "files": {
+    "color": "textures/stone_wall/color.jpg",
+    "normal": "textures/stone_wall/normal.jpg",
+    "arm": "textures/stone_wall/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "rock_wall_08",
+   "sourceUrl": "https://polyhaven.com/a/rock_wall_08",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 793991,
+   "tileSizeMeters": [
+    1.8,
+    1.8
+   ]
+  },
+  {
+   "id": "stone_wall_mossy",
+   "path": "textures/stone_wall_mossy/",
+   "files": {
+    "color": "textures/stone_wall_mossy/color.jpg",
+    "normal": "textures/stone_wall_mossy/normal.jpg",
+    "arm": "textures/stone_wall_mossy/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "mossy_stone_wall",
+   "sourceUrl": "https://polyhaven.com/a/mossy_stone_wall",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 902532,
+   "tileSizeMeters": [
+    2.0,
+    2.0
+   ]
+  },
+  {
+   "id": "corrugated_metal_clean",
+   "path": "textures/corrugated_metal_clean/",
+   "files": {
+    "color": "textures/corrugated_metal_clean/color.jpg",
+    "normal": "textures/corrugated_metal_clean/normal.jpg",
+    "arm": "textures/corrugated_metal_clean/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "corrugated_iron",
+   "sourceUrl": "https://polyhaven.com/a/corrugated_iron",
+   "authors": [
+    "Dimitrios Savva",
+    "Jenelle van Heerden"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 475994,
+   "tileSizeMeters": [
+    1.12,
+    1.12
+   ],
+   "notes": "bare galvanised sheet, good base for tinting"
+  },
+  {
+   "id": "corrugated_metal_painted",
+   "path": "textures/corrugated_metal_painted/",
+   "files": {
+    "color": "textures/corrugated_metal_painted/color.jpg",
+    "normal": "textures/corrugated_metal_painted/normal.jpg",
+    "arm": "textures/corrugated_metal_painted/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "CorrugatedSteel003",
+   "sourceUrl": "https://ambientcg.com/a/CorrugatedSteel003",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 583107,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "white paint, weathered"
+  },
+  {
+   "id": "corrugated_metal_red",
+   "path": "textures/corrugated_metal_red/",
+   "files": {
+    "color": "textures/corrugated_metal_red/color.jpg",
+    "normal": "textures/corrugated_metal_red/normal.jpg",
+    "arm": "textures/corrugated_metal_red/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "CorrugatedSteel002",
+   "sourceUrl": "https://ambientcg.com/a/CorrugatedSteel002",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 451103,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "red painted sheet"
+  },
+  {
+   "id": "corrugated_metal_rusty",
+   "path": "textures/corrugated_metal_rusty/",
+   "files": {
+    "color": "textures/corrugated_metal_rusty/color.jpg",
+    "normal": "textures/corrugated_metal_rusty/normal.jpg",
+    "arm": "textures/corrugated_metal_rusty/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "rusty_corrugated_iron",
+   "sourceUrl": "https://polyhaven.com/a/rusty_corrugated_iron",
+   "authors": [
+    "Charlotte Baglioni"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 394483,
+   "tileSizeMeters": [
+    2.0,
+    2.0
+   ],
+   "notes": "heavily rusted sheet"
+  },
+  {
+   "id": "wood_planks_painted",
+   "path": "textures/wood_planks_painted/",
+   "files": {
+    "color": "textures/wood_planks_painted/color.jpg",
+    "normal": "textures/wood_planks_painted/normal.jpg",
+    "arm": "textures/wood_planks_painted/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    512
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "WoodSiding009",
+   "sourceUrl": "https://ambientcg.com/a/WoodSiding009",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 237536,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "horizontal lap siding, off-white paint; tint by multiplying colour"
+  },
+  {
+   "id": "wood_planks_white",
+   "path": "textures/wood_planks_white/",
+   "files": {
+    "color": "textures/wood_planks_white/color.jpg",
+    "normal": "textures/wood_planks_white/normal.jpg",
+    "arm": "textures/wood_planks_white/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "white_planks_clean",
+   "sourceUrl": "https://polyhaven.com/a/white_planks_clean",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 269752,
+   "tileSizeMeters": [
+    1.8,
+    1.8
+   ],
+   "notes": "clean white planks; boards run vertically in UV space (rotate UVs 90 deg for horizontal siding)"
+  },
+  {
+   "id": "wood_shingles",
+   "path": "textures/wood_shingles/",
+   "files": {
+    "color": "textures/wood_shingles/color.jpg",
+    "normal": "textures/wood_shingles/normal.jpg",
+    "arm": "textures/wood_shingles/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "WoodSiding013",
+   "sourceUrl": "https://ambientcg.com/a/WoodSiding013",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 546196,
+   "tileSizeMeters": [
+    1.4,
+    1.4
+   ],
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "weathered wooden shingles (bardeaux)"
+  },
+  {
+   "id": "wood_shingles_mossy",
+   "path": "textures/wood_shingles_mossy/",
+   "files": {
+    "color": "textures/wood_shingles_mossy/color.jpg",
+    "normal": "textures/wood_shingles_mossy/normal.jpg",
+    "arm": "textures/wood_shingles_mossy/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "WoodSiding010",
+   "sourceUrl": "https://ambientcg.com/a/WoodSiding010",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 633505,
+   "tileSizeMeters": [
+    1.4,
+    1.4
+   ],
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "wooden shingles with moss"
+  },
+  {
+   "id": "plaster",
+   "path": "textures/plaster/",
+   "files": {
+    "color": "textures/plaster/color.jpg",
+    "normal": "textures/plaster/normal.jpg",
+    "arm": "textures/plaster/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "painted_plaster_wall",
+   "sourceUrl": "https://polyhaven.com/a/painted_plaster_wall",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 472722,
+   "tileSizeMeters": [
+    2.0,
+    2.0
+   ]
+  },
+  {
+   "id": "bark_cryptomeria",
+   "path": "textures/bark_cryptomeria/",
+   "files": {
+    "color": "textures/bark_cryptomeria/color.jpg",
+    "normal": "textures/bark_cryptomeria/normal.jpg",
+    "arm": "textures/bark_cryptomeria/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    2048
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "japanese_cedar_bark",
+   "sourceUrl": "https://polyhaven.com/a/japanese_cedar_bark",
+   "authors": [
+    "Charlotte Baglioni"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1391986,
+   "tileSizeMeters": [
+    1.0,
+    2.0
+   ],
+   "notes": "Japanese cedar (Cryptomeria) bark; 1:2 aspect"
+  },
+  {
+   "id": "bark_mossy",
+   "path": "textures/bark_mossy/",
+   "files": {
+    "color": "textures/bark_mossy/color.jpg",
+    "normal": "textures/bark_mossy/normal.jpg",
+    "arm": "textures/bark_mossy/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "bark_brown_02",
+   "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 922035,
+   "tileSizeMeters": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "bamboo",
+   "path": "textures/bamboo/",
+   "files": {
+    "color": "textures/bamboo/color.jpg",
+    "normal": "textures/bamboo/normal.jpg",
+    "arm": "textures/bamboo/arm.jpg",
+    "opacity": "textures/bamboo/opacity.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "Bamboo001A",
+   "sourceUrl": "https://ambientcg.com/a/Bamboo001A",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 399607,
+   "tileSizeMeters": [
+    1.3,
+    1.3
+   ],
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "bamboo culm wall surface (source also ships an opacity map for gaps between culms)"
+  },
+  {
+   "id": "atlas_leaves_narrow",
+   "path": "textures/atlas_leaves_narrow/",
+   "files": {
+    "color": "textures/atlas_leaves_narrow/color.jpg",
+    "normal": "textures/atlas_leaves_narrow/normal.jpg",
+    "arm": "textures/atlas_leaves_narrow/arm.jpg",
+    "opacity": "textures/atlas_leaves_narrow/opacity.jpg"
+   },
+   "resolution": [
+    1024,
+    512
+   ],
+   "tileable": false,
+   "source": "ambientcg",
+   "sourceId": "LeafSet013",
+   "sourceUrl": "https://ambientcg.com/a/LeafSet013",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 126221,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "leaf atlas (not tileable): narrow lance-shaped leaves, usable for bamboo foliage cards"
+  },
+  {
+   "id": "atlas_conifer_sprigs",
+   "path": "textures/atlas_conifer_sprigs/",
+   "files": {
+    "color": "textures/atlas_conifer_sprigs/color.jpg",
+    "normal": "textures/atlas_conifer_sprigs/normal.jpg",
+    "arm": "textures/atlas_conifer_sprigs/arm.jpg",
+    "opacity": "textures/atlas_conifer_sprigs/opacity.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": false,
+   "source": "ambientcg",
+   "sourceId": "LeafSet019",
+   "sourceUrl": "https://ambientcg.com/a/LeafSet019",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 620082,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "leaf atlas (not tileable): conifer sprigs, usable for cryptomeria cards"
+  },
+  {
+   "id": "atlas_leaves_long",
+   "path": "textures/atlas_leaves_long/",
+   "files": {
+    "color": "textures/atlas_leaves_long/color.jpg",
+    "normal": "textures/atlas_leaves_long/normal.jpg",
+    "arm": "textures/atlas_leaves_long/arm.jpg",
+    "opacity": "textures/atlas_leaves_long/opacity.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": false,
+   "source": "ambientcg",
+   "sourceId": "LeafSet022",
+   "sourceUrl": "https://ambientcg.com/a/LeafSet022",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 247195,
+   "tileSizeMeters": [
+    0.25,
+    0.25
+   ],
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "leaf atlas (not tileable): elongated leaves"
+  },
+  {
+   "id": "atlas_leaves_broad",
+   "path": "textures/atlas_leaves_broad/",
+   "files": {
+    "color": "textures/atlas_leaves_broad/color.jpg",
+    "normal": "textures/atlas_leaves_broad/normal.jpg",
+    "arm": "textures/atlas_leaves_broad/arm.jpg",
+    "opacity": "textures/atlas_leaves_broad/opacity.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": false,
+   "source": "ambientcg",
+   "sourceId": "LeafSet024",
+   "sourceUrl": "https://ambientcg.com/a/LeafSet024",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 330207,
+   "tileSizeMeters": [
+    0.4,
+    0.4
+   ],
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "leaf atlas (not tileable): broad leaves"
+  },
+  {
+   "id": "atlas_grass_blades",
+   "path": "textures/atlas_grass_blades/",
+   "files": {
+    "color": "textures/atlas_grass_blades/color.jpg",
+    "normal": "textures/atlas_grass_blades/normal.jpg",
+    "arm": "textures/atlas_grass_blades/arm.jpg",
+    "opacity": "textures/atlas_grass_blades/opacity.jpg"
+   },
+   "resolution": [
+    1024,
+    512
+   ],
+   "tileable": false,
+   "source": "ambientcg",
+   "sourceId": "Foliage005",
+   "sourceUrl": "https://ambientcg.com/a/Foliage005",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 55248,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)",
+   "notes": "atlas (not tileable): grass blades"
+  },
+  {
+   "id": "rock_cliff",
+   "path": "textures/rock_cliff/",
+   "files": {
+    "color": "textures/rock_cliff/color.jpg",
+    "normal": "textures/rock_cliff/normal.jpg",
+    "arm": "textures/rock_cliff/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "ambientcg",
+   "sourceId": "Rock036",
+   "sourceUrl": "https://ambientcg.com/a/Rock036",
+   "authors": [
+    "ambientCG"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 1273014,
+   "armNote": "arm.jpg assembled from the source AmbientOcclusion/Roughness/Metalness maps (AO=white or metal=black where the source has none)"
+  },
+  {
+   "id": "rock_mossy",
+   "path": "textures/rock_mossy/",
+   "files": {
+    "color": "textures/rock_mossy/color.jpg",
+    "normal": "textures/rock_mossy/normal.jpg",
+    "arm": "textures/rock_mossy/arm.jpg"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "source": "polyhaven",
+   "sourceId": "mossy_rock",
+   "sourceUrl": "https://polyhaven.com/a/mossy_rock",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 893498,
+   "tileSizeMeters": [
+    3.0,
+    3.0
+   ]
+  }
+ ],
+ "sky": [
+  {
+   "id": "alps_field",
+   "path": "sky/alps_field.hdr",
+   "resolution": "2k (2048x1024)",
+   "source": "polyhaven",
+   "sourceId": "alps_field",
+   "sourceUrl": "https://polyhaven.com/a/alps_field",
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 6531494,
+   "sunDirection": {
+    "dir": [
+     0.5991,
+     0.6705,
+     0.4377
+    ],
+    "elevationDeg": 42.1,
+    "azimuthDeg": 36.1,
+    "uv": [
+     0.6004,
+     0.2661
+    ],
+    "sunVisible": true,
+    "peakLuminance": 100393,
+    "method": "measured from HDR pixels (not provided by API)"
+   },
+   "notes": "partly cloudy daylight, clear sun, green alpine meadow ringed by mountains"
+  },
+  {
+   "id": "gamrig",
+   "path": "sky/gamrig.hdr",
+   "resolution": "2k (2048x1024)",
+   "source": "polyhaven",
+   "sourceId": "gamrig",
+   "sourceUrl": "https://polyhaven.com/a/gamrig",
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 6485472,
+   "sunDirection": {
+    "dir": [
+     0.7341,
+     0.4195,
+     0.5339
+    ],
+    "elevationDeg": 24.8,
+    "azimuthDeg": 36.0,
+    "uv": [
+     0.6001,
+     0.3622
+    ],
+    "sunVisible": true,
+    "peakLuminance": 41589,
+    "method": "measured from HDR pixels (not provided by API)"
+   },
+   "notes": "partly cloudy, lower sun, forested rocky hilltop"
+  },
+  {
+   "id": "kloofendal_misty_morning",
+   "path": "sky/kloofendal_misty_morning.hdr",
+   "resolution": "2k (2048x1024)",
+   "source": "polyhaven",
+   "sourceId": "kloofendal_misty_morning",
+   "sourceUrl": "https://polyhaven.com/a/kloofendal_misty_morning",
+   "authors": [
+    "Greg Zaal"
+   ],
+   "licence": "CC0-1.0",
+   "bytes": 5908968,
+   "sunDirection": {
+    "dir": [
+     0.5367,
+     0.7061,
+     0.462
+    ],
+    "elevationDeg": 44.9,
+    "azimuthDeg": 40.7,
+    "uv": [
+     0.613,
+     0.2506
+    ],
+    "sunVisible": false,
+    "peakLuminance": 1.68,
+    "method": "measured from HDR pixels (not provided by API)"
+   },
+   "notes": "misty overcast, no visible sun disc (direction = brightest patch of sky only)"
+  }
+ ],
+ "models": [
+  {
+   "id": "anthurium_botany_01",
+   "path": "models/anthurium_botany_01.glb",
+   "source": "polyhaven",
+   "sourceId": "anthurium_botany_01",
+   "sourceUrl": "https://polyhaven.com/a/anthurium_botany_01",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 11996,
+   "maxVariantTriangles": 2400,
+   "bbox": {
+    "min": [
+     -0.4198,
+     0.0001,
+     -0.4902
+    ],
+    "max": [
+     0.4764,
+     0.4983,
+     0.6507
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "anthurium_botany_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "anthurium_botany_01_v0",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.1336,
+       0.0003,
+       -0.1021
+      ],
+      "max": [
+       0.1794,
+       0.1394,
+       0.1764
+      ]
+     },
+     "sourceTriangles": 8704,
+     "reduction": "simplify"
+    },
+    {
+     "node": "anthurium_botany_01_v1",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.203,
+       0.0001,
+       -0.0672
+      ],
+      "max": [
+       0.1162,
+       0.1586,
+       0.2229
+      ]
+     },
+     "sourceTriangles": 7664,
+     "reduction": "simplify"
+    },
+    {
+     "node": "anthurium_botany_01_v2",
+     "triangles": 2398,
+     "bbox": {
+      "min": [
+       -0.4198,
+       0.0001,
+       -0.4902
+      ],
+      "max": [
+       0.4764,
+       0.4983,
+       0.6507
+      ]
+     },
+     "sourceTriangles": 15808,
+     "reduction": "simplify"
+    },
+    {
+     "node": "anthurium_botany_01_v3",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.2247,
+       0.0003,
+       -0.3438
+      ],
+      "max": [
+       0.376,
+       0.3587,
+       0.3132
+      ]
+     },
+     "sourceTriangles": 9072,
+     "reduction": "simplify"
+    },
+    {
+     "node": "anthurium_botany_01_v4",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.3766,
+       0.0011,
+       -0.3022
+      ],
+      "max": [
+       0.3798,
+       0.4716,
+       0.2694
+      ]
+     },
+     "sourceTriangles": 15544,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 432356,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 67152,
+   "triangleBudgetPerVariant": 2500,
+   "notes": "source contains 6 separate pieces; 5 kept"
+  },
+  {
+   "id": "bark_debris_01",
+   "path": "models/bark_debris_01.glb",
+   "source": "polyhaven",
+   "sourceId": "bark_debris_01",
+   "sourceUrl": "https://polyhaven.com/a/bark_debris_01",
+   "authors": [
+    "Greg Zaal",
+    "Jenelle van Heerden"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 5760,
+   "maxVariantTriangles": 1440,
+   "bbox": {
+    "min": [
+     -0.1448,
+     0,
+     -0.4589
+    ],
+    "max": [
+     0.1573,
+     0.109,
+     0.5003
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "bark_debris_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "bark_debris_01_v0",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.1075,
+       0.0001,
+       -0.0708
+      ],
+      "max": [
+       0.0364,
+       0.0945,
+       0.5003
+      ]
+     },
+     "sourceTriangles": 65062,
+     "reduction": "simplify"
+    },
+    {
+     "node": "bark_debris_01_v1",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.0689,
+       0,
+       -0.4589
+      ],
+      "max": [
+       0.0662,
+       0.109,
+       0.1446
+      ]
+     },
+     "sourceTriangles": 41234,
+     "reduction": "simplify"
+    },
+    {
+     "node": "bark_debris_01_v2",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.044,
+       0.0015,
+       -0.1182
+      ],
+      "max": [
+       0.1573,
+       0.0862,
+       0.3455
+      ]
+     },
+     "sourceTriangles": 48622,
+     "reduction": "simplify"
+    },
+    {
+     "node": "bark_debris_01_v3",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.1448,
+       0.0004,
+       -0.2076
+      ],
+      "max": [
+       0.0409,
+       0.0649,
+       0.1885
+      ]
+     },
+     "sourceTriangles": 38488,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 1127020,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 193406,
+   "triangleBudgetPerVariant": 1500
+  },
+  {
+   "id": "barrel_03",
+   "path": "models/barrel_03.glb",
+   "source": "polyhaven",
+   "sourceId": "barrel_03",
+   "sourceUrl": "https://polyhaven.com/a/barrel_03",
+   "authors": [
+    "Serhii Khromov"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 1473,
+   "maxVariantTriangles": 1473,
+   "bbox": {
+    "min": [
+     -0.317,
+     0,
+     -0.3122
+    ],
+    "max": [
+     0.317,
+     0.9305,
+     0.3264
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "barrel_03",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "barrel_03_v0",
+     "triangles": 1473,
+     "bbox": {
+      "min": [
+       -0.317,
+       0,
+       -0.3122
+      ],
+      "max": [
+       0.317,
+       0.9305,
+       0.3264
+      ]
+     },
+     "sourceTriangles": 1473,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 357812,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 1473,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "boulder_01",
+   "path": "models/boulder_01.glb",
+   "source": "polyhaven",
+   "sourceId": "boulder_01",
+   "sourceUrl": "https://polyhaven.com/a/boulder_01",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "rock",
+   "triangles": 1440,
+   "maxVariantTriangles": 1440,
+   "bbox": {
+    "min": [
+     -0.5497,
+     0.001,
+     -0.0967
+    ],
+    "max": [
+     0.7144,
+     1.0036,
+     1.7095
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "boulder_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "boulder_01_v0",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.5497,
+       0.001,
+       -0.0967
+      ],
+      "max": [
+       0.7144,
+       1.0036,
+       1.7095
+      ]
+     },
+     "sourceTriangles": 66122,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 774140,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 66122,
+   "triangleBudgetPerVariant": 1500
+  },
+  {
+   "id": "calathea_orbifolia_01",
+   "path": "models/calathea_orbifolia_01.glb",
+   "source": "polyhaven",
+   "sourceId": "calathea_orbifolia_01",
+   "sourceUrl": "https://polyhaven.com/a/calathea_orbifolia_01",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 10995,
+   "maxVariantTriangles": 2400,
+   "bbox": {
+    "min": [
+     -0.2948,
+     0,
+     -0.3176
+    ],
+    "max": [
+     0.3058,
+     0.4243,
+     0.2424
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "calathea_orbifolia_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "calathea_orbifolia_01_v0",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.2948,
+       0,
+       -0.3176
+      ],
+      "max": [
+       0.3058,
+       0.4243,
+       0.2081
+      ]
+     },
+     "sourceTriangles": 5904,
+     "reduction": "simplify"
+    },
+    {
+     "node": "calathea_orbifolia_01_v1",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.1782,
+       0,
+       -0.2279
+      ],
+      "max": [
+       0.197,
+       0.284,
+       0.1559
+      ]
+     },
+     "sourceTriangles": 3542,
+     "reduction": "simplify"
+    },
+    {
+     "node": "calathea_orbifolia_01_v2",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.1797,
+       0,
+       -0.1979
+      ],
+      "max": [
+       0.1677,
+       0.3032,
+       0.2424
+      ]
+     },
+     "sourceTriangles": 3446,
+     "reduction": "simplify"
+    },
+    {
+     "node": "calathea_orbifolia_01_v3",
+     "triangles": 1994,
+     "bbox": {
+      "min": [
+       -0.1098,
+       0,
+       -0.1722
+      ],
+      "max": [
+       0.103,
+       0.1516,
+       0.0793
+      ]
+     },
+     "sourceTriangles": 1994,
+     "reduction": "none"
+    },
+    {
+     "node": "calathea_orbifolia_01_v4",
+     "triangles": 1802,
+     "bbox": {
+      "min": [
+       -0.0789,
+       0,
+       -0.0975
+      ],
+      "max": [
+       0.1475,
+       0.1304,
+       0.0656
+      ]
+     },
+     "sourceTriangles": 1802,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 366704,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 16688,
+   "triangleBudgetPerVariant": 2500
+  },
+  {
+   "id": "celandine_01",
+   "path": "models/celandine_01.glb",
+   "source": "polyhaven",
+   "sourceId": "celandine_01",
+   "sourceUrl": "https://polyhaven.com/a/celandine_01",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "flower",
+   "triangles": 1917,
+   "maxVariantTriangles": 384,
+   "bbox": {
+    "min": [
+     -0.1456,
+     0,
+     -0.1605
+    ],
+    "max": [
+     0.1356,
+     0.1859,
+     0.1461
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "celandine_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "celandine_01_v0",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.1361,
+       0,
+       -0.1605
+      ],
+      "max": [
+       0.1156,
+       0.1445,
+       0.1461
+      ]
+     },
+     "sourceTriangles": 599,
+     "reduction": "simplify"
+    },
+    {
+     "node": "celandine_01_v1",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.1456,
+       0,
+       -0.1232
+      ],
+      "max": [
+       0.1301,
+       0.1859,
+       0.105
+      ]
+     },
+     "sourceTriangles": 622,
+     "reduction": "simplify"
+    },
+    {
+     "node": "celandine_01_v2",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.0938,
+       0,
+       -0.132
+      ],
+      "max": [
+       0.0945,
+       0.1237,
+       0.0843
+      ]
+     },
+     "sourceTriangles": 442,
+     "reduction": "simplify"
+    },
+    {
+     "node": "celandine_01_v3",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.1216,
+       0,
+       -0.1031
+      ],
+      "max": [
+       0.1356,
+       0.1755,
+       0.0832
+      ]
+     },
+     "sourceTriangles": 4301,
+     "reduction": "simplify"
+    },
+    {
+     "node": "celandine_01_v4",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.0854,
+       0.0002,
+       -0.0889
+      ],
+      "max": [
+       0.1006,
+       0.1495,
+       0.134
+      ]
+     },
+     "sourceTriangles": 3002,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 194292,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 8966,
+   "triangleBudgetPerVariant": 400
+  },
+  {
+   "id": "concrete_cat_statue",
+   "path": "models/concrete_cat_statue.glb",
+   "source": "polyhaven",
+   "sourceId": "concrete_cat_statue",
+   "sourceUrl": "https://polyhaven.com/a/concrete_cat_statue",
+   "authors": [
+    "Rico Cilliers",
+    "Riley Queen"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.0873,
+     0,
+     -0.1445
+    ],
+    "max": [
+     0.0657,
+     0.2828,
+     0.1055
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "concrete_cat_statue",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "concrete_cat_statue_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.0873,
+       0,
+       -0.1445
+      ],
+      "max": [
+       0.0657,
+       0.2828,
+       0.1055
+      ]
+     },
+     "sourceTriangles": 11950,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 832148,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 11950,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "dandelion_01",
+   "path": "models/dandelion_01.glb",
+   "source": "polyhaven",
+   "sourceId": "dandelion_01",
+   "sourceUrl": "https://polyhaven.com/a/dandelion_01",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "flower",
+   "triangles": 1917,
+   "maxVariantTriangles": 384,
+   "bbox": {
+    "min": [
+     -0.1599,
+     0,
+     -0.1211
+    ],
+    "max": [
+     0.0986,
+     0.1543,
+     0.1666
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "dandelion_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "dandelion_01_v0",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.1276,
+       0,
+       -0.0964
+      ],
+      "max": [
+       0.0742,
+       0.1043,
+       0.1216
+      ]
+     },
+     "sourceTriangles": 23358,
+     "reduction": "simplify"
+    },
+    {
+     "node": "dandelion_01_v1",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.1215,
+       0,
+       -0.1211
+      ],
+      "max": [
+       0.0986,
+       0.1543,
+       0.1365
+      ]
+     },
+     "sourceTriangles": 23542,
+     "reduction": "simplify"
+    },
+    {
+     "node": "dandelion_01_v2",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.1599,
+       0,
+       -0.0387
+      ],
+      "max": [
+       0.054,
+       0.0474,
+       0.1666
+      ]
+     },
+     "sourceTriangles": 2080,
+     "reduction": "simplify"
+    },
+    {
+     "node": "dandelion_01_v3",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.0496,
+       0,
+       -0.0767
+      ],
+      "max": [
+       0.0725,
+       0.0554,
+       0.0669
+      ]
+     },
+     "sourceTriangles": 2604,
+     "reduction": "simplify"
+    },
+    {
+     "node": "dandelion_01_v4",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.083,
+       0,
+       -0.071
+      ],
+      "max": [
+       0.0869,
+       0.1008,
+       0.0961
+      ]
+     },
+     "sourceTriangles": 3180,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 220176,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 54764,
+   "triangleBudgetPerVariant": 400
+  },
+  {
+   "id": "dead_tree_trunk",
+   "path": "models/dead_tree_trunk.glb",
+   "source": "polyhaven",
+   "sourceId": "dead_tree_trunk",
+   "sourceUrl": "https://polyhaven.com/a/dead_tree_trunk",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -1.4519,
+     0.0004,
+     -0.1478
+    ],
+    "max": [
+     1.5983,
+     0.2875,
+     0.1295
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "dead_tree_trunk",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "dead_tree_trunk_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -1.4519,
+       0.0004,
+       -0.1478
+      ],
+      "max": [
+       1.5983,
+       0.2875,
+       0.1295
+      ]
+     },
+     "sourceTriangles": 101802,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 634756,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 101802,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "dry_branches_medium_01",
+   "path": "models/dry_branches_medium_01.glb",
+   "source": "polyhaven",
+   "sourceId": "dry_branches_medium_01",
+   "sourceUrl": "https://polyhaven.com/a/dry_branches_medium_01",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 4319,
+   "maxVariantTriangles": 1440,
+   "bbox": {
+    "min": [
+     -0.1243,
+     0,
+     -0.9062
+    ],
+    "max": [
+     0.1972,
+     0.341,
+     0.5937
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "dry_branches_medium_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "dry_branches_medium_01_v0",
+     "triangles": 1439,
+     "bbox": {
+      "min": [
+       -0.1243,
+       0.0009,
+       -0.9062
+      ],
+      "max": [
+       0.1972,
+       0.341,
+       0.3902
+      ]
+     },
+     "sourceTriangles": 5933,
+     "reduction": "simplify"
+    },
+    {
+     "node": "dry_branches_medium_01_v1",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.0376,
+       0,
+       -0.4448
+      ],
+      "max": [
+       0.1135,
+       0.1412,
+       0.5937
+      ]
+     },
+     "sourceTriangles": 5254,
+     "reduction": "simplify"
+    },
+    {
+     "node": "dry_branches_medium_01_v2",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.0595,
+       0,
+       -0.6329
+      ],
+      "max": [
+       0.07,
+       0.1428,
+       0.1439
+      ]
+     },
+     "sourceTriangles": 5616,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 871180,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 16803,
+   "triangleBudgetPerVariant": 1500
+  },
+  {
+   "id": "fern_02",
+   "path": "models/fern_02.glb",
+   "source": "polyhaven",
+   "sourceId": "fern_02",
+   "sourceUrl": "https://polyhaven.com/a/fern_02",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "fern",
+   "triangles": 6232,
+   "maxVariantTriangles": 2384,
+   "bbox": {
+    "min": [
+     -0.4447,
+     0,
+     -0.4312
+    ],
+    "max": [
+     0.5776,
+     0.4277,
+     0.4625
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "fern_02",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "fern_02_v0",
+     "triangles": 2384,
+     "bbox": {
+      "min": [
+       -0.4121,
+       0,
+       -0.4312
+      ],
+      "max": [
+       0.5776,
+       0.4277,
+       0.4625
+      ]
+     },
+     "sourceTriangles": 2384,
+     "reduction": "none"
+    },
+    {
+     "node": "fern_02_v1",
+     "triangles": 2248,
+     "bbox": {
+      "min": [
+       -0.4447,
+       0,
+       -0.3807
+      ],
+      "max": [
+       0.4296,
+       0.349,
+       0.3846
+      ]
+     },
+     "sourceTriangles": 2248,
+     "reduction": "none"
+    },
+    {
+     "node": "fern_02_v2",
+     "triangles": 816,
+     "bbox": {
+      "min": [
+       -0.3012,
+       0,
+       -0.3494
+      ],
+      "max": [
+       0.2715,
+       0.2131,
+       0.2439
+      ]
+     },
+     "sourceTriangles": 816,
+     "reduction": "none"
+    },
+    {
+     "node": "fern_02_v3",
+     "triangles": 784,
+     "bbox": {
+      "min": [
+       -0.3155,
+       0,
+       -0.2795
+      ],
+      "max": [
+       0.2364,
+       0.2868,
+       0.3339
+      ]
+     },
+     "sourceTriangles": 784,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 286980,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 6232,
+   "triangleBudgetPerVariant": 2500
+  },
+  {
+   "id": "fir_sapling",
+   "path": "models/fir_sapling.glb",
+   "source": "polyhaven",
+   "sourceId": "fir_sapling",
+   "sourceUrl": "https://polyhaven.com/a/fir_sapling",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "tree",
+   "triangles": 16939,
+   "maxVariantTriangles": 5764,
+   "bbox": {
+    "min": [
+     -0.6955,
+     0,
+     -0.4444
+    ],
+    "max": [
+     0.4063,
+     1.2979,
+     0.447
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "fir_sapling_branches",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "fir_sapling_twigs",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "fir_sapling_v0",
+     "triangles": 5649,
+     "bbox": {
+      "min": [
+       -0.6955,
+       0,
+       -0.4249
+      ],
+      "max": [
+       0.4063,
+       1.2979,
+       0.447
+      ]
+     },
+     "sourceTriangles": 157402,
+     "reduction": "simplify+decimate",
+     "leafScale": 2.64
+    },
+    {
+     "node": "fir_sapling_v1",
+     "triangles": 5764,
+     "bbox": {
+      "min": [
+       -0.551,
+       0,
+       -0.4444
+      ],
+      "max": [
+       0.1384,
+       0.9636,
+       0.3853
+      ]
+     },
+     "sourceTriangles": 150876,
+     "reduction": "simplify+decimate",
+     "leafScale": 2.55
+    },
+    {
+     "node": "fir_sapling_v2",
+     "triangles": 5526,
+     "bbox": {
+      "min": [
+       -0.3118,
+       0,
+       -0.3751
+      ],
+      "max": [
+       0.3313,
+       0.7344,
+       0.3789
+      ]
+     },
+     "sourceTriangles": 124743,
+     "reduction": "simplify+decimate",
+     "leafScale": 2.34
+    }
+   ],
+   "bytes": 1946728,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 433021,
+   "triangleBudgetPerVariant": 6000,
+   "alphaSource": [
+    "fir_sapling_twigs: twigs_alpha (png) transparent 34%",
+    "fir_sapling_twigs: OPAQUE->MASK (alpha map exists)"
+   ],
+   "notes": "~1 m saplings; needle cards thinned and enlarged ~2.5x"
+  },
+  {
+   "id": "fir_sapling_medium",
+   "path": "models/fir_sapling_medium.glb",
+   "source": "polyhaven",
+   "sourceId": "fir_sapling_medium",
+   "sourceUrl": "https://polyhaven.com/a/fir_sapling_medium",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "tree",
+   "triangles": 34543,
+   "maxVariantTriangles": 11722,
+   "bbox": {
+    "min": [
+     -3.1793,
+     -0.0596,
+     -3.6016
+    ],
+    "max": [
+     2.8307,
+     8.8559,
+     3.7747
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "fir_sapling_medium_branches",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "fir_sapling_medium_twigs",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    },
+    {
+     "name": "fir_sapling_medium_branches_dead",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "fir_sapling_medium_v0",
+     "triangles": 11390,
+     "bbox": {
+      "min": [
+       -2.4938,
+       0.0009,
+       -3.6016
+      ],
+      "max": [
+       2.7168,
+       8.8559,
+       3.7747
+      ]
+     },
+     "sourceTriangles": 685046,
+     "reduction": "simplify+decimate",
+     "leafScale": 4
+    },
+    {
+     "node": "fir_sapling_medium_v1",
+     "triangles": 11431,
+     "bbox": {
+      "min": [
+       -3.1793,
+       -0.0596,
+       -1.894
+      ],
+      "max": [
+       2.2265,
+       6.6659,
+       2.2045
+      ]
+     },
+     "sourceTriangles": 427645,
+     "reduction": "simplify+decimate",
+     "leafScale": 3.33
+    },
+    {
+     "node": "fir_sapling_medium_v2",
+     "triangles": 11722,
+     "bbox": {
+      "min": [
+       -2.2116,
+       0,
+       -2.0627
+      ],
+      "max": [
+       2.8307,
+       7.7576,
+       2.4494
+      ]
+     },
+     "sourceTriangles": 420822,
+     "reduction": "simplify+decimate",
+     "leafScale": 3.25
+    }
+   ],
+   "bytes": 2949524,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_texture_transform"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_texture_transform"
+   ],
+   "sourceTriangles": 1533513,
+   "triangleBudgetPerVariant": 12000,
+   "notes": "6-9 m firs; needle sprig cards thinned to ~6% and enlarged up to 4x to keep canopy coverage, bbox grows up to +40% on one axis. Usable as cryptomeria stand-in"
+  },
+  {
+   "id": "fire_hydrant",
+   "path": "models/fire_hydrant.glb",
+   "source": "polyhaven",
+   "sourceId": "fire_hydrant",
+   "sourceUrl": "https://polyhaven.com/a/fire_hydrant",
+   "authors": [
+    "Gon\u00e7alo Fel\u00edcio"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 5522,
+   "maxVariantTriangles": 2764,
+   "bbox": {
+    "min": [
+     -0.14,
+     0.0001,
+     -0.125
+    ],
+    "max": [
+     0.1328,
+     0.7993,
+     0.1923
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "fire_hydrant",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "fire_hydrant_aged",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "fire_hydrant_v0",
+     "triangles": 2758,
+     "bbox": {
+      "min": [
+       -0.14,
+       0.0001,
+       -0.125
+      ],
+      "max": [
+       0.1328,
+       0.7993,
+       0.1923
+      ]
+     },
+     "sourceTriangles": 43158,
+     "reduction": "simplify"
+    },
+    {
+     "node": "fire_hydrant_v1",
+     "triangles": 2764,
+     "bbox": {
+      "min": [
+       -0.14,
+       0.0001,
+       -0.125
+      ],
+      "max": [
+       0.1328,
+       0.7993,
+       0.1923
+      ]
+     },
+     "sourceTriangles": 43158,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 781712,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 86316,
+   "triangleBudgetPerVariant": 3000,
+   "notes": "two paint variants"
+  },
+  {
+   "id": "flower_empodium",
+   "path": "models/flower_empodium.glb",
+   "source": "polyhaven",
+   "sourceId": "flower_empodium",
+   "sourceUrl": "https://polyhaven.com/a/flower_empodium",
+   "authors": [
+    "Jenelle van Heerden",
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "flower",
+   "triangles": 1756,
+   "maxVariantTriangles": 384,
+   "bbox": {
+    "min": [
+     -0.1163,
+     0,
+     -0.1795
+    ],
+    "max": [
+     0.1204,
+     0.2671,
+     0.1186
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "flower_empodium",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "flower_empodium_v0",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.1163,
+       0,
+       -0.1795
+      ],
+      "max": [
+       0.101,
+       0.2671,
+       0.0713
+      ]
+     },
+     "sourceTriangles": 758,
+     "reduction": "simplify"
+    },
+    {
+     "node": "flower_empodium_v1",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.1014,
+       0,
+       -0.0894
+      ],
+      "max": [
+       0.0801,
+       0.1905,
+       0.1149
+      ]
+     },
+     "sourceTriangles": 758,
+     "reduction": "simplify"
+    },
+    {
+     "node": "flower_empodium_v2",
+     "triangles": 360,
+     "bbox": {
+      "min": [
+       -0.1146,
+       0,
+       -0.0757
+      ],
+      "max": [
+       0.0795,
+       0.168,
+       0.1186
+      ]
+     },
+     "sourceTriangles": 360,
+     "reduction": "none"
+    },
+    {
+     "node": "flower_empodium_v3",
+     "triangles": 244,
+     "bbox": {
+      "min": [
+       -0.0304,
+       0,
+       -0.0695
+      ],
+      "max": [
+       0.0808,
+       0.1469,
+       0.0964
+      ]
+     },
+     "sourceTriangles": 244,
+     "reduction": "none"
+    },
+    {
+     "node": "flower_empodium_v4",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.0958,
+       0,
+       -0.0606
+      ],
+      "max": [
+       0.1204,
+       0.1786,
+       0.097
+      ]
+     },
+     "sourceTriangles": 933,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 143572,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 3053,
+   "triangleBudgetPerVariant": 400
+  },
+  {
+   "id": "flower_gazania",
+   "path": "models/flower_gazania.glb",
+   "source": "polyhaven",
+   "sourceId": "flower_gazania",
+   "sourceUrl": "https://polyhaven.com/a/flower_gazania",
+   "authors": [
+    "James Ray Cock",
+    "Jenelle van Heerden"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "flower",
+   "triangles": 2240,
+   "maxVariantTriangles": 549,
+   "bbox": {
+    "min": [
+     -0.1585,
+     -0.0078,
+     -0.1774
+    ],
+    "max": [
+     0.1465,
+     0.1437,
+     0.1592
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "flower_gazania",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "flower_gazania_v0",
+     "triangles": 549,
+     "bbox": {
+      "min": [
+       -0.1581,
+       -0.0028,
+       -0.1774
+      ],
+      "max": [
+       0.1138,
+       0.1118,
+       0.0629
+      ]
+     },
+     "sourceTriangles": 2728,
+     "reduction": "simplify+decimate",
+     "leafScale": 1.13
+    },
+    {
+     "node": "flower_gazania_v1",
+     "triangles": 541,
+     "bbox": {
+      "min": [
+       -0.1585,
+       -0.0078,
+       -0.1508
+      ],
+      "max": [
+       0.1465,
+       0.1437,
+       0.1592
+      ]
+     },
+     "sourceTriangles": 3540,
+     "reduction": "simplify+decimate",
+     "leafScale": 1.21
+    },
+    {
+     "node": "flower_gazania_v2",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.1128,
+       0.0033,
+       -0.133
+      ],
+      "max": [
+       0.1313,
+       0.0998,
+       0.1316
+      ]
+     },
+     "sourceTriangles": 1348,
+     "reduction": "simplify"
+    },
+    {
+     "node": "flower_gazania_v3",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.0666,
+       0,
+       -0.058
+      ],
+      "max": [
+       0.0716,
+       0.0445,
+       0.0753
+      ]
+     },
+     "sourceTriangles": 416,
+     "reduction": "simplify"
+    },
+    {
+     "node": "flower_gazania_v4",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.1303,
+       0,
+       -0.0506
+      ],
+      "max": [
+       0.1106,
+       0.0685,
+       0.1355
+      ]
+     },
+     "sourceTriangles": 752,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 365840,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 14340,
+   "triangleBudgetPerVariant": 400,
+   "alphaSource": [
+    "flower_gazania: Alpha (png) transparent 65%",
+    "flower_gazania: OPAQUE->MASK (alpha map exists)"
+   ],
+   "notes": "source contains 8 separate pieces; 5 kept; v0/v1 ~550 tris (over 400): leaf thinning stopped early to keep the flower heads"
+  },
+  {
+   "id": "flower_ursinia",
+   "path": "models/flower_ursinia.glb",
+   "source": "polyhaven",
+   "sourceId": "flower_ursinia",
+   "sourceUrl": "https://polyhaven.com/a/flower_ursinia",
+   "authors": [
+    "Jenelle van Heerden",
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "flower",
+   "triangles": 1947,
+   "maxVariantTriangles": 416,
+   "bbox": {
+    "min": [
+     -0.2964,
+     0,
+     -0.1429
+    ],
+    "max": [
+     0.1217,
+     0.1482,
+     0.1802
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "flower_ursinia",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "flower_ursinia_v0",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.2964,
+       0.0058,
+       -0.1429
+      ],
+      "max": [
+       0.1165,
+       0.1279,
+       0.1802
+      ]
+     },
+     "sourceTriangles": 10635,
+     "reduction": "simplify"
+    },
+    {
+     "node": "flower_ursinia_v1",
+     "triangles": 416,
+     "bbox": {
+      "min": [
+       -0.1391,
+       0.0002,
+       -0.1096
+      ],
+      "max": [
+       0.1217,
+       0.1482,
+       0.089
+      ]
+     },
+     "sourceTriangles": 4259,
+     "reduction": "simplify"
+    },
+    {
+     "node": "flower_ursinia_v2",
+     "triangles": 383,
+     "bbox": {
+      "min": [
+       -0.2114,
+       0.0002,
+       -0.0953
+      ],
+      "max": [
+       0.0639,
+       0.1305,
+       0.1589
+      ]
+     },
+     "sourceTriangles": 5808,
+     "reduction": "simplify"
+    },
+    {
+     "node": "flower_ursinia_v3",
+     "triangles": 385,
+     "bbox": {
+      "min": [
+       -0.0897,
+       0.0004,
+       -0.098
+      ],
+      "max": [
+       0.0963,
+       0.1331,
+       0.0527
+      ]
+     },
+     "sourceTriangles": 2267,
+     "reduction": "simplify"
+    },
+    {
+     "node": "flower_ursinia_v4",
+     "triangles": 379,
+     "bbox": {
+      "min": [
+       -0.1066,
+       0,
+       -0.1165
+      ],
+      "max": [
+       0.0309,
+       0.0743,
+       0.0408
+      ]
+     },
+     "sourceTriangles": 1964,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 227364,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 24933,
+   "triangleBudgetPerVariant": 400
+  },
+  {
+   "id": "grass_bermuda_01",
+   "path": "models/grass_bermuda_01.glb",
+   "source": "polyhaven",
+   "sourceId": "grass_bermuda_01",
+   "sourceUrl": "https://polyhaven.com/a/grass_bermuda_01",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "grass",
+   "triangles": 454,
+   "maxVariantTriangles": 268,
+   "bbox": {
+    "min": [
+     -0.0413,
+     0,
+     -0.0425
+    ],
+    "max": [
+     0.03,
+     0.1522,
+     0.067
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "grass_bermuda_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "grass_bermuda_01_v0",
+     "triangles": 20,
+     "bbox": {
+      "min": [
+       -0.0331,
+       0,
+       -0.0425
+      ],
+      "max": [
+       0.0239,
+       0.0667,
+       0.0491
+      ]
+     },
+     "sourceTriangles": 20,
+     "reduction": "none"
+    },
+    {
+     "node": "grass_bermuda_01_v1",
+     "triangles": 30,
+     "bbox": {
+      "min": [
+       -0.0107,
+       0,
+       -0.0105
+      ],
+      "max": [
+       0.03,
+       0.113,
+       0.0156
+      ]
+     },
+     "sourceTriangles": 30,
+     "reduction": "none"
+    },
+    {
+     "node": "grass_bermuda_01_v2",
+     "triangles": 128,
+     "bbox": {
+      "min": [
+       -0.0189,
+       0,
+       -0.0142
+      ],
+      "max": [
+       0.0183,
+       0.0923,
+       0.0303
+      ]
+     },
+     "sourceTriangles": 128,
+     "reduction": "none"
+    },
+    {
+     "node": "grass_bermuda_01_v3",
+     "triangles": 268,
+     "bbox": {
+      "min": [
+       -0.0413,
+       0,
+       -0.0162
+      ],
+      "max": [
+       0.0284,
+       0.1522,
+       0.067
+      ]
+     },
+     "sourceTriangles": 268,
+     "reduction": "none"
+    },
+    {
+     "node": "grass_bermuda_01_v4",
+     "triangles": 8,
+     "bbox": {
+      "min": [
+       -0.0343,
+       0,
+       -0.0137
+      ],
+      "max": [
+       0.0168,
+       0.0746,
+       0.0082
+      ]
+     },
+     "sourceTriangles": 8,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 142420,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 941,
+   "triangleBudgetPerVariant": 400,
+   "alphaSource": [
+    "grass_bermuda_01: Alpha (png) transparent 92%",
+    "grass_bermuda_01: OPAQUE->MASK (alpha map exists)"
+   ],
+   "notes": "source contains 13 separate pieces; 5 kept"
+  },
+  {
+   "id": "grass_medium_01",
+   "path": "models/grass_medium_01.glb",
+   "source": "polyhaven",
+   "sourceId": "grass_medium_01",
+   "sourceUrl": "https://polyhaven.com/a/grass_medium_01",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "grass",
+   "triangles": 1782,
+   "maxVariantTriangles": 384,
+   "bbox": {
+    "min": [
+     -0.5166,
+     0,
+     -0.1015
+    ],
+    "max": [
+     0.2119,
+     0.3225,
+     0.2001
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "grass_medium_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "grass_medium_01_v0",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.5166,
+       0.0081,
+       -0.1015
+      ],
+      "max": [
+       0.1153,
+       0.1515,
+       0.2001
+      ]
+     },
+     "sourceTriangles": 11048,
+     "reduction": "simplify"
+    },
+    {
+     "node": "grass_medium_01_v1",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       0.0311,
+       0.0188,
+       -0.005
+      ],
+      "max": [
+       0.2119,
+       0.2177,
+       0.1512
+      ]
+     },
+     "sourceTriangles": 2287,
+     "reduction": "simplify"
+    },
+    {
+     "node": "grass_medium_01_v2",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.0782,
+       0.0008,
+       -0.0852
+      ],
+      "max": [
+       0.0902,
+       0.1404,
+       0.0699
+      ]
+     },
+     "sourceTriangles": 833,
+     "reduction": "simplify"
+    },
+    {
+     "node": "grass_medium_01_v3",
+     "triangles": 290,
+     "bbox": {
+      "min": [
+       -0.0807,
+       0,
+       -0.0737
+      ],
+      "max": [
+       0.0802,
+       0.3225,
+       0.0848
+      ]
+     },
+     "sourceTriangles": 290,
+     "reduction": "none"
+    },
+    {
+     "node": "grass_medium_01_v4",
+     "triangles": 340,
+     "bbox": {
+      "min": [
+       -0.0654,
+       0,
+       -0.0496
+      ],
+      "max": [
+       0.0877,
+       0.2363,
+       0.0786
+      ]
+     },
+     "sourceTriangles": 340,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 331172,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 24730,
+   "triangleBudgetPerVariant": 400,
+   "notes": "source contains 10 separate pieces; 5 kept; v0 is a patch of several small clumps"
+  },
+  {
+   "id": "grass_medium_02",
+   "path": "models/grass_medium_02.glb",
+   "source": "polyhaven",
+   "sourceId": "grass_medium_02",
+   "sourceUrl": "https://polyhaven.com/a/grass_medium_02",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "grass",
+   "triangles": 1171,
+   "maxVariantTriangles": 403,
+   "bbox": {
+    "min": [
+     -0.4093,
+     0,
+     -0.1798
+    ],
+    "max": [
+     0.4417,
+     0.4053,
+     0.2053
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "grass_medium_02",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "grass_medium_02_v0",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.4093,
+       0.0027,
+       -0.1798
+      ],
+      "max": [
+       0.4417,
+       0.4053,
+       0.2053
+      ]
+     },
+     "sourceTriangles": 5368,
+     "reduction": "simplify"
+    },
+    {
+     "node": "grass_medium_02_v1",
+     "triangles": 403,
+     "bbox": {
+      "min": [
+       -0.0588,
+       0,
+       -0.1042
+      ],
+      "max": [
+       0.1146,
+       0.176,
+       0.091
+      ]
+     },
+     "sourceTriangles": 1760,
+     "reduction": "simplify"
+    },
+    {
+     "node": "grass_medium_02_v2",
+     "triangles": 384,
+     "bbox": {
+      "min": [
+       -0.0563,
+       0,
+       -0.0563
+      ],
+      "max": [
+       0.0616,
+       0.1565,
+       0.0635
+      ]
+     },
+     "sourceTriangles": 714,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 119488,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 7842,
+   "triangleBudgetPerVariant": 400,
+   "notes": "v0 is a patch of several small clumps"
+  },
+  {
+   "id": "island_tree_01",
+   "path": "models/island_tree_01.glb",
+   "source": "polyhaven",
+   "sourceId": "island_tree_01",
+   "sourceUrl": "https://polyhaven.com/a/island_tree_01",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "tree",
+   "triangles": 11460,
+   "maxVariantTriangles": 11460,
+   "bbox": {
+    "min": [
+     -2.429,
+     0.0039,
+     -2.4096
+    ],
+    "max": [
+     2.3485,
+     5.0454,
+     2.3186
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "island_tree_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "island_tree_01_leaves",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    },
+    {
+     "name": "island_tree_01_branches",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "island_tree_01_v0",
+     "triangles": 11460,
+     "bbox": {
+      "min": [
+       -2.429,
+       0.0039,
+       -2.4096
+      ],
+      "max": [
+       2.3485,
+       5.0454,
+       2.3186
+      ]
+     },
+     "sourceTriangles": 1599403,
+     "reduction": "simplify+decimate",
+     "leafScale": 4
+    }
+   ],
+   "bytes": 1787848,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_texture_transform"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_texture_transform"
+   ],
+   "sourceTriangles": 1599403,
+   "triangleBudgetPerVariant": 12000,
+   "notes": "leaves thinned to ~10% and enlarged up to 4x"
+  },
+  {
+   "id": "island_tree_02",
+   "path": "models/island_tree_02.glb",
+   "source": "polyhaven",
+   "sourceId": "island_tree_02",
+   "sourceUrl": "https://polyhaven.com/a/island_tree_02",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "tree",
+   "triangles": 11564,
+   "maxVariantTriangles": 11564,
+   "bbox": {
+    "min": [
+     -1.8791,
+     0,
+     -1.0629
+    ],
+    "max": [
+     2.0528,
+     3.4182,
+     2.9642
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "island_tree_02",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "island_tree_02_leaves",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    },
+    {
+     "name": "island_tree_02_branches",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "island_tree_02_v0",
+     "triangles": 11564,
+     "bbox": {
+      "min": [
+       -1.8791,
+       0,
+       -1.0629
+      ],
+      "max": [
+       2.0528,
+       3.4182,
+       2.9642
+      ]
+     },
+     "sourceTriangles": 1072213,
+     "reduction": "simplify+decimate",
+     "leafScale": 3.29
+    }
+   ],
+   "bytes": 1736112,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_texture_transform"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_texture_transform"
+   ],
+   "sourceTriangles": 1072213,
+   "triangleBudgetPerVariant": 12000,
+   "notes": "leaves thinned and enlarged ~3.2x"
+  },
+  {
+   "id": "island_tree_03",
+   "path": "models/island_tree_03.glb",
+   "source": "polyhaven",
+   "sourceId": "island_tree_03",
+   "sourceUrl": "https://polyhaven.com/a/island_tree_03",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "tree",
+   "triangles": 11507,
+   "maxVariantTriangles": 11507,
+   "bbox": {
+    "min": [
+     -0.7913,
+     0.0029,
+     -1.3345
+    ],
+    "max": [
+     2.1358,
+     2.5846,
+     1.564
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "island_tree_03",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "island_tree_03_leaves",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    },
+    {
+     "name": "island_tree_03_branches",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "island_tree_03_v0",
+     "triangles": 11507,
+     "bbox": {
+      "min": [
+       -0.7913,
+       0.0029,
+       -1.3345
+      ],
+      "max": [
+       2.1358,
+       2.5846,
+       1.564
+      ]
+     },
+     "sourceTriangles": 2085320,
+     "reduction": "simplify+decimate",
+     "leafScale": 4
+    }
+   ],
+   "bytes": 1678748,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_texture_transform"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_texture_transform"
+   ],
+   "sourceTriangles": 2085320,
+   "triangleBudgetPerVariant": 12000,
+   "notes": "includes a small patch of ground at the base; leaves thinned and enlarged up to 4x"
+  },
+  {
+   "id": "large_iron_gate",
+   "path": "models/large_iron_gate.glb",
+   "source": "polyhaven",
+   "sourceId": "large_iron_gate",
+   "sourceUrl": "https://polyhaven.com/a/large_iron_gate",
+   "authors": [
+    "Josh Dean"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2878,
+   "maxVariantTriangles": 2878,
+   "bbox": {
+    "min": [
+     -1.475,
+     0,
+     -0.0361
+    ],
+    "max": [
+     1.475,
+     2.9279,
+     0.0597
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "large_iron_gate",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false
+    }
+   ],
+   "variants": [
+    {
+     "node": "large_iron_gate_v0",
+     "triangles": 2878,
+     "bbox": {
+      "min": [
+       -1.475,
+       0,
+       -0.0361
+      ],
+      "max": [
+       1.475,
+       2.9279,
+       0.0597
+      ]
+     },
+     "sourceTriangles": 38140,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 500168,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 38140,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "metal_trash_can",
+   "path": "models/metal_trash_can.glb",
+   "source": "polyhaven",
+   "sourceId": "metal_trash_can",
+   "sourceUrl": "https://polyhaven.com/a/metal_trash_can",
+   "authors": [
+    "GurJas Studios"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 5758,
+   "maxVariantTriangles": 2879,
+   "bbox": {
+    "min": [
+     -0.2614,
+     0,
+     -0.2801
+    ],
+    "max": [
+     0.5159,
+     0.9062,
+     0.2742
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "metal_trash_can",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "metal_trash_can_rust",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "metal_trash_can_v0",
+     "triangles": 2879,
+     "bbox": {
+      "min": [
+       -0.2613,
+       0,
+       -0.2769
+      ],
+      "max": [
+       0.5104,
+       0.9062,
+       0.2713
+      ]
+     },
+     "sourceTriangles": 7532,
+     "reduction": "simplify"
+    },
+    {
+     "node": "metal_trash_can_v1",
+     "triangles": 2879,
+     "bbox": {
+      "min": [
+       -0.2614,
+       0,
+       -0.2801
+      ],
+      "max": [
+       0.5159,
+       0.9062,
+       0.2742
+      ]
+     },
+     "sourceTriangles": 6428,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 1103908,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 13960,
+   "triangleBudgetPerVariant": 3000,
+   "notes": "two cans (rusty and clean variants)"
+  },
+  {
+   "id": "moss_01",
+   "path": "models/moss_01.glb",
+   "source": "polyhaven",
+   "sourceId": "moss_01",
+   "sourceUrl": "https://polyhaven.com/a/moss_01",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "grass",
+   "triangles": 204,
+   "maxVariantTriangles": 90,
+   "bbox": {
+    "min": [
+     -0.0394,
+     0,
+     -0.0101
+    ],
+    "max": [
+     0.0332,
+     0.0372,
+     0.0188
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "moss_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "moss_01_v0",
+     "triangles": 24,
+     "bbox": {
+      "min": [
+       -0.0089,
+       0,
+       -0.0101
+      ],
+      "max": [
+       0.0053,
+       0.026,
+       0.0059
+      ]
+     },
+     "sourceTriangles": 24,
+     "reduction": "none"
+    },
+    {
+     "node": "moss_01_v1",
+     "triangles": 56,
+     "bbox": {
+      "min": [
+       -0.0394,
+       0,
+       -0.0081
+      ],
+      "max": [
+       0.0077,
+       0.0312,
+       0.0098
+      ]
+     },
+     "sourceTriangles": 56,
+     "reduction": "none"
+    },
+    {
+     "node": "moss_01_v2",
+     "triangles": 90,
+     "bbox": {
+      "min": [
+       -0.0378,
+       0,
+       -0.0075
+      ],
+      "max": [
+       0.0332,
+       0.0372,
+       0.0064
+      ]
+     },
+     "sourceTriangles": 90,
+     "reduction": "none"
+    },
+    {
+     "node": "moss_01_v3",
+     "triangles": 14,
+     "bbox": {
+      "min": [
+       -0.0287,
+       0,
+       -0.0064
+      ],
+      "max": [
+       0.0039,
+       0.0169,
+       0.0188
+      ]
+     },
+     "sourceTriangles": 14,
+     "reduction": "none"
+    },
+    {
+     "node": "moss_01_v4",
+     "triangles": 20,
+     "bbox": {
+      "min": [
+       -0.0069,
+       0,
+       -0.0047
+      ],
+      "max": [
+       0.0042,
+       0.0216,
+       0.008
+      ]
+     },
+     "sourceTriangles": 20,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 92804,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 204,
+   "triangleBudgetPerVariant": 400,
+   "notes": "very small (1-7 cm) moss/fern tufts"
+  },
+  {
+   "id": "namaqualand_boulder_02",
+   "path": "models/namaqualand_boulder_02.glb",
+   "source": "polyhaven",
+   "sourceId": "namaqualand_boulder_02",
+   "sourceUrl": "https://polyhaven.com/a/namaqualand_boulder_02",
+   "authors": [
+    "Greg Zaal",
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "rock",
+   "triangles": 1439,
+   "maxVariantTriangles": 1439,
+   "bbox": {
+    "min": [
+     -1.4178,
+     0.0092,
+     -0.7981
+    ],
+    "max": [
+     1.0939,
+     0.8788,
+     0.4298
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "boulder_02",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "namaqualand_boulder_02_v0",
+     "triangles": 1439,
+     "bbox": {
+      "min": [
+       -1.4178,
+       0.0092,
+       -0.7981
+      ],
+      "max": [
+       1.0939,
+       0.8788,
+       0.4298
+      ]
+     },
+     "sourceTriangles": 97964,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 757608,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 97964,
+   "triangleBudgetPerVariant": 1500
+  },
+  {
+   "id": "nettle_plant",
+   "path": "models/nettle_plant.glb",
+   "source": "polyhaven",
+   "sourceId": "nettle_plant",
+   "sourceUrl": "https://polyhaven.com/a/nettle_plant",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 10688,
+   "maxVariantTriangles": 2400,
+   "bbox": {
+    "min": [
+     -0.0521,
+     0,
+     -0.0503
+    ],
+    "max": [
+     0.0515,
+     0.2168,
+     0.045
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "nettle_plant",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "nettle_plant_v0",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.0521,
+       0,
+       -0.0451
+      ],
+      "max": [
+       0.0515,
+       0.2168,
+       0.045
+      ]
+     },
+     "sourceTriangles": 6984,
+     "reduction": "simplify"
+    },
+    {
+     "node": "nettle_plant_v1",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.0408,
+       0,
+       -0.0503
+      ],
+      "max": [
+       0.0415,
+       0.1926,
+       0.0443
+      ]
+     },
+     "sourceTriangles": 8080,
+     "reduction": "simplify"
+    },
+    {
+     "node": "nettle_plant_v2",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.0201,
+       0,
+       -0.0335
+      ],
+      "max": [
+       0.0454,
+       0.1046,
+       0.0327
+      ]
+     },
+     "sourceTriangles": 5664,
+     "reduction": "simplify"
+    },
+    {
+     "node": "nettle_plant_v3",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.0309,
+       0,
+       -0.023
+      ],
+      "max": [
+       0.0333,
+       0.0626,
+       0.0205
+      ]
+     },
+     "sourceTriangles": 3592,
+     "reduction": "simplify"
+    },
+    {
+     "node": "nettle_plant_v4",
+     "triangles": 1088,
+     "bbox": {
+      "min": [
+       -0.0295,
+       0,
+       -0.0183
+      ],
+      "max": [
+       0.0302,
+       0.0217,
+       0.0202
+      ]
+     },
+     "sourceTriangles": 1088,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 537004,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 31304,
+   "triangleBudgetPerVariant": 2500,
+   "notes": "source contains 6 separate pieces; 5 kept"
+  },
+  {
+   "id": "pachira_aquatica_01",
+   "path": "models/pachira_aquatica_01.glb",
+   "source": "polyhaven",
+   "sourceId": "pachira_aquatica_01",
+   "sourceUrl": "https://polyhaven.com/a/pachira_aquatica_01",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 9646,
+   "maxVariantTriangles": 2447,
+   "bbox": {
+    "min": [
+     -0.4858,
+     0,
+     -0.5919
+    ],
+    "max": [
+     0.6161,
+     1.8966,
+     0.4051
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "pachira_aquatica_01_bark",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "pachira_aquatica_01_leaves",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "pachira_aquatica_01_v0",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.3576,
+       0,
+       -0.5536
+      ],
+      "max": [
+       0.6161,
+       1.149,
+       0.3701
+      ]
+     },
+     "sourceTriangles": 20551,
+     "reduction": "simplify"
+    },
+    {
+     "node": "pachira_aquatica_01_v1",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.4858,
+       0,
+       -0.5919
+      ],
+      "max": [
+       0.5624,
+       1.8966,
+       0.4051
+      ]
+     },
+     "sourceTriangles": 28105,
+     "reduction": "simplify"
+    },
+    {
+     "node": "pachira_aquatica_01_v2",
+     "triangles": 2447,
+     "bbox": {
+      "min": [
+       -0.3276,
+       0,
+       -0.2635
+      ],
+      "max": [
+       0.4163,
+       1.3015,
+       0.383
+      ]
+     },
+     "sourceTriangles": 23167,
+     "reduction": "simplify"
+    },
+    {
+     "node": "pachira_aquatica_01_v3",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.2422,
+       0,
+       -0.2139
+      ],
+      "max": [
+       0.261,
+       0.7348,
+       0.3935
+      ]
+     },
+     "sourceTriangles": 5091,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 528660,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 76914,
+   "triangleBudgetPerVariant": 2500,
+   "alphaSource": [
+    "pachira_aquatica_01_leaves: leaves_alpha (png) transparent 66%",
+    "pachira_aquatica_01_leaves: OPAQUE->MASK (alpha map exists)"
+   ]
+  },
+  {
+   "id": "painted_wooden_bench",
+   "path": "models/painted_wooden_bench.glb",
+   "source": "polyhaven",
+   "sourceId": "painted_wooden_bench",
+   "sourceUrl": "https://polyhaven.com/a/painted_wooden_bench",
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 630,
+   "maxVariantTriangles": 630,
+   "bbox": {
+    "min": [
+     -0.5824,
+     0,
+     -0.3459
+    ],
+    "max": [
+     0.5825,
+     0.8893,
+     0.1507
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "painted_wooden_bench",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "painted_wooden_bench_v0",
+     "triangles": 630,
+     "bbox": {
+      "min": [
+       -0.5824,
+       0,
+       -0.3459
+      ],
+      "max": [
+       0.5825,
+       0.8893,
+       0.1507
+      ]
+     },
+     "sourceTriangles": 630,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 346444,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 630,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "periwinkle_plant",
+   "path": "models/periwinkle_plant.glb",
+   "source": "polyhaven",
+   "sourceId": "periwinkle_plant",
+   "sourceUrl": "https://polyhaven.com/a/periwinkle_plant",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "flower",
+   "triangles": 11061,
+   "maxVariantTriangles": 2400,
+   "bbox": {
+    "min": [
+     -0.1364,
+     0,
+     -0.1903
+    ],
+    "max": [
+     0.1244,
+     0.4107,
+     0.1304
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "periwinkle_plant",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "periwinkle_plant_v0",
+     "triangles": 2395,
+     "bbox": {
+      "min": [
+       -0.1364,
+       0,
+       -0.1903
+      ],
+      "max": [
+       0.1244,
+       0.3972,
+       0.1304
+      ]
+     },
+     "sourceTriangles": 11252,
+     "reduction": "simplify"
+    },
+    {
+     "node": "periwinkle_plant_v1",
+     "triangles": 2389,
+     "bbox": {
+      "min": [
+       -0.108,
+       0,
+       -0.1134
+      ],
+      "max": [
+       0.1232,
+       0.4107,
+       0.1114
+      ]
+     },
+     "sourceTriangles": 9096,
+     "reduction": "simplify"
+    },
+    {
+     "node": "periwinkle_plant_v2",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.0653,
+       0,
+       -0.0788
+      ],
+      "max": [
+       0.0458,
+       0.2058,
+       0.0621
+      ]
+     },
+     "sourceTriangles": 3078,
+     "reduction": "simplify"
+    },
+    {
+     "node": "periwinkle_plant_v3",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.0821,
+       0,
+       -0.0872
+      ],
+      "max": [
+       0.0737,
+       0.265,
+       0.097
+      ]
+     },
+     "sourceTriangles": 4108,
+     "reduction": "simplify"
+    },
+    {
+     "node": "periwinkle_plant_v4",
+     "triangles": 1478,
+     "bbox": {
+      "min": [
+       -0.0601,
+       0,
+       -0.034
+      ],
+      "max": [
+       0.0428,
+       0.1597,
+       0.0555
+      ]
+     },
+     "sourceTriangles": 1478,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 984692,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 34350,
+   "triangleBudgetPerVariant": 2500,
+   "notes": "source contains 6 separate pieces; 5 kept; over the 400-tri flower budget on purpose: at 400 the stems and flowers were destroyed, kept at <=2400 per variant"
+  },
+  {
+   "id": "pine_sapling_small",
+   "path": "models/pine_sapling_small.glb",
+   "source": "polyhaven",
+   "sourceId": "pine_sapling_small",
+   "sourceUrl": "https://polyhaven.com/a/pine_sapling_small",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "tree",
+   "triangles": 17254,
+   "maxVariantTriangles": 5940,
+   "bbox": {
+    "min": [
+     -0.4161,
+     0,
+     -0.424
+    ],
+    "max": [
+     0.437,
+     1.311,
+     0.4251
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "pine_sapling_small_bark",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "pine_sapling_small_twig",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "pine_sapling_small_v0",
+     "triangles": 5940,
+     "bbox": {
+      "min": [
+       -0.4161,
+       0,
+       -0.424
+      ],
+      "max": [
+       0.437,
+       1.311,
+       0.3573
+      ]
+     },
+     "sourceTriangles": 142506,
+     "reduction": "simplify+decimate",
+     "leafScale": 1.84
+    },
+    {
+     "node": "pine_sapling_small_v1",
+     "triangles": 5575,
+     "bbox": {
+      "min": [
+       -0.2729,
+       0,
+       -0.3591
+      ],
+      "max": [
+       0.266,
+       1.0524,
+       0.4251
+      ]
+     },
+     "sourceTriangles": 122235,
+     "reduction": "simplify+decimate",
+     "leafScale": 1.75
+    },
+    {
+     "node": "pine_sapling_small_v2",
+     "triangles": 5739,
+     "bbox": {
+      "min": [
+       -0.2315,
+       0,
+       -0.3437
+      ],
+      "max": [
+       0.3208,
+       0.9952,
+       0.2825
+      ]
+     },
+     "sourceTriangles": 133403,
+     "reduction": "simplify+decimate",
+     "leafScale": 1.8
+    }
+   ],
+   "bytes": 1826468,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 398144,
+   "triangleBudgetPerVariant": 6000,
+   "alphaSource": [
+    "pine_sapling_small_twig: twig_alpha (png) transparent 11%"
+   ],
+   "notes": "~1 m saplings; needle cards thinned and enlarged ~1.8x"
+  },
+  {
+   "id": "planter_box_01",
+   "path": "models/planter_box_01.glb",
+   "source": "polyhaven",
+   "sourceId": "planter_box_01",
+   "sourceUrl": "https://polyhaven.com/a/planter_box_01",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2879,
+   "maxVariantTriangles": 2879,
+   "bbox": {
+    "min": [
+     -0.4317,
+     0,
+     -0.1867
+    ],
+    "max": [
+     0.4809,
+     0.425,
+     0.2269
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "planter_box_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "planter_box_01_v0",
+     "triangles": 2879,
+     "bbox": {
+      "min": [
+       -0.4317,
+       0,
+       -0.1867
+      ],
+      "max": [
+       0.4809,
+       0.425,
+       0.2269
+      ]
+     },
+     "sourceTriangles": 8094,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 470700,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 8094,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "planter_pot_clay",
+   "path": "models/planter_pot_clay.glb",
+   "source": "polyhaven",
+   "sourceId": "planter_pot_clay",
+   "sourceUrl": "https://polyhaven.com/a/planter_pot_clay",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.1203,
+     0,
+     -0.128
+    ],
+    "max": [
+     0.1457,
+     0.2219,
+     0.1354
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "planter_pot_clay",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "planter_pot_clay_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.1203,
+       0,
+       -0.128
+      ],
+      "max": [
+       0.1457,
+       0.2219,
+       0.1354
+      ]
+     },
+     "sourceTriangles": 3080,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 302468,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 3080,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "plastic_monobloc_chair_01",
+   "path": "models/plastic_monobloc_chair_01.glb",
+   "source": "polyhaven",
+   "sourceId": "plastic_monobloc_chair_01",
+   "sourceUrl": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+   "authors": [
+    "Kuutti Siitonen"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.3209,
+     0,
+     -0.3134
+    ],
+    "max": [
+     0.3209,
+     0.8798,
+     0.3142
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "plastic_monobloc_chair_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "plastic_monobloc_chair_01_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.3209,
+       0,
+       -0.3134
+      ],
+      "max": [
+       0.3209,
+       0.8798,
+       0.3142
+      ]
+     },
+     "sourceTriangles": 3356,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 391316,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 3356,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "potted_plant_01",
+   "path": "models/potted_plant_01.glb",
+   "source": "polyhaven",
+   "sourceId": "potted_plant_01",
+   "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 2808,
+   "maxVariantTriangles": 2808,
+   "bbox": {
+    "min": [
+     -0.3441,
+     0.0149,
+     -0.3771
+    ],
+    "max": [
+     0.233,
+     1.3525,
+     0.2851
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "potted_plant_01_pot",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "potted_plant_01_leaves",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "potted_plant_01_v0",
+     "triangles": 2808,
+     "bbox": {
+      "min": [
+       -0.3441,
+       0.0149,
+       -0.3771
+      ],
+      "max": [
+       0.233,
+       1.3525,
+       0.2851
+      ]
+     },
+     "sourceTriangles": 176226,
+     "reduction": "simplify+decimate",
+     "leafScale": 1.35
+    }
+   ],
+   "bytes": 761144,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 176226,
+   "triangleBudgetPerVariant": 3000,
+   "alphaSource": [
+    "potted_plant_01_leaves: leaves_alpha (png) transparent 34%"
+   ],
+   "notes": "pot + plant in one variant; slightly over the 2.5k shrub budget (3k prop budget used)"
+  },
+  {
+   "id": "potted_plant_02",
+   "path": "models/potted_plant_02.glb",
+   "source": "polyhaven",
+   "sourceId": "potted_plant_02",
+   "sourceUrl": "https://polyhaven.com/a/potted_plant_02",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 2846,
+   "maxVariantTriangles": 2846,
+   "bbox": {
+    "min": [
+     -0.3967,
+     0.0012,
+     -0.4185
+    ],
+    "max": [
+     0.3045,
+     0.8401,
+     0.2355
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "potted_plant_02_pot",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "potted_plant_02_leaves",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "potted_plant_02_v0",
+     "triangles": 2846,
+     "bbox": {
+      "min": [
+       -0.3967,
+       0.0012,
+       -0.4185
+      ],
+      "max": [
+       0.3045,
+       0.8401,
+       0.2355
+      ]
+     },
+     "sourceTriangles": 69806,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 600036,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 69806,
+   "triangleBudgetPerVariant": 3000,
+   "notes": "pot + plant in one variant; slightly over the 2.5k shrub budget (3k prop budget used); pot is visibly faceted"
+  },
+  {
+   "id": "potted_plant_04",
+   "path": "models/potted_plant_04.glb",
+   "source": "polyhaven",
+   "sourceId": "potted_plant_04",
+   "sourceUrl": "https://polyhaven.com/a/potted_plant_04",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2877,
+   "maxVariantTriangles": 2877,
+   "bbox": {
+    "min": [
+     -0.083,
+     0,
+     -0.0823
+    ],
+    "max": [
+     0.0835,
+     0.2672,
+     0.1008
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "potted_plant_04",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "potted_plant_04_v0",
+     "triangles": 2877,
+     "bbox": {
+      "min": [
+       -0.083,
+       0,
+       -0.0823
+      ],
+      "max": [
+       0.0835,
+       0.2672,
+       0.1008
+      ]
+     },
+     "sourceTriangles": 8929,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 481960,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 8929,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "rock_07",
+   "path": "models/rock_07.glb",
+   "source": "polyhaven",
+   "sourceId": "rock_07",
+   "sourceUrl": "https://polyhaven.com/a/rock_07",
+   "authors": [
+    "Jenelle van Heerden"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "rock",
+   "triangles": 1436,
+   "maxVariantTriangles": 1436,
+   "bbox": {
+    "min": [
+     -0.0861,
+     0.0003,
+     -0.2326
+    ],
+    "max": [
+     0.0814,
+     0.1437,
+     0.0872
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "rock_07",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "rock_07_v0",
+     "triangles": 1436,
+     "bbox": {
+      "min": [
+       -0.0861,
+       0.0003,
+       -0.2326
+      ],
+      "max": [
+       0.0814,
+       0.1437,
+       0.0872
+      ]
+     },
+     "sourceTriangles": 14844,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 387916,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 14844,
+   "triangleBudgetPerVariant": 1500,
+   "notes": "small rock (32 cm)"
+  },
+  {
+   "id": "rock_09",
+   "path": "models/rock_09.glb",
+   "source": "polyhaven",
+   "sourceId": "rock_09",
+   "sourceUrl": "https://polyhaven.com/a/rock_09",
+   "authors": [
+    "Jenelle van Heerden"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "rock",
+   "triangles": 1438,
+   "maxVariantTriangles": 1438,
+   "bbox": {
+    "min": [
+     -0.0436,
+     0.0001,
+     -0.0951
+    ],
+    "max": [
+     0.0301,
+     0.0327,
+     0.0496
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "rock_09",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "rock_09_v0",
+     "triangles": 1438,
+     "bbox": {
+      "min": [
+       -0.0436,
+       0.0001,
+       -0.0951
+      ],
+      "max": [
+       0.0301,
+       0.0327,
+       0.0496
+      ]
+     },
+     "sourceTriangles": 12416,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 350132,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 12416,
+   "triangleBudgetPerVariant": 1500,
+   "notes": "small stone (14 cm): scale up for boulders"
+  },
+  {
+   "id": "rock_moss_set_01",
+   "path": "models/rock_moss_set_01.glb",
+   "source": "polyhaven",
+   "sourceId": "rock_moss_set_01",
+   "sourceUrl": "https://polyhaven.com/a/rock_moss_set_01",
+   "authors": [
+    "Kless Gyzen"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "rock",
+   "triangles": 8636,
+   "maxVariantTriangles": 1440,
+   "bbox": {
+    "min": [
+     -1.172,
+     0,
+     -1.8997
+    ],
+    "max": [
+     1.8167,
+     1.7683,
+     1.8773
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "rock_moss_set_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "rock_moss_set_01_v0",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.9309,
+       0,
+       -1.8997
+      ],
+      "max": [
+       1.3067,
+       1.4727,
+       1.4647
+      ]
+     },
+     "sourceTriangles": 11000,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_01_v1",
+     "triangles": 1436,
+     "bbox": {
+      "min": [
+       -0.8314,
+       0,
+       -1.3765
+      ],
+      "max": [
+       1.8167,
+       1.2555,
+       1.8773
+      ]
+     },
+     "sourceTriangles": 10996,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_01_v2",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -1.1618,
+       0.005,
+       -1.1443
+      ],
+      "max": [
+       0.9464,
+       1.0997,
+       0.934
+      ]
+     },
+     "sourceTriangles": 5000,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_01_v3",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -1.1018,
+       0.0072,
+       -1.4264
+      ],
+      "max": [
+       0.712,
+       1.2049,
+       1.5706
+      ]
+     },
+     "sourceTriangles": 16548,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_01_v4",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -1.172,
+       0,
+       -1.2458
+      ],
+      "max": [
+       0.954,
+       1.2588,
+       1.5074
+      ]
+     },
+     "sourceTriangles": 8994,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_01_v5",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.8185,
+       0.0052,
+       -0.5837
+      ],
+      "max": [
+       1.3092,
+       1.7683,
+       1.3785
+      ]
+     },
+     "sourceTriangles": 10589,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 554692,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 63127,
+   "triangleBudgetPerVariant": 1500
+  },
+  {
+   "id": "rock_moss_set_02",
+   "path": "models/rock_moss_set_02.glb",
+   "source": "polyhaven",
+   "sourceId": "rock_moss_set_02",
+   "sourceUrl": "https://polyhaven.com/a/rock_moss_set_02",
+   "authors": [
+    "Kless Gyzen"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "rock",
+   "triangles": 10078,
+   "maxVariantTriangles": 1440,
+   "bbox": {
+    "min": [
+     -1.3428,
+     0,
+     -1.0729
+    ],
+    "max": [
+     1.1226,
+     1.3076,
+     1.0267
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "rock_moss_set_02",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "rock_moss_set_02_v0",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -1.3428,
+       0,
+       -0.4999
+      ],
+      "max": [
+       0.6109,
+       1.3076,
+       1.0267
+      ]
+     },
+     "sourceTriangles": 8000,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_02_v1",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.7135,
+       0,
+       -0.8343
+      ],
+      "max": [
+       0.866,
+       0.736,
+       0.6067
+      ]
+     },
+     "sourceTriangles": 7999,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_02_v2",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -1.1211,
+       0,
+       -0.634
+      ],
+      "max": [
+       0.9702,
+       1.2564,
+       0.5041
+      ]
+     },
+     "sourceTriangles": 7928,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_02_v3",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -1.076,
+       0,
+       -1.0729
+      ],
+      "max": [
+       1.1226,
+       0.7654,
+       0.4787
+      ]
+     },
+     "sourceTriangles": 8000,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_02_v4",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -1.2369,
+       0.0009,
+       -0.7423
+      ],
+      "max": [
+       0.4551,
+       0.7448,
+       0.4699
+      ]
+     },
+     "sourceTriangles": 9826,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_02_v5",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.6565,
+       0.0089,
+       -0.7611
+      ],
+      "max": [
+       0.9725,
+       0.6068,
+       0.2504
+      ]
+     },
+     "sourceTriangles": 7894,
+     "reduction": "simplify"
+    },
+    {
+     "node": "rock_moss_set_02_v6",
+     "triangles": 1438,
+     "bbox": {
+      "min": [
+       -0.6044,
+       0,
+       -0.2471
+      ],
+      "max": [
+       0.6009,
+       0.5253,
+       0.7357
+      ]
+     },
+     "sourceTriangles": 8000,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 710408,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 57647,
+   "triangleBudgetPerVariant": 1500
+  },
+  {
+   "id": "root_cluster_01",
+   "path": "models/root_cluster_01.glb",
+   "source": "polyhaven",
+   "sourceId": "root_cluster_01",
+   "sourceUrl": "https://polyhaven.com/a/root_cluster_01",
+   "authors": [
+    "Jenelle van Heerden",
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2877,
+   "maxVariantTriangles": 2877,
+   "bbox": {
+    "min": [
+     -1.9755,
+     0.0017,
+     -2.1907
+    ],
+    "max": [
+     2.1367,
+     1.5069,
+     0.4858
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "root_cluster_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "root_cluster_01_v0",
+     "triangles": 2877,
+     "bbox": {
+      "min": [
+       -1.9755,
+       0.0017,
+       -2.1907
+      ],
+      "max": [
+       2.1367,
+       1.5069,
+       0.4858
+      ]
+     },
+     "sourceTriangles": 225261,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 865536,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 225261,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "searsia_lucida",
+   "path": "models/searsia_lucida.glb",
+   "source": "polyhaven",
+   "sourceId": "searsia_lucida",
+   "sourceUrl": "https://polyhaven.com/a/searsia_lucida",
+   "authors": [
+    "James Ray Cock",
+    "Jenelle van Heerden"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "tree",
+   "triangles": 29580,
+   "maxVariantTriangles": 8410,
+   "bbox": {
+    "min": [
+     -1.5998,
+     -0.1591,
+     -1.7165
+    ],
+    "max": [
+     1.9369,
+     2.2382,
+     1.2269
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "searsia_lucida",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "searsia_lucida_leaves",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "searsia_lucida_v0",
+     "triangles": 8410,
+     "bbox": {
+      "min": [
+       -1.5998,
+       -0.1591,
+       -1.7165
+      ],
+      "max": [
+       1.9369,
+       2.2382,
+       1.2269
+      ]
+     },
+     "sourceTriangles": 286055,
+     "reduction": "simplify+decimate",
+     "leafScale": 3.52
+    },
+    {
+     "node": "searsia_lucida_v1",
+     "triangles": 7636,
+     "bbox": {
+      "min": [
+       -0.8025,
+       -0.0477,
+       -0.6249
+      ],
+      "max": [
+       0.6887,
+       1.6377,
+       0.6273
+      ]
+     },
+     "sourceTriangles": 77603,
+     "reduction": "simplify+decimate",
+     "leafScale": 2.13
+    },
+    {
+     "node": "searsia_lucida_v2",
+     "triangles": 7232,
+     "bbox": {
+      "min": [
+       -0.338,
+       0,
+       -0.2701
+      ],
+      "max": [
+       0.3197,
+       0.7386,
+       0.2131
+      ]
+     },
+     "sourceTriangles": 7232,
+     "reduction": "none"
+    },
+    {
+     "node": "searsia_lucida_v3",
+     "triangles": 6302,
+     "bbox": {
+      "min": [
+       -0.2085,
+       0,
+       -0.1506
+      ],
+      "max": [
+       0.1733,
+       0.7868,
+       0.1743
+      ]
+     },
+     "sourceTriangles": 6302,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 1939424,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 377192,
+   "triangleBudgetPerVariant": 8000,
+   "notes": "large shrubs (v0 = two bushes side by side, 3.5 m wide); kind=tree only for the triangle budget"
+  },
+  {
+   "id": "shrub_01",
+   "path": "models/shrub_01.glb",
+   "source": "polyhaven",
+   "sourceId": "shrub_01",
+   "sourceUrl": "https://polyhaven.com/a/shrub_01",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 12159,
+   "maxVariantTriangles": 2578,
+   "bbox": {
+    "min": [
+     -0.0927,
+     0,
+     -0.1165
+    ],
+    "max": [
+     0.1389,
+     0.3946,
+     0.0885
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "shrub_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "shrub_01_v0",
+     "triangles": 2578,
+     "bbox": {
+      "min": [
+       -0.0927,
+       0,
+       -0.1165
+      ],
+      "max": [
+       0.1389,
+       0.3946,
+       0.085
+      ]
+     },
+     "sourceTriangles": 57521,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_01_v1",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.0473,
+       0,
+       -0.0761
+      ],
+      "max": [
+       0.0878,
+       0.2006,
+       0.0762
+      ]
+     },
+     "sourceTriangles": 4040,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_01_v2",
+     "triangles": 2398,
+     "bbox": {
+      "min": [
+       -0.0724,
+       0,
+       -0.0864
+      ],
+      "max": [
+       0.1095,
+       0.3322,
+       0.0885
+      ]
+     },
+     "sourceTriangles": 6064,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_01_v3",
+     "triangles": 2385,
+     "bbox": {
+      "min": [
+       -0.0784,
+       0,
+       -0.0499
+      ],
+      "max": [
+       0.0346,
+       0.2491,
+       0.0639
+      ]
+     },
+     "sourceTriangles": 31548,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_01_v4",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.0445,
+       0,
+       -0.0522
+      ],
+      "max": [
+       0.0473,
+       0.1156,
+       0.0455
+      ]
+     },
+     "sourceTriangles": 2676,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 567244,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 156012,
+   "triangleBudgetPerVariant": 2500,
+   "notes": "source contains 9 separate pieces; 5 kept"
+  },
+  {
+   "id": "shrub_02",
+   "path": "models/shrub_02.glb",
+   "source": "polyhaven",
+   "sourceId": "shrub_02",
+   "sourceUrl": "https://polyhaven.com/a/shrub_02",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 9581,
+   "maxVariantTriangles": 2399,
+   "bbox": {
+    "min": [
+     -0.7238,
+     0,
+     -1.106
+    ],
+    "max": [
+     1.0416,
+     1.6873,
+     1.179
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "shrub_02",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "shrub_02_v0",
+     "triangles": 2385,
+     "bbox": {
+      "min": [
+       -0.7238,
+       0,
+       -1.106
+      ],
+      "max": [
+       1.0416,
+       1.3148,
+       1.179
+      ]
+     },
+     "sourceTriangles": 9234,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_02_v1",
+     "triangles": 2398,
+     "bbox": {
+      "min": [
+       -0.5754,
+       0,
+       -0.8743
+      ],
+      "max": [
+       0.7366,
+       1.6873,
+       0.7667
+      ]
+     },
+     "sourceTriangles": 7590,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_02_v2",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.4383,
+       0,
+       -0.639
+      ],
+      "max": [
+       0.6419,
+       1.2292,
+       0.459
+      ]
+     },
+     "sourceTriangles": 5188,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_02_v3",
+     "triangles": 2399,
+     "bbox": {
+      "min": [
+       -0.5969,
+       0,
+       -0.4658
+      ],
+      "max": [
+       0.5133,
+       1.5063,
+       0.8141
+      ]
+     },
+     "sourceTriangles": 5242,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 419144,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 27254,
+   "triangleBudgetPerVariant": 2500
+  },
+  {
+   "id": "shrub_03",
+   "path": "models/shrub_03.glb",
+   "source": "polyhaven",
+   "sourceId": "shrub_03",
+   "sourceUrl": "https://polyhaven.com/a/shrub_03",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 8287,
+   "maxVariantTriangles": 2385,
+   "bbox": {
+    "min": [
+     -0.0926,
+     0,
+     -0.0718
+    ],
+    "max": [
+     0.1263,
+     0.4028,
+     0.0794
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "shrub_03",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "shrub_03_v0",
+     "triangles": 2385,
+     "bbox": {
+      "min": [
+       -0.0743,
+       0,
+       -0.0718
+      ],
+      "max": [
+       0.1263,
+       0.4028,
+       0.0794
+      ]
+     },
+     "sourceTriangles": 2385,
+     "reduction": "none"
+    },
+    {
+     "node": "shrub_03_v1",
+     "triangles": 2134,
+     "bbox": {
+      "min": [
+       -0.0926,
+       0,
+       -0.0614
+      ],
+      "max": [
+       0.0917,
+       0.3525,
+       0.0612
+      ]
+     },
+     "sourceTriangles": 2134,
+     "reduction": "none"
+    },
+    {
+     "node": "shrub_03_v2",
+     "triangles": 1790,
+     "bbox": {
+      "min": [
+       -0.0354,
+       0,
+       -0.0522
+      ],
+      "max": [
+       0.0604,
+       0.3044,
+       0.061
+      ]
+     },
+     "sourceTriangles": 1790,
+     "reduction": "none"
+    },
+    {
+     "node": "shrub_03_v3",
+     "triangles": 1978,
+     "bbox": {
+      "min": [
+       -0.0477,
+       0,
+       -0.0343
+      ],
+      "max": [
+       0.0651,
+       0.2556,
+       0.055
+      ]
+     },
+     "sourceTriangles": 1978,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 355184,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 8287,
+   "triangleBudgetPerVariant": 2500
+  },
+  {
+   "id": "shrub_04",
+   "path": "models/shrub_04.glb",
+   "source": "polyhaven",
+   "sourceId": "shrub_04",
+   "sourceUrl": "https://polyhaven.com/a/shrub_04",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 7151,
+   "maxVariantTriangles": 2400,
+   "bbox": {
+    "min": [
+     -0.1585,
+     0,
+     -0.0738
+    ],
+    "max": [
+     0.1321,
+     0.2192,
+     0.0723
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "shrub_04",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "shrub_04_v0",
+     "triangles": 2358,
+     "bbox": {
+      "min": [
+       -0.1585,
+       0,
+       -0.0738
+      ],
+      "max": [
+       0.1321,
+       0.2192,
+       0.0723
+      ]
+     },
+     "sourceTriangles": 17012,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_04_v1",
+     "triangles": 2393,
+     "bbox": {
+      "min": [
+       -0.0642,
+       0,
+       -0.0661
+      ],
+      "max": [
+       0.0474,
+       0.1622,
+       0.0639
+      ]
+     },
+     "sourceTriangles": 6589,
+     "reduction": "simplify"
+    },
+    {
+     "node": "shrub_04_v2",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.025,
+       0,
+       -0.0308
+      ],
+      "max": [
+       0.0812,
+       0.1525,
+       0.0541
+      ]
+     },
+     "sourceTriangles": 3726,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 331588,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 27327,
+   "triangleBudgetPerVariant": 2500
+  },
+  {
+   "id": "shrub_sorrel_01",
+   "path": "models/shrub_sorrel_01.glb",
+   "source": "polyhaven",
+   "sourceId": "shrub_sorrel_01",
+   "sourceUrl": "https://polyhaven.com/a/shrub_sorrel_01",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 1763,
+   "maxVariantTriangles": 990,
+   "bbox": {
+    "min": [
+     -0.0285,
+     0,
+     -0.0245
+    ],
+    "max": [
+     0.0324,
+     0.0544,
+     0.026
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "shrub_sorrel_01",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "shrub_sorrel_01_v0",
+     "triangles": 990,
+     "bbox": {
+      "min": [
+       -0.0285,
+       0,
+       -0.0245
+      ],
+      "max": [
+       0.0324,
+       0.0544,
+       0.0241
+      ]
+     },
+     "sourceTriangles": 990,
+     "reduction": "none"
+    },
+    {
+     "node": "shrub_sorrel_01_v1",
+     "triangles": 284,
+     "bbox": {
+      "min": [
+       -0.0243,
+       0,
+       -0.0155
+      ],
+      "max": [
+       0.0182,
+       0.0349,
+       0.0238
+      ]
+     },
+     "sourceTriangles": 284,
+     "reduction": "none"
+    },
+    {
+     "node": "shrub_sorrel_01_v2",
+     "triangles": 355,
+     "bbox": {
+      "min": [
+       -0.0125,
+       0,
+       -0.0229
+      ],
+      "max": [
+       0.019,
+       0.0234,
+       0.0222
+      ]
+     },
+     "sourceTriangles": 355,
+     "reduction": "none"
+    },
+    {
+     "node": "shrub_sorrel_01_v3",
+     "triangles": 63,
+     "bbox": {
+      "min": [
+       -0.0143,
+       0,
+       -0.0072
+      ],
+      "max": [
+       0.0122,
+       0.041,
+       0.0169
+      ]
+     },
+     "sourceTriangles": 63,
+     "reduction": "none"
+    },
+    {
+     "node": "shrub_sorrel_01_v4",
+     "triangles": 71,
+     "bbox": {
+      "min": [
+       -0.0166,
+       0,
+       -0.0004
+      ],
+      "max": [
+       0.0003,
+       0.0364,
+       0.026
+      ]
+     },
+     "sourceTriangles": 71,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 143048,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 3319,
+   "triangleBudgetPerVariant": 2500,
+   "notes": "source contains 11 separate pieces; 5 kept; very small (2-6 cm) sorrel/oxalis sprigs"
+  },
+  {
+   "id": "stone_01",
+   "path": "models/stone_01.glb",
+   "source": "polyhaven",
+   "sourceId": "stone_01",
+   "sourceUrl": "https://polyhaven.com/a/stone_01",
+   "authors": [
+    "Dario Barresi",
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "rock",
+   "triangles": 1440,
+   "maxVariantTriangles": 1440,
+   "bbox": {
+    "min": [
+     -0.1071,
+     0.0006,
+     -0.0446
+    ],
+    "max": [
+     0.0392,
+     0.0712,
+     0.0439
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "stone_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "stone_01_v0",
+     "triangles": 1440,
+     "bbox": {
+      "min": [
+       -0.1071,
+       0.0006,
+       -0.0446
+      ],
+      "max": [
+       0.0392,
+       0.0712,
+       0.0439
+      ]
+     },
+     "sourceTriangles": 53520,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 599512,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 53520,
+   "triangleBudgetPerVariant": 1500,
+   "notes": "small stone (15 cm)"
+  },
+  {
+   "id": "street_lamp_01",
+   "path": "models/street_lamp_01.glb",
+   "source": "polyhaven",
+   "sourceId": "street_lamp_01",
+   "sourceUrl": "https://polyhaven.com/a/street_lamp_01",
+   "authors": [
+    "Josh Dean"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.3551,
+     0,
+     -0.1918
+    ],
+    "max": [
+     0.3476,
+     3.8693,
+     0.1926
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "BLEND",
+   "materials": [
+    {
+     "name": "street_lamp_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "street_lamp_01_glass",
+     "alphaMode": "BLEND",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "street_lamp_01_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.3551,
+       0,
+       -0.1918
+      ],
+      "max": [
+       0.3476,
+       3.8693,
+       0.1926
+      ]
+     },
+     "sourceTriangles": 30610,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 325124,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 30610,
+   "triangleBudgetPerVariant": 3000,
+   "notes": "glass material stays alphaMode BLEND"
+  },
+  {
+   "id": "street_lamp_02",
+   "path": "models/street_lamp_02.glb",
+   "source": "polyhaven",
+   "sourceId": "street_lamp_02",
+   "sourceUrl": "https://polyhaven.com/a/street_lamp_02",
+   "authors": [
+    "Josh Dean"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2879,
+   "maxVariantTriangles": 2879,
+   "bbox": {
+    "min": [
+     -0.1931,
+     0.0023,
+     -0.0129
+    ],
+    "max": [
+     0.1918,
+     1.6744,
+     0.7924
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "BLEND",
+   "materials": [
+    {
+     "name": "street_lamp_02",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "street_lamp_02_glass",
+     "alphaMode": "BLEND",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "street_lamp_02_v0",
+     "triangles": 2879,
+     "bbox": {
+      "min": [
+       -0.1931,
+       0.0023,
+       -0.0129
+      ],
+      "max": [
+       0.1918,
+       1.6744,
+       0.7924
+      ]
+     },
+     "sourceTriangles": 20338,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 335228,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 20338,
+   "triangleBudgetPerVariant": 3000,
+   "notes": "wall-mounted lamp; glass material stays alphaMode BLEND"
+  },
+  {
+   "id": "street_rat",
+   "path": "models/street_rat.glb",
+   "source": "polyhaven",
+   "sourceId": "street_rat",
+   "sourceUrl": "https://polyhaven.com/a/street_rat",
+   "authors": [
+    "Sean Buckley"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2878,
+   "maxVariantTriangles": 2878,
+   "bbox": {
+    "min": [
+     -0.016,
+     0,
+     -0.1059
+    ],
+    "max": [
+     0.016,
+     0.0339,
+     0.0424
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "street_rat",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "street_rat_v0",
+     "triangles": 2878,
+     "bbox": {
+      "min": [
+       -0.016,
+       0,
+       -0.1059
+      ],
+      "max": [
+       0.016,
+       0.0339,
+       0.0424
+      ]
+     },
+     "sourceTriangles": 57216,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 559528,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 57216,
+   "triangleBudgetPerVariant": 3000,
+   "notes": "static mesh in rest pose (source has no skin/animation in the glTF)"
+  },
+  {
+   "id": "trashbag",
+   "path": "models/trashbag.glb",
+   "source": "polyhaven",
+   "sourceId": "trashbag",
+   "sourceUrl": "https://polyhaven.com/a/trashbag",
+   "authors": [
+    "Benny Weimer"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.29,
+     0,
+     -0.2155
+    ],
+    "max": [
+     0.2381,
+     0.575,
+     0.2474
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "trashbag",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "trashbag_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.29,
+       0,
+       -0.2155
+      ],
+      "max": [
+       0.2381,
+       0.575,
+       0.2474
+      ]
+     },
+     "sourceTriangles": 4482,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 345892,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 4482,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "tree_small_02",
+   "path": "models/tree_small_02.glb",
+   "source": "polyhaven",
+   "sourceId": "tree_small_02",
+   "sourceUrl": "https://polyhaven.com/a/tree_small_02",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "tree",
+   "triangles": 11839,
+   "maxVariantTriangles": 11839,
+   "bbox": {
+    "min": [
+     -1.3355,
+     0.0001,
+     -1.2657
+    ],
+    "max": [
+     1.637,
+     4.5413,
+     2.8544
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "tree_small_02_branches",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "tree_small_02_leaves",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    },
+    {
+     "name": "tree_small_02_trunk",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "tree_small_02_v0",
+     "triangles": 11839,
+     "bbox": {
+      "min": [
+       -1.3355,
+       0.0001,
+       -1.2657
+      ],
+      "max": [
+       1.637,
+       4.5413,
+       2.8544
+      ]
+     },
+     "sourceTriangles": 2062487,
+     "reduction": "simplify+decimate",
+     "leafScale": 2.66
+    }
+   ],
+   "bytes": 1886700,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_texture_transform"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_texture_transform"
+   ],
+   "sourceTriangles": 2062487,
+   "triangleBudgetPerVariant": 12000,
+   "notes": "leaves thinned and enlarged ~2.6x"
+  },
+  {
+   "id": "tree_stump_01",
+   "path": "models/tree_stump_01.glb",
+   "source": "polyhaven",
+   "sourceId": "tree_stump_01",
+   "sourceUrl": "https://polyhaven.com/a/tree_stump_01",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2877,
+   "maxVariantTriangles": 2877,
+   "bbox": {
+    "min": [
+     -0.8601,
+     0.0017,
+     -1.0489
+    ],
+    "max": [
+     0.5655,
+     0.5711,
+     0.5386
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "tree_stump_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "tree_stump_01_v0",
+     "triangles": 2877,
+     "bbox": {
+      "min": [
+       -0.8601,
+       0.0017,
+       -1.0489
+      ],
+      "max": [
+       0.5655,
+       0.5711,
+       0.5386
+      ]
+     },
+     "sourceTriangles": 41046,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 869136,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 41046,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "tree_stump_02",
+   "path": "models/tree_stump_02.glb",
+   "source": "polyhaven",
+   "sourceId": "tree_stump_02",
+   "sourceUrl": "https://polyhaven.com/a/tree_stump_02",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2876,
+   "maxVariantTriangles": 2876,
+   "bbox": {
+    "min": [
+     -0.2236,
+     0.0012,
+     -0.8995
+    ],
+    "max": [
+     1.2968,
+     0.5208,
+     0.4922
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "tree_stump_02",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "tree_stump_02_v0",
+     "triangles": 2876,
+     "bbox": {
+      "min": [
+       -0.2236,
+       0.0012,
+       -0.8995
+      ],
+      "max": [
+       1.2968,
+       0.5208,
+       0.4922
+      ]
+     },
+     "sourceTriangles": 62345,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 900516,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 62345,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "utility_box_01",
+   "path": "models/utility_box_01.glb",
+   "source": "polyhaven",
+   "sourceId": "utility_box_01",
+   "sourceUrl": "https://polyhaven.com/a/utility_box_01",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.2539,
+     0,
+     -0.2149
+    ],
+    "max": [
+     0.2661,
+     1.1203,
+     0.2171
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "utility_box_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "utility_box_01_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.2539,
+       0,
+       -0.2149
+      ],
+      "max": [
+       0.2661,
+       1.1203,
+       0.2171
+      ]
+     },
+     "sourceTriangles": 4404,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 331120,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 4404,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "watering_can_metal_01",
+   "path": "models/watering_can_metal_01.glb",
+   "source": "polyhaven",
+   "sourceId": "watering_can_metal_01",
+   "sourceUrl": "https://polyhaven.com/a/watering_can_metal_01",
+   "authors": [
+    "Charles Nderitu"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.0966,
+     0.0001,
+     -0.1417
+    ],
+    "max": [
+     0.0939,
+     0.1966,
+     0.3104
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "watering_can_metal_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "watering_can_metal_01_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.0966,
+       0.0001,
+       -0.1417
+      ],
+      "max": [
+       0.0939,
+       0.1966,
+       0.3104
+      ]
+     },
+     "sourceTriangles": 11837,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 591220,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_ior",
+    "KHR_materials_specular"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 11837,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "weed_plant_02",
+   "path": "models/weed_plant_02.glb",
+   "source": "polyhaven",
+   "sourceId": "weed_plant_02",
+   "sourceUrl": "https://polyhaven.com/a/weed_plant_02",
+   "authors": [
+    "Rico Cilliers",
+    "Rob Tuytel"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 10549,
+   "maxVariantTriangles": 2400,
+   "bbox": {
+    "min": [
+     -0.1656,
+     0,
+     -0.1775
+    ],
+    "max": [
+     0.091,
+     0.0725,
+     0.1134
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "weed_plant_02",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "weed_plant_02_v0",
+     "triangles": 2400,
+     "bbox": {
+      "min": [
+       -0.1656,
+       0,
+       -0.1775
+      ],
+      "max": [
+       0.0538,
+       0.0725,
+       0.1134
+      ]
+     },
+     "sourceTriangles": 2967,
+     "reduction": "simplify"
+    },
+    {
+     "node": "weed_plant_02_v1",
+     "triangles": 2273,
+     "bbox": {
+      "min": [
+       -0.0966,
+       0,
+       -0.1092
+      ],
+      "max": [
+       0.091,
+       0.0677,
+       0.0893
+      ]
+     },
+     "sourceTriangles": 2273,
+     "reduction": "none"
+    },
+    {
+     "node": "weed_plant_02_v2",
+     "triangles": 1766,
+     "bbox": {
+      "min": [
+       -0.0772,
+       0,
+       -0.0724
+      ],
+      "max": [
+       0.0652,
+       0.0549,
+       0.071
+      ]
+     },
+     "sourceTriangles": 1766,
+     "reduction": "none"
+    },
+    {
+     "node": "weed_plant_02_v3",
+     "triangles": 1928,
+     "bbox": {
+      "min": [
+       -0.0771,
+       0,
+       -0.0614
+      ],
+      "max": [
+       0.077,
+       0.0389,
+       0.0468
+      ]
+     },
+     "sourceTriangles": 1928,
+     "reduction": "none"
+    },
+    {
+     "node": "weed_plant_02_v4",
+     "triangles": 2182,
+     "bbox": {
+      "min": [
+       -0.1039,
+       0,
+       -0.0456
+      ],
+      "max": [
+       0.0154,
+       0.0401,
+       0.0154
+      ]
+     },
+     "sourceTriangles": 2182,
+     "reduction": "none"
+    }
+   ],
+   "bytes": 452520,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 11116,
+   "triangleBudgetPerVariant": 2500
+  },
+  {
+   "id": "wild_rooibos_bush",
+   "path": "models/wild_rooibos_bush.glb",
+   "source": "polyhaven",
+   "sourceId": "wild_rooibos_bush",
+   "sourceUrl": "https://polyhaven.com/a/wild_rooibos_bush",
+   "authors": [
+    "James Ray Cock",
+    "Jenelle van Heerden"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "shrub",
+   "triangles": 6925,
+   "maxVariantTriangles": 2350,
+   "bbox": {
+    "min": [
+     -0.4902,
+     0,
+     -0.4328
+    ],
+    "max": [
+     0.6927,
+     0.5416,
+     0.33
+    ]
+   },
+   "usesAlpha": true,
+   "alphaMode": "MASK",
+   "materials": [
+    {
+     "name": "wild_rooibos_bush_twigs",
+     "alphaMode": "MASK",
+     "alphaCutoff": 0.5,
+     "doubleSided": true
+    },
+    {
+     "name": "wild_rooibos_bush",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "wild_rooibos_bush_v0",
+     "triangles": 2247,
+     "bbox": {
+      "min": [
+       -0.4902,
+       0.0003,
+       -0.4328
+      ],
+      "max": [
+       0.6927,
+       0.5416,
+       0.33
+      ]
+     },
+     "sourceTriangles": 19438,
+     "reduction": "simplify+decimate",
+     "leafScale": 1.63
+    },
+    {
+     "node": "wild_rooibos_bush_v1",
+     "triangles": 2350,
+     "bbox": {
+      "min": [
+       -0.1982,
+       0,
+       -0.2391
+      ],
+      "max": [
+       0.2272,
+       0.4484,
+       0.233
+      ]
+     },
+     "sourceTriangles": 4204,
+     "reduction": "simplify"
+    },
+    {
+     "node": "wild_rooibos_bush_v2",
+     "triangles": 2328,
+     "bbox": {
+      "min": [
+       -0.3149,
+       0,
+       -0.2246
+      ],
+      "max": [
+       0.3033,
+       0.4199,
+       0.1589
+      ]
+     },
+     "sourceTriangles": 3877,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 518244,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 27519,
+   "triangleBudgetPerVariant": 2500
+  },
+  {
+   "id": "wooden_bucket_01",
+   "path": "models/wooden_bucket_01.glb",
+   "source": "polyhaven",
+   "sourceId": "wooden_bucket_01",
+   "sourceUrl": "https://polyhaven.com/a/wooden_bucket_01",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.1836,
+     0,
+     -0.1691
+    ],
+    "max": [
+     0.1828,
+     0.5499,
+     0.1728
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "wooden_bucket_01",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "wooden_bucket_01_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.1836,
+       0,
+       -0.1691
+      ],
+      "max": [
+       0.1828,
+       0.5499,
+       0.1728
+      ]
+     },
+     "sourceTriangles": 5116,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 454336,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 5116,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "wooden_crate_02",
+   "path": "models/wooden_crate_02.glb",
+   "source": "polyhaven",
+   "sourceId": "wooden_crate_02",
+   "sourceUrl": "https://polyhaven.com/a/wooden_crate_02",
+   "authors": [
+    "James Ray Cock",
+    "Jurita Burger"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2880,
+   "maxVariantTriangles": 2880,
+   "bbox": {
+    "min": [
+     -0.2677,
+     0,
+     -0.5772
+    ],
+    "max": [
+     0.2614,
+     0.464,
+     0.5892
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "wooden_crate_02",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "wooden_crate_02_v0",
+     "triangles": 2880,
+     "bbox": {
+      "min": [
+       -0.2677,
+       0,
+       -0.5772
+      ],
+      "max": [
+       0.2614,
+       0.464,
+       0.5892
+      ]
+     },
+     "sourceTriangles": 5176,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 435180,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 5176,
+   "triangleBudgetPerVariant": 3000
+  },
+  {
+   "id": "wooden_picnic_table",
+   "path": "models/wooden_picnic_table.glb",
+   "source": "polyhaven",
+   "sourceId": "wooden_picnic_table",
+   "sourceUrl": "https://polyhaven.com/a/wooden_picnic_table",
+   "authors": [
+    "Ulan Cabanilla"
+   ],
+   "licence": "CC0-1.0",
+   "kind": "prop",
+   "triangles": 2878,
+   "maxVariantTriangles": 2878,
+   "bbox": {
+    "min": [
+     -1.1163,
+     0,
+     -1.5015
+    ],
+    "max": [
+     1.1198,
+     0.746,
+     1.5208
+    ]
+   },
+   "usesAlpha": false,
+   "alphaMode": "OPAQUE",
+   "materials": [
+    {
+     "name": "wooden_picnic_table_bottom",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    },
+    {
+     "name": "wooden_picnic_table_table",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true
+    }
+   ],
+   "variants": [
+    {
+     "node": "wooden_picnic_table_v0",
+     "triangles": 2878,
+     "bbox": {
+      "min": [
+       -1.1163,
+       0,
+       -1.5015
+      ],
+      "max": [
+       1.1198,
+       0.746,
+       1.5208
+      ]
+     },
+     "sourceTriangles": 10210,
+     "reduction": "simplify"
+    }
+   ],
+   "bytes": 661452,
+   "textureFormat": [
+    "image/webp"
+   ],
+   "extensionsUsed": [
+    "EXT_texture_webp"
+   ],
+   "extensionsRequired": [
+    "EXT_texture_webp"
+   ],
+   "sourceTriangles": 10210,
+   "triangleBudgetPerVariant": 3000
+  }
+ ],
+ "totals": {
+  "textures": 35,
+  "sky": 3,
+  "models": 64,
+  "modelVariants": 169,
+  "bytes": {
+   "textures": 26276789,
+   "sky": 18925934,
+   "models": 43883496
+  }
+ }
+}

@@ -1,0 +1,14 @@
+// Textes du carnet de souvenirs. Tout se corrige ici, sans toucher au reste du jeu.
+// Regle : rester discret. Aucun nom, aucune dedicace ; "elle" suffit.
+export const SOUVENIRS = [
+  { id: 'chapeau', titre: 'Le chapeau', texte: 'Son chapeau de paille. Elle ne sortait presque jamais sans.' },
+  { id: 'cafe', titre: 'Le café', texte: 'Chaque matin, la grègue, la petite tasse blanche. Le café bien noir.' },
+  { id: 'feu', titre: 'Le feu de bois', texte: 'Elle cuisinait au feu de bois. Un carry poulet, un rôti de porc. Ça prenait le temps qu’il fallait.' },
+  { id: 'grains', titre: 'Les grains', texte: 'Des lentilles de Cilaos ou des grains rouges. Il y en avait toujours assez pour tout le monde.' },
+  { id: 'mercredi', titre: 'Le mercredi', texte: 'Le mercredi, c’était des pâtes au beurre, pour nous, ses petits-enfants.' },
+  { id: 'chaises', titre: 'Les chaises', texte: 'La maison était petite. On y tenait tous.' },
+  { id: 'jouets', titre: 'Les petits-enfants', texte: 'Elle nous aimait avant tout le reste.' },
+  { id: 'chapelet', titre: 'Le chapelet', texte: 'Elle priait tous les jours, son chapelet entre les doigts.' },
+  { id: 'chats', titre: 'Les chats', texte: 'Il y avait toujours des chats chez elle. Tu en es un.' },
+];
+export const FIN = 'Merci d’avoir joué, et d’avoir découvert Hell-Bourg.';

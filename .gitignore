@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+# téléchargements du pipeline (IGN, OSM) : régénérés par pipeline/build_world.py
+pipeline/cache/
+# traces de travail locales
+.codex-run/
+docs/captures/
