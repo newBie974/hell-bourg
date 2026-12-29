@@ -11,11 +11,13 @@ import { buildMist } from './world/mist.js';
 import { Colliders } from './world/collide.js';
 import { createInput, isTouch } from './input.js';
 import { createCat } from './player/cat.js';
+import { installLowMem, memoireTextures, libererTableaux, envoyerTout } from './lowmem.js';
 
 const params = new URLSearchParams(location.search);
 const $ = (id) => document.getElementById(id);
 const STEPS = 10; let done = 0;
-const step = (label) => { done++; $('bar').firstElementChild.style.width = Math.min(done / STEPS, 1) * 100 + '%'; $('status').textContent = 'Chargement : ' + label + '…';
+const tas = (window.__tas = []), noteTas = (l) => { globalThis.gc?.(); if (performance.memory) tas.push(l + ' ' + Math.round(performance.memory.usedJSHeapSize / 1e6)); };
+const step = (label) => { done++; noteTas(label); $('bar').firstElementChild.style.width = Math.min(done / STEPS, 1) * 100 + '%'; $('status').textContent = 'Chargement : ' + label + '…';
   const ib = $('ibar'); if (ib) { ib.firstElementChild.style.width = Math.min(done / STEPS, 1) * 100 + '%'; $('istatus').textContent = 'Le village se charge : ' + label + '…'; } };
 
 async function boot() {
@@ -23,6 +25,7 @@ async function boot() {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
   // mode allege sur telephone (ou ?low) : resolution plafonnee, pas de post-traitement, ombres et vegetation reduites
   const LOW = globalThis.__LOWQ = !params.has('high') && (params.has('low') || isTouch());
+  if (LOW) installLowMem();
   renderer.setPixelRatio(Math.min(devicePixelRatio, params.has('dpr') ? +params.get('dpr') : LOW ? 1.25 : 1.5));
   renderer.setSize(innerWidth, innerHeight);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -58,6 +61,7 @@ async function boot() {
   ]) {
     if (params.get('no')?.split(',').includes(name)) continue;
     try { mods[name] = await (await load()).init(ctx); } catch (e) { console.error('[module ' + name + ']', e); }
+    noteTas('apres ' + name);
   }
 
   step('chat');
@@ -124,6 +128,7 @@ async function boot() {
     requestAnimationFrame(frame);
   }
   window.__game = ctx;
+  window.__mem = () => ({ ...memoireTextures(scene), geometries: renderer.info.memory.geometries, triangles: renderer.info.render.triangles });
   // camera libre de mise au point : __shot(x, z, hauteur au-dessus du sol, cap en degres (0 = nord), inclinaison)
   window.__shot = (x, z, h = 1.6, yaw = 0, pitch = 0) => {
     if (x === undefined) { ctx.freeCam = null; return; }
@@ -152,6 +157,7 @@ async function boot() {
   const fly = $('fly'); if (fly) { fly.disabled = false; fly.addEventListener('click', () => voler()); }
   if (params.has('vol')) voler(params.get('vol') ? params.get('vol').split(',').map(Number) : null);
   else if (params.has('auto')) start();
+  if (LOW && !params.has('garder')) { window.__allege = libererTableaux(scene); try { window.__allege.envoyes = envoyerTout(renderer, scene, camera); } catch (e) { console.warn('envoi', e); } }
   frame();
 }
 boot().catch((e) => { console.error(e); $('status').textContent = 'Erreur : ' + e.message; });

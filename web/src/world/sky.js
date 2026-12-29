@@ -188,5 +188,16 @@ export async function buildSky(scene, renderer, name = 'alps_field') {
     sun.target.updateMatrixWorld();
   }
   const update = (dt, t) => { dome.material.uniforms.uTime.value = t; };
+  // Telephone : l'image de ciel ne sert qu'a l'eclairage ambiant ; une version 512 x 256 suffit (4 Mo au lieu de 64)
+  if (globalThis.__LOWQ && hdr.image.width > 512) {
+    const src = hdr.image.data, W0 = hdr.image.width, H0 = hdr.image.height, nc = src.length / (W0 * H0), f = Math.floor(W0 / 512), W1 = Math.floor(W0 / f), H1 = Math.floor(H0 / f);
+    const demi = hdr.type === THREE.HalfFloatType, lire = demi ? THREE.DataUtils.fromHalfFloat : (v) => v, out = new src.constructor(W1 * H1 * nc);
+    for (let y = 0; y < H1; y++) for (let x = 0; x < W1; x++) for (let c = 0; c < nc; c++) {
+      let somme = 0; for (let j = 0; j < f; j++) for (let i = 0; i < f; i++) somme += lire(src[((y * f + j) * W0 + x * f + i) * nc + c]);
+      const v = c === 3 ? 1 : Math.min(somme / (f * f), 60000);
+      out[(y * W1 + x) * nc + c] = demi ? THREE.DataUtils.toHalfFloat(v) : v;
+    }
+    hdr.image = { data: out, width: W1, height: H1 }; hdr.needsUpdate = true;
+  }
   return { sun, hemi, dir, follow, update, hdr, dome, shadowRange: R };
 }

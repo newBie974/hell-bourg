@@ -776,6 +776,7 @@ export async function init(ctx) {
     mesh.castShadow = m !== 'glass'; mesh.receiveShadow = true; mesh.matrixAutoUpdate = false;
     group.add(mesh);
   }
+  tiles.clear();
   scene.add(group);
   ctx.buildings = list;
   return { list };

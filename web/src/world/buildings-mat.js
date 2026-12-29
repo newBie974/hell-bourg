@@ -32,6 +32,7 @@ export class HMesher extends Mesher {
   geometry() {
     const g = super.geometry();
     if (g) { g.setAttribute('aux', new THREE.Float32BufferAttribute(this.x, 3)); g.setAttribute('aux2', new THREE.Float32BufferAttribute(this.x2, 2)); }
+    this.x = []; this.x2 = [];
     return g;
   }
 }
