@@ -74,10 +74,12 @@ export async function init(ctx) {
   for (const id of ['cafe', 'feu', 'grains', 'mercredi', 'chaises', 'jouets', 'chats']) sujet(id, LIEUX_VISITE.case);
   const chap = S.items.find((i) => i.id === 'chapelet');
   if (chap) { tourner(chap.x, chap.y, chap.z, 26, 10, 4, cap(chap.x, chap.z, 26), 0.4, LIEUX_VISITE.eglise, '', '', 5); sujet('chapelet', LIEUX_VISITE.eglise); }
-  if (S.banc) { const b = S.banc, a = b.rot;      // face au banc, le village et le cirque derriere la camera puis devant
-    tourner(b.x, b.y, b.z, 3.4, 1.05, 0.45, a + 0.35, 0.7, LIEUX_VISITE.cimetiere, '', LIEUX_VISITE.banc, 9);
-    plans.push({ lieu: LIEUX_VISITE.cimetiere, titre: '', texte: '', duree: 9, fin: true, pose: (k) => { const e = lisse(k), fx = Math.sin(a), fz = Math.cos(a);
-      return [b.x - fx * (3 + e * 5), b.y + 1.1 + e * 7, b.z - fz * (3 + e * 5), b.x + fx * 30, b.y + 1 + e * 22, b.z + fz * 30]; } }); }
+  if (S.banc) { const b = S.banc, a = b.rot, c = Math.cos(a), sn = Math.sin(a), fx = sn, fz = c;
+    const vx = b.x + c * 1.25 + sn * 0.05, vz = b.z - sn * 1.25 + c * 0.05, vy = b.y;      // le vase, a cote du banc
+    // le bouquet d'abord, de pres ; puis la camera recule, monte, et decouvre le cirque
+    tourner(vx, vy, vz, 1.25, 0.86, 0.6, () => angleDegage(vx, vy, vz, 1.25, 0.86, 0.6, a + 0.5, 0.7, null), 0.7, LIEUX_VISITE.cimetiere, '', LIEUX_VISITE.banc, 10, 1.15);
+    plans.push({ lieu: LIEUX_VISITE.cimetiere, titre: '', texte: '', duree: 10, fin: true, pose: (k) => { const e = lisse(k), m = lisse(Math.min(1, Math.max(0, (k - 0.3) / 0.7)));
+      return [vx - fx * (1.5 + e * 6.5) + c * 0.5 * (1 - e), vy + 0.85 + e * 7.5, vz - fz * (1.5 + e * 6.5) - sn * 0.5 * (1 - e), vx + fx * 30 * m, vy + 0.62 + m * 22, vz + fz * 30 * m]; } }); }
 
   // ---- interface ----
   const ui = document.createElement('div'); ui.id = 'visite'; ui.hidden = true;
