@@ -1,4 +1,4 @@
-// Le fil conducteur : neuf petites scenes de vie posees dans le village, une rose pres de chacune,
+// Le fil conducteur : dix petites scenes de vie posees dans le village, une rose pres de chacune,
 // un carnet qui se remplit, et un rosier au cimetiere qui fleurit a mesure. Rien n'est nomme : les objets parlent.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
@@ -71,6 +71,8 @@ function mats() {
     jute: new THREE.MeshStandardMaterial({ map: toile, vertexColors: true, roughness: 1, side: THREE.DoubleSide }),
     petale: new THREE.MeshStandardMaterial({ map: petale, vertexColors: true, roughness: 0.62, side: THREE.DoubleSide }),
     vert: new THREE.MeshStandardMaterial({ color: 0x35602b, roughness: 0.8 }),
+    acier: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.38, metalness: 0.85, side: THREE.DoubleSide }),
+    mat: new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide }),
     feuille: new THREE.MeshStandardMaterial({ map: feuilleTexture(), alphaTest: 0.5, side: THREE.DoubleSide, roughness: 0.7 }),
   });
 }
@@ -190,6 +192,24 @@ const OBJETS = {
     rose(g, 0.1, -0.35);
   },
 
+  terre(g) {
+    // un carre de terre fraichement retournee, trois jeunes plants, et la petite pelle au manche de bois plantee dedans
+    const R = rnd(5151), terre = [], plants = [], T = ['#2a1d13', '#332416', '#21170f', '#3b2a1a'].map(C);
+    terre.push(piece(new THREE.SphereGeometry(1, 20, 10), (x, y, z) => T[Math.abs(Math.floor(x * 9 + z * 7 + y * 5)) % 4], M4(0, -0.02, 0, 0, 0, 0, 0.42, 0.075, 0.3)));
+    for (let i = 0; i < 46; i++) { const a = R() * TAU, d = Math.sqrt(R()) * 0.36, k = 0.012 + R() * 0.02, x = Math.cos(a) * d, z = Math.sin(a) * d * 0.72;      // mottes
+      terre.push(piece(new THREE.DodecahedronGeometry(1, 0), T[(R() * 4) | 0], M4(x, 0.05 * (1 - (d / 0.4) ** 2) + k * 0.3, z, R() * 3, R() * 3, R() * 3, k, k * 0.7, k))); }
+    for (const [x, z] of [[-0.22, -0.06], [-0.05, -0.1], [0.12, -0.05]]) { plants.push(piece(new THREE.CylinderGeometry(0.003, 0.004, 0.07, 5), C('#4f8a3a'), M4(x, 0.085, z)));
+      for (let k = 0; k < 4; k++) { const f = new THREE.SphereGeometry(1, 8, 5); plants.push(piece(f, C(k % 2 ? '#5c9a40' : '#4a8636'), M4(x, 0.1 + k * 0.006, z, 0, k * 1.57 + x * 9, 0.5).multiply(M4(0.034, 0, 0, 0, 0, 0, 0.034, 0.003, 0.016)))); } }
+    // la pelle : lame d'acier creuse et pointue, col, virole, manche de bois tourne (modelee debout, puis plantee de biais)
+    const pose = M4(0.16, 0.085, 0.1, 0.42, 0.6, 0.12, 1.5), lame = new THREE.PlaneGeometry(1, 1, 6, 8), P = lame.attributes.position;
+    for (let i = 0; i < P.count; i++) { const u = P.getX(i) * 2, v = P.getY(i) + 0.5, w = 0.04 * Math.min(1, Math.pow(Math.max(v, 0.001) / 0.42, 0.6)) * (v > 0.9 ? 1 - (v - 0.9) * 5 : 1);
+      P.setXYZ(i, u * w, -0.03 + v * 0.17, 0.016 * u * u - 0.006 * v); }
+    lame.computeVertexNormals();
+    const metal = [piece(lame, C('#b9bcbd'), pose), piece(new THREE.CylinderGeometry(0.006, 0.008, 0.06, 8), C('#a9acad'), pose.clone().multiply(M4(0, 0.165, 0.004, 0.25))), piece(new THREE.CylinderGeometry(0.0125, 0.011, 0.028, 12), C('#c8cacb'), pose.clone().multiply(M4(0, 0.203, 0.012)))];
+    const bois = [piece(new THREE.LatheGeometry(V2([[0.001, 0], [0.011, 0], [0.0125, 0.02], [0.0155, 0.06], [0.016, 0.1], [0.0145, 0.125], [0.01, 0.138], [0.001, 0.142]]), 14), (x, y, z) => C('#a87440').multiplyScalar(0.86 + 0.14 * Math.sin(y * 380 + x * 90)), pose.clone().multiply(M4(0, 0.214, 0.012)))];
+    g.extra.push(fondre(terre, mats().mat), fondre(plants, mats().lisse), fondre(metal, mats().acier), fondre(bois, mats().lisse));
+    rose(g, -0.5, 0.22);
+  },
   chapelet(g) {
     g.box(0, 0.2, 0, 0.45, 0.02, 0.13, BOIS2); for (const k of [-1, 1]) g.box(0.36 * k, 0.09, 0, 0.03, 0.09, 0.12, BOIS2);
     for (let i = 0; i < 30; i++) { const a = i / 30 * TAU; g.ball(Math.cos(a) * 0.09 + 0.1, 0.226, Math.sin(a) * 0.055, 0.006, C('#2a1c14'), 5); }
@@ -240,7 +260,7 @@ function rosier(n) {
   const top = Y0 + 0.335;
   for (let i = 0; i < n; i++) {
     // la premiere au centre, les autres en couronne ouverte
-    const ring = i === 0 ? 0 : i < 4 ? 1 : 2, a = i === 0 ? 0 : ring === 1 ? (i - 1) / 3 * TAU + 0.5 : (i - 4) / 5 * TAU + 0.2, lean = [0.02, 0.1, 0.2][ring] + R() * 0.03, len = [0.36, 0.3, 0.24][ring] + R() * 0.04;
+    const ring = i === 0 ? 0 : i < 4 ? 1 : 2, a = i === 0 ? 0 : ring === 1 ? (i - 1) / 3 * TAU + 0.5 : (i - 4) / Math.max(5, n - 4) * TAU + 0.2, lean = [0.02, 0.1, 0.2][ring] + R() * 0.03, len = [0.36, 0.3, 0.24][ring] + R() * 0.04;
     const o = new THREE.Vector3(Math.cos(a) * 0.012, top - 0.2, Math.sin(a) * 0.012), tip = new THREE.Vector3(Math.cos(a) * lean, top + len, Math.sin(a) * lean);
     const mid = o.clone().lerp(tip, 0.5); mid.x *= 0.75; mid.z *= 0.75;
     const curve = new THREE.CatmullRomCurve3([o, mid, tip]), st = new THREE.Group();
@@ -280,7 +300,7 @@ export function emplacements(world) {
   const out = {};
   if (best) {
     const P = (s, o, face = 0) => ({ x: best.o[0] + best.t[0] * s + best.n[0] * o, z: best.o[1] + best.t[1] * s + best.n[1] * o, rot: Math.atan2(best.n[0], best.n[1]) + face });
-    out.cafe = P(-1.5, 0.55); out.chats = P(1.3, 0.45); out.chaises = P(3.2, 1.2); out.mercredi = P(2.6, 4.0, 0.3); out.feu = P(-3.4, 4.2); out.grains = P(-5.0, 2.6, 0.6); out.jouets = P(-0.3, 5.9, 1.1);
+    out.cafe = P(-1.5, 0.55); out.chats = P(1.3, 0.45); out.chaises = P(3.2, 1.2); out.mercredi = P(2.6, 4.0, 0.3); out.feu = P(-3.4, 4.2); out.grains = P(-5.0, 2.6, 0.6); out.jouets = P(-0.3, 5.9, 1.1); out.terre = P(5.1, 5.7, -0.5);
     out._case = best;
   }
   // le chapeau : sur un petit banc, place de la fontaine

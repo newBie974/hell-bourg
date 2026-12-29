@@ -3,8 +3,8 @@
 import * as THREE from 'three';
 import { FIN_VISITE, LIEUX_VISITE } from './souvenirs-textes.js';
 
-const ORDRE = ['chapeau', 'cafe', 'feu', 'grains', 'mercredi', 'chaises', 'jouets', 'chats', 'chapelet'];
-const RECUL = { chaises: 2.3, mercredi: 1.9, feu: 1.6, chapeau: 1.5, chapelet: 1.4 };      // metres ; 1,25 par defaut (les objets sont petits)
+const ORDRE = ['chapeau', 'cafe', 'feu', 'grains', 'mercredi', 'chaises', 'jouets', 'chats', 'terre', 'chapelet'];
+const RECUL = { terre: 1.05, chaises: 2.3, mercredi: 1.9, feu: 1.6, chapeau: 1.5, chapelet: 1.4 };      // metres ; 1,25 par defaut (les objets sont petits)
 const CLAIR = 1.55;      // les gros plans sont souvent a l'ombre des arbres : on ouvre l'exposition
 const DUREE = 8.5, lisse = (k) => k * k * (3 - 2 * k);
 
@@ -69,9 +69,9 @@ export async function init(ctx) {
   const fontaine = ctx.cat?.pos ? [ctx.cat.pos.x, sol(ctx.cat.pos.x, ctx.cat.pos.z), ctx.cat.pos.z] : [20, sol(20, 18), 18];
   tourner(fontaine[0], fontaine[1], fontaine[2], 34, 24, 3, 3.6, 0.45, LIEUX_VISITE.place, LIEUX_VISITE.titre, LIEUX_VISITE.intro, 6.5);
   sujet('chapeau', LIEUX_VISITE.place);
-  const cour = centre(['cafe', 'feu', 'grains', 'mercredi', 'chaises', 'jouets', 'chats']);
+  const cour = centre(['cafe', 'feu', 'grains', 'mercredi', 'chaises', 'jouets', 'chats', 'terre']);
   if (cour) { const n = S.pos?._case?.n; tourner(cour[0], cour[1], cour[2], 13, 8, 0.6, cap(cour[0], cour[2], 13, n ? Math.atan2(n[0], n[1]) : null), 0.5, LIEUX_VISITE.case, '', '', 5, 1.25); }
-  for (const id of ['cafe', 'feu', 'grains', 'mercredi', 'chaises', 'jouets', 'chats']) sujet(id, LIEUX_VISITE.case);
+  for (const id of ['cafe', 'feu', 'grains', 'mercredi', 'chaises', 'jouets', 'chats', 'terre']) sujet(id, LIEUX_VISITE.case);
   const chap = S.items.find((i) => i.id === 'chapelet');
   if (chap) { tourner(chap.x, chap.y, chap.z, 26, 10, 4, cap(chap.x, chap.z, 26), 0.4, LIEUX_VISITE.eglise, '', '', 5); sujet('chapelet', LIEUX_VISITE.eglise); }
   if (S.banc) { const b = S.banc, a = b.rot, c = Math.cos(a), sn = Math.sin(a), fx = sn, fz = c;

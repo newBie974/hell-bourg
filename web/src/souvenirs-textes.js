@@ -8,6 +8,7 @@ export const SOUVENIRS = [
   { id: 'mercredi', titre: 'Le mercredi', texte: 'Le mercredi, c’était des pâtes au beurre, pour nous, ses petits-enfants.' },
   { id: 'chaises', titre: 'Les chaises', texte: 'La maison était petite. On y tenait tous.' },
   { id: 'jouets', titre: 'Les petits-enfants', texte: 'Elle nous aimait avant tout le reste.' },
+  { id: 'terre', titre: 'La terre', texte: 'Elle travaillait souvent la terre, toujours à faire quelque chose. Sa petite pelle au manche de bois.' },
   { id: 'chapelet', titre: 'Le chapelet', texte: 'Elle priait tous les jours, son chapelet entre les doigts.' },
   { id: 'chats', titre: 'Les chats', texte: 'Il y avait toujours des chats chez elle. Tu en es un.' },
 ];
@@ -21,6 +22,6 @@ export const LIEUX_VISITE = {
   eglise: 'Église Saint-Henri',
   cimetiere: 'Cimetière paysager',
   titre: 'Les souvenirs',
-  intro: 'Neuf souvenirs sont posés dans le village. Les voici, un par un.',
+  intro: 'Dix souvenirs sont posés dans le village. Les voici, un par un.',
   banc: 'Un banc, face au cirque. Une rose pour chaque souvenir.',
 };
