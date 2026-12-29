@@ -159,7 +159,7 @@ function rosier(n) {
 
 // ------------------------------------------------------------------ emplacements
 function inPoly(P, x, z) { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const a = P[i], b = P[j]; if ((a[1] > z) !== (b[1] > z) && x < (b[0] - a[0]) * (z - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; }
-function emplacements(world) {
+export function emplacements(world) {
   const B = world.buildings, near = (x, z, m) => B.some((b) => { let x0 = 1e9, x1 = -1e9, z0 = 1e9, z1 = -1e9; for (const q of b.p) { x0 = Math.min(x0, q[0]); x1 = Math.max(x1, q[0]); z0 = Math.min(z0, q[1]); z1 = Math.max(z1, q[1]); } return x > x0 - m && x < x1 + m && z > z0 - m && z < z1 + m && (inPoly(b.p, x, z) || b.p.some((q, i) => { const r = b.p[(i + 1) % b.p.length], dx = r[0] - q[0], dz = r[1] - q[1], t = Math.min(1, Math.max(0, ((x - q[0]) * dx + (z - q[1]) * dz) / (dx * dx + dz * dz || 1))); return Math.hypot(x - q[0] - dx * t, z - q[1] - dz * t) < m; })); });
   const wayDist = (x, z) => { let d = 1e9; for (const w of world.ways) for (let i = 0; i < w.p.length - 1; i++) { const a = w.p[i], b = w.p[i + 1], dx = b[0] - a[0], dz = b[1] - a[1], t = Math.min(1, Math.max(0, ((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz || 1))); d = Math.min(d, Math.hypot(x - a[0] - dx * t, z - a[1] - dz * t) - (w.w || 3) / 2); } return d; };
   const flat = (x, z, r) => { const h = world.heightAt(x, z); let m = 0; for (let i = 0; i < 6; i++) m = Math.max(m, Math.abs(world.heightAt(x + Math.cos(i) * r, z + Math.sin(i) * r) - h)); return m; };
@@ -276,7 +276,9 @@ export async function init(ctx) {
   const sauver = () => { try { localStorage.setItem(CLE, JSON.stringify(items.filter((i) => i.vu).map((i) => i.id))); } catch { /* stockage indisponible */ } };
   fin.querySelector('#fin-suite').addEventListener('click', () => { fin.classList.remove('on', 'vu'); finT = -1; ctx.freeCam = null; });
 
-  window.__souvenirs = { items, banc, pos, nb };
+  // la visite guidee montre le bouquet complet sans toucher a la progression (n = null : retour a l'etat reel)
+  const fleurir = (n) => { if (n == null) return majRosier(); fleurs.forEach((f, i) => { f.visible = i < n; if (f.userData.bouton) f.userData.bouton.visible = i >= n; }); if (banc) banc.hat.visible = n >= items.length; };
+  window.__souvenirs = { items, banc, pos, nb, fleurir };
   return {
     items, banc,
     update(dt, t) {

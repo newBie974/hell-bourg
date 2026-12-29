@@ -109,7 +109,9 @@ html.touch #help { display:none; }
 /* en ligne sous le compteur : en colonne, « Son » passait sous « Miaou » sur un telephone a l'horizontale */
 html.touch #tmenu { top:calc(104px + env(safe-area-inset-top)); flex-direction:row; }
 /* la carte quitte le coin bas-gauche, reserve au pouce qui dirige le chat */
-html.touch #carte { top:calc(12px + env(safe-area-inset-top)); bottom:auto; left:calc(12px + env(safe-area-inset-left)); transform:scale(.8); transform-origin:top left; }
+/* petite sur telephone (100 px) : a 160 px elle mangeait un quart de l'ecran. Le bouton Carte l'agrandit en plein ecran. */
+html.touch #carte { top:calc(12px + env(safe-area-inset-top)); bottom:auto; left:calc(12px + env(safe-area-inset-left)); transform:scale(.5); transform-origin:top left; }
+html.touch #carte { opacity:.9; }
 html.touch #place { left:50%; bottom:calc(14px + env(safe-area-inset-bottom)); transform:translateX(-50%); text-align:center; }
 
 /* ---- ecran d'accueil : un pan de case creole ----
@@ -243,3 +245,29 @@ html.direct #intro { display:none; }
 #journal { margin-top:14px; font:12px/1.45 ui-sans-serif,system-ui,sans-serif; opacity:.8; text-align:left; }
 #journal summary { cursor:pointer; text-align:center; }
 #journal pre { margin:8px 0 0; padding:8px 10px; background:rgba(0,0,0,.35); color:#f2efe6; border-radius:3px; white-space:pre-wrap; word-break:break-word; max-height:38vh; overflow:auto; font:11px/1.4 ui-monospace,Menlo,monospace; user-select:text; -webkit-user-select:text; }
+
+/* ---- visite guidee : la camera se promene seule, on ne garde que le texte du souvenir et deux boutons ---- */
+#start #tour:disabled { opacity:.45; cursor:progress; }
+html.visite #hud, html.visite #touch, html.visite #souv { display:none !important; }
+#visite { position:fixed; inset:0; z-index:30; cursor:pointer; color:#fbf8ee; font-family:"Bodoni 72","Didot","Bodoni MT",Georgia,serif; -webkit-tap-highlight-color:transparent; }
+#visite[hidden] { display:none; }
+#visite::after { content:""; position:absolute; inset:auto 0 0 0; height:46vh; background:linear-gradient(180deg, rgba(12,16,14,0), rgba(12,16,14,.62)); pointer-events:none; }
+#visite .haut { position:absolute; top:calc(14px + env(safe-area-inset-top)); left:calc(18px + env(safe-area-inset-left)); right:calc(18px + env(safe-area-inset-right)); display:flex; align-items:baseline; gap:18px; text-shadow:0 1px 8px rgba(0,0,0,.7); }
+#visite .lieu { font-style:italic; font-size:1.15rem; }
+#visite .pas { font:500 .85rem/1 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif; opacity:.85; margin-right:auto; }
+#visite .lieu:only-child, #visite .pas:empty { margin-right:auto; }
+#visite button, #visite a { font:600 .95rem/1.2 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif; letter-spacing:0; text-transform:none; color:#fbf8ee; background:rgba(14,18,16,.45); border:1px solid rgba(251,248,238,.55); border-radius:3px; padding:9px 14px; cursor:pointer; text-decoration:none; box-shadow:none; }
+#visite button:hover, #visite a:hover { background:rgba(251,248,238,.92); color:#26282a; }
+#visite button:focus-visible, #visite a:focus-visible { outline:2px solid #fbf8ee; outline-offset:2px; }
+#visite .texte { position:absolute; z-index:1; left:50%; bottom:calc(9vh + env(safe-area-inset-bottom)); transform:translateX(-50%); width:min(36rem, 88vw); text-align:center; opacity:0; transition:opacity .9s ease; text-shadow:0 1px 10px rgba(0,0,0,.8), 0 0 2px rgba(0,0,0,.6); pointer-events:none; }
+#visite .texte.on { opacity:1; }
+#visite .texte b { display:block; font-weight:400; font-size:clamp(1.6rem, 3.6vw, 2.3rem); line-height:1.1; margin-bottom:.45rem; }
+#visite .texte b:empty { display:none; }
+#visite .texte p { margin:0; font-style:italic; font-size:clamp(1.05rem, 2.2vw, 1.3rem); line-height:1.5; }
+#visite .fin { position:absolute; z-index:1; left:50%; bottom:calc(13vh + env(safe-area-inset-bottom)); transform:translateX(-50%); width:min(38rem, 90vw); display:flex; flex-wrap:wrap; gap:10px 14px; justify-content:center; opacity:0; pointer-events:none; transition:opacity 2.2s ease 3s; }
+#visite .fin p { flex:0 0 100%; margin:0 0 .6rem; text-align:center; font-style:italic; font-size:clamp(1.25rem, 3vw, 1.6rem); line-height:1.4; text-shadow:0 1px 12px rgba(0,0,0,.8); }
+#visite.fini .fin { opacity:1; pointer-events:auto; }
+#visite.fini .suivant { display:none; }
+#visite.fini { cursor:default; }
+@media (max-height:480px) { #visite .texte { bottom:calc(6vh + env(safe-area-inset-bottom)); } #visite .texte b { font-size:1.45rem; } #visite .fin { bottom:calc(8vh + env(safe-area-inset-bottom)); } }
+@media (prefers-reduced-motion: reduce) { #visite .texte, #visite .fin { transition-duration:.01s; } }

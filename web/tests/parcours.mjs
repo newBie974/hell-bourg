@@ -120,6 +120,16 @@ await session('ordinateur', false, async (T, cas) => {
     await T.touche('KeyV'); await dort(1); const retour = await T.ev('!__game.vol');
     return [a.vol && a.cls && dist(a.p, b) > 3 && monte > 1 && compteurCache && retour, 'hauteur ' + Math.round(a.p[1] - a.sol) + ' m, avance ' + dist(a.p, b).toFixed(0) + ' m, Espace monte de ' + monte.toFixed(0) + ' m, V rend la main : ' + retour];
   });
+  await cas('« Suivre la visite » : les 9 souvenirs défilent seuls, puis le remerciement', async () => {
+    await T.aller('/?notouch&souv=reset'); await T.attendre(`document.querySelector('#intro')?.classList.contains('pret')`, 150); await T.clic('#igo'); await dort(1.2);
+    if (!(await T.clic('#tour'))) return [false, 'bouton absent']; await dort(2);
+    const titres = new Set(); let fini = false;
+    for (let k = 0; k < 60 && !fini; k++) { await dort(0.45); const e = JSON.parse(await T.ev(`JSON.stringify({ t: document.querySelector('#visite .texte b').textContent, f: document.querySelector('#visite').classList.contains('fini') })`)); if (e.t) titres.add(e.t); fini = e.f; if (!fini) await T.clic('#visite .suivant'); }
+    await dort(6); const merci = await T.ev(`getComputedStyle(document.querySelector('#visite .fin')).opacity > 0.5 ? document.querySelector('#visite .fin p').textContent : ''`);
+    const intact = (await T.ev('__souvenirs.nb()')) === 0;
+    await T.clic('#visite .jouer'); await dort(1); const rendu = await T.ev(`document.querySelector('#visite').hidden && !__game.vol && !document.querySelector('#hud').hidden`);
+    return [titres.size === 10 && fini && merci.length > 10 && intact && rendu, (titres.size - 1) + ' souvenirs montrés, progression du joueur intacte : ' + intact + ', retour au jeu : ' + rendu];
+  });
   await cas('page Crédits : auteur, liens et hommage', async () => { await T.aller('/credits.html'); await dort(1); const r = JSON.parse(await T.ev(`JSON.stringify({ t: document.body.textContent, l: [...document.querySelectorAll('a')].map(a => a.href) })`)); return [/Aymeric Dijoux/.test(r.t) && /En hommage à notre mamie/.test(r.t) && r.l.some((h) => h.includes('linkedin.com/in/aymeric-dijoux')) && r.l.some((h) => h.includes('github.com')), r.l.length + ' liens']; });
 });
 

@@ -1,3 +1,4 @@
+import { emplacements } from '../souvenirs.js';
 import * as THREE from 'three';
 import { loadGLB } from '../assets.js';
 import { rng } from './mesher.js';
@@ -195,6 +196,11 @@ export async function init(ctx) {
   const nearFront = (x, z, r) => { const a = fronts.get(key(x, z)); if (a) for (let i = 0; i < a.length; i += 2) if (Math.hypot(a[i] - x, a[i + 1] - z) < r) return true; return false; };
   const occ = new Map(), taken = (x, z, r) => { const i0 = Math.floor(x / 4), j0 = Math.floor(z / 4); for (let i = i0 - 1; i <= i0 + 1; i++) for (let j = j0 - 1; j <= j0 + 1; j++) { const a = occ.get(i + ',' + j); if (a) for (let k = 0; k < a.length; k += 3) if (Math.hypot(a[k] - x, a[k + 1] - z) < a[k + 2] + r) return true; } return false; };
   const take = (x, z, r) => { const k = Math.floor(x / 4) + ',' + Math.floor(z / 4); let a = occ.get(k); if (!a) occ.set(k, a = []); a.push(x, z, r); };
+  // la cour des souvenirs reste degagee : ni arbre, ni massif, ni herbe haute sur les objets (on doit les voir et tourner autour)
+  try { const sv = emplacements(world), c = sv._case;
+    if (c) for (let u = -6.5; u <= 6; u += 2.2) for (let o = 0.6; o <= 7.4; o += 2.2) take(c.o[0] + c.t[0] * u + c.n[0] * o, c.o[1] + c.t[1] * u + c.n[1] * o, 2.4);
+    for (const k in sv) if (k[0] !== '_' && sv[k] && Number.isFinite(sv[k].x)) take(sv[k].x, sv[k].z, 2.2);
+  } catch (e) { console.warn('[vegetation] cour des souvenirs', e); }
   // mobilier pose par ailleurs : rien a moins de 2,5 m d'une corde a linge ni de 3 m d'une voiture
   { const life = ctx.props?.life || {}; for (const p of life.linge || []) take(p[0], p[1], 2.5); for (const p of life.cars || []) take(p[0], p[1], 3.0); }
   const propAt = ctx.props?.occupied || null;   // registre du mobilier, s'il est expose un jour

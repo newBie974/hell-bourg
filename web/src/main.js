@@ -62,6 +62,7 @@ async function boot() {
     ['hud', () => import('./ui/hud.js')],
     ['souvenirs', () => import('./souvenirs.js')],
     ['survol', () => import('./survol.js')],
+    ['visite', () => import('./visite.js')],
   ]) {
     if (params.get('no')?.split(',').includes(name)) continue;
     try { mods[name] = await (await load()).init(ctx); } catch (e) { console.error('[module ' + name + ']', e); }
@@ -165,12 +166,15 @@ async function boot() {
   $('howbtn').addEventListener('click', () => { const h = $('how'), v = h.hidden; h.hidden = !v; $('howbtn').setAttribute('aria-expanded', String(v)); });
   step('pret'); $('status').textContent = 'Prêt.'; $('bar').firstElementChild.style.width = '100%';
   const play = $('play'); play.disabled = false; play.textContent = 'Entrer dans le village';
-  const start = () => { note('lancement'); images = 0; dispatchEvent(new Event('hb:jeu')); attract = false; ctx.freeCam = null; $('start').classList.add('gone'); $('hud').hidden = false; if (!input.touch) canvas.requestPointerLock?.()?.catch?.(() => {}); input.showTouch?.(true); mods.audio?.start?.(); };
-  play.addEventListener('click', start);
+  const start = (libre = false) => { note('lancement'); images = 0; dispatchEvent(new Event('hb:jeu')); attract = false; ctx.freeCam = null; $('start').classList.add('gone'); $('hud').hidden = false; if (!input.touch && !libre) canvas.requestPointerLock?.()?.catch?.(() => {}); input.showTouch?.(true); mods.audio?.start?.(); };
+  play.addEventListener('click', () => start());
   // mode exploration : survol libre, sans le chat ni la partie jeu (?vol ou ?vol=x,z,hauteur,cap,inclinaison)
   const voler = (pose) => { start(); mods.survol?.demarrer(pose); };
+  const visiter = () => { start(true); mods.visite?.demarrer?.(); };
+  const tour = $('tour'); if (tour) { tour.disabled = !mods.visite?.demarrer; tour.addEventListener('click', visiter); }
   const fly = $('fly'); if (fly) { fly.disabled = false; fly.addEventListener('click', () => voler()); }
   if (params.has('vol')) voler(params.get('vol') ? params.get('vol').split(',').map(Number) : null);
+  else if (params.has('visite')) visiter();
   else if (params.has('auto')) start();
   if (LOW && !params.has('garder')) { window.__allege = libererTableaux(scene); if (params.has('envoi')) try { window.__allege.envoyes = envoyerTout(renderer, scene, camera); } catch (e) { console.warn('envoi', e); } }
   frame();

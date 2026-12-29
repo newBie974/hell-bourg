@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0d1210">
 <title>Hell-Bourg — la balade du chat</title>
 <link rel="stylesheet" href="/src/ui/style.css">
-<script>if(/[?&](auto|vol|at)\b/.test(location.search))document.documentElement.classList.add('direct')</script>
+<script>if(/[?&](auto|vol|at|visite)\b/.test(location.search))document.documentElement.classList.add('direct')</script>
 </head>
 <body>
 <canvas id="c"></canvas>
@@ -47,6 +47,7 @@
     <p id="status">Chargement…</p>
     <div class="actions">
       <button id="play" disabled>Chargement du village…</button>
+      <button id="tour" class="ghost" type="button" disabled>Suivre la visite</button>
       <button id="fly" class="ghost" type="button" disabled>Survoler le village</button>
       <button id="howbtn" class="ghost" type="button" aria-expanded="false" aria-controls="how">Commandes</button>
       <a class="ghost" href="/credits.html">Crédits</a>

@@ -12,3 +12,15 @@ export const SOUVENIRS = [
   { id: 'chats', titre: 'Les chats', texte: 'Il y avait toujours des chats chez elle. Tu en es un.' },
 ];
 export const FIN = 'Merci d’avoir joué, et d’avoir découvert Hell-Bourg.';
+
+// ---- Visite guidee (bouton « Suivre la visite ») : memes phrases que le carnet, plus ces quelques lignes ----
+export const FIN_VISITE = 'Merci d’avoir regardé, et d’avoir découvert Hell-Bourg.';
+export const LIEUX_VISITE = {
+  place: 'Place de la fontaine',
+  case: 'La petite case',
+  eglise: 'Église Saint-Henri',
+  cimetiere: 'Cimetière paysager',
+  titre: 'Les souvenirs',
+  intro: 'Neuf souvenirs sont posés dans le village. Les voici, un par un.',
+  banc: 'Un banc, face au cirque. Une rose pour chaque souvenir.',
+};
