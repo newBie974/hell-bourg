@@ -340,7 +340,10 @@ export async function buildTerrain(world, renderer, scene, step) {
   const tProx = proximityTexture(surfC, builtImg, vegImg, pitchC); vegImg.close();
   builtImg.close();
   const tDist = distanceTexture(world);
-  const tSurface = new THREE.Texture(surfC);
+  // telephone : masque de surfaces a demi-resolution (9 Mo au lieu de 36 sur la carte graphique)
+  let surfT = surfC;
+  if (globalThis.__LOWQ) { surfT = new OffscreenCanvas(surfC.width >> 1, surfC.height >> 1); const g2 = surfT.getContext('2d'); g2.imageSmoothingQuality = 'high'; g2.drawImage(surfC, 0, 0, surfT.width, surfT.height); }
+  const tSurface = new THREE.Texture(surfT);
   tSurface.flipY = false; tSurface.minFilter = THREE.LinearMipmapLinearFilter; tSurface.generateMipmaps = true;
   tSurface.anisotropy = 4; tSurface.needsUpdate = true;
   const shared = {
@@ -354,7 +357,7 @@ export async function buildTerrain(world, renderer, scene, step) {
   const loader = new THREE.TextureLoader();
   for (let tz = 0; tz < height / tile; tz++) for (let tx = 0; tx < width / tile; tx++) {
     const x0 = world.X0 + tx * tile, z0 = world.Z0 + tz * tile;
-    const map = loader.load(`${world.base}ortho/${tx}_${tz}.jpg`);
+    const map = loader.load(`${world.base}ortho${globalThis.__LOWQ ? '_low' : ''}/${tx}_${tz}.jpg`);
     map.colorSpace = THREE.SRGBColorSpace; map.flipY = false; map.anisotropy = 8;
     map.wrapS = map.wrapT = THREE.ClampToEdgeWrapping;
     const mat = new THREE.MeshStandardMaterial({ map, roughness: 1, metalness: 0 });
@@ -592,7 +595,7 @@ export function buildRing(world, ring, name, stepN, holeHalfX, holeHalfZ, render
   g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
   g.setIndex(idx); g.computeVertexNormals();
-  const map = new THREE.TextureLoader().load(world.base + name + '.jpg');
+  const map = new THREE.TextureLoader().load(world.base + name + (globalThis.__LOWQ ? '_low' : '') + '.jpg');
   map.colorSpace = THREE.SRGBColorSpace; map.flipY = false; map.anisotropy = renderer.capabilities.getMaxAnisotropy();
   // Remparts : l'orthophoto porte deja son eclairage ; on l'etalonne (vert profond, ombres rouvertes) et le relief IGN
   // module doucement la lumiere pour que les versants a l'ombre restent lisibles. Pas de brume ni de voile.

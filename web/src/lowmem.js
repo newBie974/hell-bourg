@@ -3,7 +3,7 @@
 // (« impossible d'ouvrir cette page »). Les grandes images sont remplacees par une copie plus petite.
 import * as THREE from 'three';
 
-const plafond = (url) => (/world\/mid\.jpg/.test(url) ? 2048 : /world\/far\.jpg/.test(url) ? 1024 : /world\/ortho\//.test(url) ? 512 : /atlas|impostor/.test(url) ? 1024 : /color\.jpg/.test(url) ? 512 : 256);
+const plafond = (url) => (/^blob:|^data:/.test(url) ? 512 : /world\/mid(_low)?\.jpg/.test(url) ? 1024 : /world\/far(_low)?\.jpg/.test(url) ? 1024 : /world\/ortho(_low)?\//.test(url) ? 512 : /atlas|impostor/.test(url) ? 1024 : /color\.jpg/.test(url) ? 512 : 256);
 
 export function installLowMem() {
   const reduire = (img, max) => {
@@ -22,7 +22,7 @@ export function installLowMem() {
   const BL = THREE.ImageBitmapLoader.prototype.load;
   THREE.ImageBitmapLoader.prototype.load = function (url, onLoad, onProgress, onError) {
     return BL.call(this, url, (bmp) => {
-      const k = 256 / Math.max(bmp.width, bmp.height);
+      const k = 512 / Math.max(bmp.width, bmp.height);
       if (!(k < 1) || typeof createImageBitmap !== 'function') { onLoad && onLoad(bmp); return; }
       createImageBitmap(bmp, { resizeWidth: Math.max(1, Math.round(bmp.width * k)), resizeHeight: Math.max(1, Math.round(bmp.height * k)), resizeQuality: 'medium' })
         .then((petit) => { bmp.close?.(); onLoad && onLoad(petit); }, () => onLoad && onLoad(bmp));

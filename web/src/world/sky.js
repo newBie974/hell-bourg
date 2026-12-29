@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
-import { ASSETS } from '../assets.js';
+import { assetDir } from '../assets.js';
 import { rng } from './mesher.js';
 
 const AIR = new THREE.Color(0.36, 0.52, 0.76);                  // lumiere diffusee par l'air entre l'oeil et les remparts
@@ -77,7 +77,7 @@ function cloudField() {
 
 // Le HDRI sert d'eclairage ambiant et donne la direction du soleil ; le fond visible est procedural
 export async function buildSky(scene, renderer, name = 'alps_field') {
-  const hdr = await new HDRLoader().loadAsync(`${ASSETS}sky/${name}.hdr`);
+  const hdr = await new HDRLoader().loadAsync(`${assetDir()}sky/${name}.hdr`);
   hdr.mapping = THREE.EquirectangularReflectionMapping;
   scene.environment = hdr;
   // Fond : ciel procedural d'un matin humide dans le cirque (le HDRI ne sert plus qu'a l'eclairage ambiant :
@@ -160,7 +160,7 @@ export async function buildSky(scene, renderer, name = 'alps_field') {
   dome.material.uniforms.uSun.value.copy(dir);
   installAtmosphere(dir);
   sun.castShadow = true;
-  sun.shadow.mapSize.set(globalThis.__LOWQ ? 2048 : 4096, globalThis.__LOWQ ? 2048 : 4096);
+  sun.shadow.mapSize.set(globalThis.__LOWQ ? 1024 : 4096, globalThis.__LOWQ ? 1024 : 4096);
   const R = globalThis.__LOWQ ? 60 : 85;       // demi-largeur couverte par les ombres (m)
   Object.assign(sun.shadow.camera, { left: -R, right: R, top: R, bottom: -R, near: 1, far: 420 });
   sun.shadow.bias = -0.00008; sun.shadow.normalBias = 0.02;

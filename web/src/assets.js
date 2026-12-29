@@ -2,7 +2,9 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
 export const ASSETS = import.meta.env.BASE_URL + 'assets/';
-export const texPath = (name, kind) => `${ASSETS}textures/${name}/${kind}.jpg`;
+// Telephone : memes fichiers, deja reduits (pipeline/make_low.py), pour ne pas decoder des centaines de grandes images
+export const assetDir = () => (globalThis.__LOWQ ? import.meta.env.BASE_URL + 'assets-low/' : ASSETS);
+export const texPath = (name, kind) => `${assetDir()}textures/${name}/${kind}.jpg`;
 
 export async function loadImage(url) {
   const r = await fetch(url);
@@ -29,7 +31,7 @@ export function pbr(name, { repeat = 1, aniso = 8, arm = true } = {}) {
 }
 
 const gl = new GLTFLoader();
-export const loadGLB = (path) => gl.loadAsync(ASSETS + path);
+export const loadGLB = (path) => gl.loadAsync(assetDir() + path);
 
 // Moyenne (lineaire) d'une texture de couleur : sert a neutraliser une texture qu'on veut teinter
 const avgCache = new Map();

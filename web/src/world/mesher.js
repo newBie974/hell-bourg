@@ -95,7 +95,7 @@ export class Mesher {
     if (!this.i.length) return null;
     const g = new THREE.BufferGeometry();
     g.setAttribute('position', new THREE.Float32BufferAttribute(this.p, 3));
-    if (globalThis.__LOWQ) {      // telephone : normales et couleurs sur un octet (quatre fois moins de memoire)
+    if (globalThis.__LOWQ && !/[?&]nocomp/.test(location.search)) {      // telephone : normales et couleurs sur un octet (quatre fois moins de memoire)
       const n = new Int8Array(this.n.length), c = new Uint8Array(this.c.length);
       for (let k = 0; k < n.length; k++) n[k] = Math.round(Math.max(-1, Math.min(1, this.n[k])) * 127);
       for (let k = 0; k < c.length; k++) c[k] = Math.round(Math.max(0, Math.min(1, this.c[k])) * 255);

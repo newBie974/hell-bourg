@@ -1,4 +1,5 @@
 import './ambiance.js';
+import { note, precedent } from './diag.js';
 import * as THREE from 'three';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
@@ -16,8 +17,9 @@ import { installLowMem, memoireTextures, libererTableaux, envoyerTout } from './
 const params = new URLSearchParams(location.search);
 const $ = (id) => document.getElementById(id);
 const STEPS = 10; let done = 0;
-const tas = (window.__tas = []), noteTas = (l) => { globalThis.gc?.(); if (performance.memory) tas.push(l + ' ' + Math.round(performance.memory.usedJSHeapSize / 1e6)); };
-const step = (label) => { done++; noteTas(label); $('bar').firstElementChild.style.width = Math.min(done / STEPS, 1) * 100 + '%'; $('status').textContent = 'Chargement : ' + label + '…';
+const tas = (window.__tas = []), noteTas = (l) => { note(l); globalThis.gc?.(); if (performance.memory) tas.push(l + ' ' + Math.round(performance.memory.usedJSHeapSize / 1e6)); };
+const ARRET = new URLSearchParams(location.search).get('arret');
+const step = (label) => { done++; noteTas(label); if (ARRET && label.startsWith(ARRET)) throw new Error('arret de diagnostic : ' + label); $('bar').firstElementChild.style.width = Math.min(done / STEPS, 1) * 100 + '%'; $('status').textContent = 'Chargement : ' + label + '…';
   const ib = $('ibar'); if (ib) { ib.firstElementChild.style.width = Math.min(done / STEPS, 1) * 100 + '%'; $('istatus').textContent = 'Le village se charge : ' + label + '…'; } };
 
 async function boot() {
@@ -45,7 +47,9 @@ async function boot() {
     scene.add(ring);
   }
 
+  const PAUSE = params.has('pause') ? +params.get('pause') : LOW ? 600 : 0;
   const ctx = { scene, renderer, camera, world, col, sky, terrain, step, params };
+  if (PAUSE) await new Promise((ok) => setTimeout(ok, PAUSE));
   const mods = {};
   // nuages accroches aux cretes des remparts (en altitude seulement : aucun voile sur le village)
   if (!params.get('no')?.split(',').includes('mist')) mods.mist = buildMist(world, scene);
@@ -62,6 +66,7 @@ async function boot() {
     if (params.get('no')?.split(',').includes(name)) continue;
     try { mods[name] = await (await load()).init(ctx); } catch (e) { console.error('[module ' + name + ']', e); }
     noteTas('apres ' + name);
+    if (PAUSE) await new Promise((ok) => setTimeout(ok, PAUSE));      // laisse le navigateur rendre la memoire de travail de l'etape
   }
 
   step('chat');
@@ -100,7 +105,9 @@ async function boot() {
   const PR_MAX = renderer.getPixelRatio(), PR_STEPS = [1.5, 1.25, 1].filter((v) => v < PR_MAX), fixedPR = params.has('dpr');
   let wall = performance.now(), wAcc = 0, wFrames = 0, slow = 0, fast = 0, prLevel = -1;
   const setPR = (lv) => { prLevel = lv; renderer.setPixelRatio(lv < 0 ? PR_MAX : PR_STEPS[lv]); resize(); slow = fast = 0; };
+  let images = -1;
   function frame() {
+    if (images >= 0 && (images < 4 || images === 30 || images === 300)) note('image ' + images); if (images >= 0) images++;
     const dt = Math.min(clock.getDelta(), 0.05); t += dt;
     const now = performance.now(), real = (now - wall) / 1000; wall = now;
     if (!ctx.vol) cat.update(dt, t);
@@ -127,6 +134,8 @@ async function boot() {
     }
     requestAnimationFrame(frame);
   }
+  if (params.has('plat')) scene.overrideMaterial = new THREE.MeshLambertMaterial({ color: 0xbbbbbb });      // diagnostic : un seul programme de rendu
+  canvas.addEventListener('webglcontextlost', () => note('CONTEXTE GRAPHIQUE PERDU'));
   window.__game = ctx;
   window.__mem = () => ({ ...memoireTextures(scene), geometries: renderer.info.memory.geometries, triangles: renderer.info.render.triangles });
   // camera libre de mise au point : __shot(x, z, hauteur au-dessus du sol, cap en degres (0 = nord), inclinaison)
@@ -145,19 +154,25 @@ async function boot() {
     ctx.freeCam = { p: new THREE.Vector3(px, c.y + 13, pz), t: new THREE.Vector3(c.x + 4 + lx * off, c.y + 2.2, c.z + 5 + lz * off) };
   } };
   $('start').classList.add('ready');
+  if (precedent) {      // la visite precedente a ete coupee net : on montre ou, pour pouvoir le signaler
+    const j = document.createElement('details'); j.id = 'journal';
+    j.innerHTML = '<summary>La visite précédente s’est interrompue. Voir le détail</summary><pre></pre>';
+    j.querySelector('pre').textContent = precedent.lignes.slice(-14).join('\n');
+    ($('start').querySelector('.card') || $('start')).appendChild(j);
+  }
   // presentation de chargement : le bouton apparait quand tout est pret, puis elle s'efface sur le village
   { const intro = $('intro'), go = $('igo'); if (intro && go) { intro.classList.add('pret'); go.disabled = false; go.addEventListener('click', () => { intro.classList.add('parti'); $('play')?.focus(); }); } }
   $('howbtn').addEventListener('click', () => { const h = $('how'), v = h.hidden; h.hidden = !v; $('howbtn').setAttribute('aria-expanded', String(v)); });
   step('pret'); $('status').textContent = 'Prêt.'; $('bar').firstElementChild.style.width = '100%';
   const play = $('play'); play.disabled = false; play.textContent = 'Entrer dans le village';
-  const start = () => { dispatchEvent(new Event('hb:jeu')); attract = false; ctx.freeCam = null; $('start').classList.add('gone'); $('hud').hidden = false; if (!input.touch) canvas.requestPointerLock?.()?.catch?.(() => {}); input.showTouch?.(true); mods.audio?.start?.(); };
+  const start = () => { note('lancement'); images = 0; dispatchEvent(new Event('hb:jeu')); attract = false; ctx.freeCam = null; $('start').classList.add('gone'); $('hud').hidden = false; if (!input.touch) canvas.requestPointerLock?.()?.catch?.(() => {}); input.showTouch?.(true); mods.audio?.start?.(); };
   play.addEventListener('click', start);
   // mode exploration : survol libre, sans le chat ni la partie jeu (?vol ou ?vol=x,z,hauteur,cap,inclinaison)
   const voler = (pose) => { start(); mods.survol?.demarrer(pose); };
   const fly = $('fly'); if (fly) { fly.disabled = false; fly.addEventListener('click', () => voler()); }
   if (params.has('vol')) voler(params.get('vol') ? params.get('vol').split(',').map(Number) : null);
   else if (params.has('auto')) start();
-  if (LOW && !params.has('garder')) { window.__allege = libererTableaux(scene); try { window.__allege.envoyes = envoyerTout(renderer, scene, camera); } catch (e) { console.warn('envoi', e); } }
+  if (LOW && !params.has('garder')) { window.__allege = libererTableaux(scene); if (params.has('envoi')) try { window.__allege.envoyes = envoyerTout(renderer, scene, camera); } catch (e) { console.warn('envoi', e); } }
   frame();
 }
 boot().catch((e) => { console.error(e); $('status').textContent = 'Erreur : ' + e.message; });

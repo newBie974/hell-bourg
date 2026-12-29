@@ -106,7 +106,8 @@ html.touch #help { display:none; }
 @media (orientation:portrait) and (pointer:coarse) {
   #start .card::after { content:"Tournez le téléphone à l'horizontale pour mieux voir."; display:block; margin-top:10px; font:13px/1.4 ui-sans-serif,system-ui,sans-serif; opacity:.75; }
 }
-html.touch #tmenu { top:calc(104px + env(safe-area-inset-top)); }
+/* en ligne sous le compteur : en colonne, « Son » passait sous « Miaou » sur un telephone a l'horizontale */
+html.touch #tmenu { top:calc(104px + env(safe-area-inset-top)); flex-direction:row; }
 /* la carte quitte le coin bas-gauche, reserve au pouce qui dirige le chat */
 html.touch #carte { top:calc(12px + env(safe-area-inset-top)); bottom:auto; left:calc(12px + env(safe-area-inset-left)); transform:scale(.8); transform-origin:top left; }
 html.touch #place { left:50%; bottom:calc(14px + env(safe-area-inset-bottom)); transform:translateX(-50%); text-align:center; }
@@ -237,3 +238,8 @@ html.direct #intro { display:none; }
 #son:hover { background:#fff; }
 #son:focus-visible { outline:3px solid #f1f0e4; outline-offset:3px; }
 #son[hidden] { display:none; }
+
+/* journal de la visite precedente (affiche seulement apres une coupure) */
+#journal { margin-top:14px; font:12px/1.45 ui-sans-serif,system-ui,sans-serif; opacity:.8; text-align:left; }
+#journal summary { cursor:pointer; text-align:center; }
+#journal pre { margin:8px 0 0; padding:8px 10px; background:rgba(0,0,0,.35); color:#f2efe6; border-radius:3px; white-space:pre-wrap; word-break:break-word; max-height:38vh; overflow:auto; font:11px/1.4 ui-monospace,Menlo,monospace; user-select:text; -webkit-user-select:text; }

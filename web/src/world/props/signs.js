@@ -8,8 +8,10 @@ const STYLES = [['#6e1f2a', '#f1e6c4'], ['#ede2b8', '#1f5a3d'], ['#1f5a3d', '#f1
 export const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
 export function createSigns(kit) {
-  const canvas = document.createElement('canvas'); canvas.width = AW; canvas.height = AH;
-  const g = canvas.getContext('2d');
+  // telephone : atlas dessine a demi-taille (les coordonnees restent exprimees en 2048 x 4096)
+  const ECH = globalThis.__LOWQ ? 0.5 : 1;
+  const canvas = document.createElement('canvas'); canvas.width = AW * ECH; canvas.height = AH * ECH;
+  const g = canvas.getContext('2d'); g.scale(ECH, ECH);
   g.fillStyle = '#6e1f2a'; g.fillRect(0, 0, AW, AH);
   const tex = new THREE.CanvasTexture(canvas); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
   kit.mats.sign = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.82, envMapIntensity: 0.6 });
