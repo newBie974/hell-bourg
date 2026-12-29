@@ -7,3 +7,4 @@ pipeline/cache/
 # traces de travail locales
 .codex-run/
 docs/captures/
+.wrangler/

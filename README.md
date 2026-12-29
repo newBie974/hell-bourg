@@ -34,3 +34,15 @@ python3 pipeline/build_world.py     # numpy, scipy, Pillow ; curl pour les tél�
 ```
 
 Crédits détaillés : `web/public/credits.html` et `web/public/assets/CREDITS.md`.
+
+## Déployer
+
+Le site est servi par Cloudflare (site statique, `web/wrangler.jsonc`) :
+
+```bash
+cd web
+npx wrangler login   # une seule fois
+npm run deploy
+```
+
+En ligne : https://hell-bourg.aymericelie-dijoux.workers.dev

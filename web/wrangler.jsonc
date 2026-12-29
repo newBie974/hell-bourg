@@ -1,0 +1,6 @@
+{
+  // Site statique : le dossier dist (npm run build) est servi tel quel par Cloudflare
+  "name": "hell-bourg",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}
