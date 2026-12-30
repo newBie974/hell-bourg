@@ -41,6 +41,18 @@ Le village est reconstitué à partir du relief (IGN) et du plan (OpenStreetMap)
 - [L'Âme de la France, la statue qui fit scandale](https://hell-bourg.dijoux.dev/histoires/statue-dynamitee): À Hell-Bourg, le monument aux morts est une guerrière de bronze jugée indécente, dynamitée en 1941 puis relevée. Les deux versions de son histoire.
 - [D'où viennent les noms du cirque de Salazie](https://hell-bourg.dijoux.dev/histoires/noms-du-cirque): Salazie, Hell-Bourg, Bé Maho, Anchaing, Bélouve, Trou de Fer : ce que les sources disent de l'origine de ces noms, entre malgache, marronnage et colonie.
 
+## Randonnées au départ de Hell-Bourg
+
+- [Les anciens thermes](https://hell-bourg.dijoux.dev/randonnees/anciens-thermes): Du centre de Hell-Bourg aux ruines des anciens thermes : une courte marche vers la ravine du Bras Sec, sur les traces de la station thermale.
+- [La source Manouilh](https://hell-bourg.dijoux.dev/randonnees/source-manouilh): De Hell-Bourg à la source Manouilh par la forêt de Terre Plate : chiffres des fiches, niveau demandé et vérifications à faire avant de partir.
+- [Les Trois Cascades](https://hell-bourg.dijoux.dev/randonnees/trois-cascades): Une courte randonnée de Hell-Bourg aux Trois Cascades : montée raide sous les filaos, oratoire, retour possible par les anciens thermes et le village.
+- [La boucle de Terre Plate](https://hell-bourg.dijoux.dev/randonnees/terre-plate): Une boucle d'environ trois heures depuis Hell-Bourg : montée raide au plateau de Terre Plate, forêt de cryptomérias, kiosques et vues sur le cirque.
+- [De Hell-Bourg à Bélouve](https://hell-bourg.dijoux.dev/randonnees/belouve): La montée de Hell-Bourg au gîte de Bélouve : un sentier en lacets le long du rempart, des vues sur le cirque de Salazie, et ce qu'il faut vérifier.
+- [Le Trou de Fer par Bélouve](https://hell-bourg.dijoux.dev/randonnees/trou-de-fer): Le belvédère du Trou de Fer à pied depuis Hell-Bourg, par le gîte et la forêt de Bélouve : une longue journée, des travaux et des fermetures à vérifier.
+- [Le Piton d'Anchaing](https://hell-bourg.dijoux.dev/randonnees/piton-d-anchaing): Le Piton d'Anchaing se gravit depuis Îlet à Vidot, près de Hell-Bourg : montée raide, court passage aérien et tour du sommet sur le cirque.
+- [Le Cap Anglais](https://hell-bourg.dijoux.dev/randonnees/cap-anglais): Le Cap Anglais depuis Hell-Bourg par Terre Plate, et la boucle par le gîte de Bélouve : une randonnée très raide, pour marcheurs entraînés.
+- [De Hell-Bourg à la Caverne Dufour](https://hell-bourg.dijoux.dev/randonnees/caverne-dufour): De Hell-Bourg au refuge de la Caverne Dufour par le Cap Anglais : près de 1 500 m de montée, pour marcheurs entraînés, vers le Piton des Neiges.
+
 ## Optional
 
 - [Sources des textes, page par page](https://hell-bourg.dijoux.dev/sources)

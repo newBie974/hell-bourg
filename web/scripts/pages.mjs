@@ -32,6 +32,14 @@ const IMG_H = { 'heva-et-anchaing': ['fontaine', 'La statue d’Héva sur la fon
 const ACCUEIL_H = { id: '_histoires', chemin: 'legendes-et-histoires', nom: 'Légendes et histoires', genre: 'village' };
 const PLAN_H = HIST.map((t) => ({ id: t.id, chemin: 'histoires/' + t.id, nom: t.nom, genre: 'histoire', nature: t.nature, img: IMG_H[t.id]?.[0] || null, alt: IMG_H[t.id]?.[1] }));
 TEXTES.push(...HIST);
+// les randonnees : contenu/randonnees.json (ids prefixes pour ne pas croiser ceux des lieux)
+const FR = join(WEB, 'contenu/randonnees.json'), RANDO = (existsSync(FR) ? JSON.parse(readFileSync(FR, 'utf8')).pages : []).map((t) => ({ ...t, id: 'rando-' + t.id, slug: t.id, nature: 'randonnée' }));
+const ACCUEIL_R = { id: '_randos', chemin: 'randonnees', nom: 'Randonnées au départ de Hell-Bourg', genre: 'village' };
+const PLAN_R = RANDO.map((t) => ({ id: t.id, chemin: 'randonnees/' + t.slug, nom: t.nom, genre: 'histoire', nature: t.nature, acc: ACCUEIL_R, img: null }));
+PLAN_H.forEach((q) => { q.acc = ACCUEIL_H; });
+TEXTES.push(...RANDO);
+const ETIQ = { 'légende': 'Légende', 'randonnée': 'Randonnée' };
+const AVIS_R = '<p><em>Cette page ne remplace ni une carte ni une fiche de randonnée. À La Réunion, les sentiers ferment souvent après les pluies ou un éboulis : vérifiez l’état du sentier le jour même auprès de l’ONF ou de l’office de tourisme, partez tôt et emportez de l’eau.</em></p>';
 const ech = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const typo = (t) => ech(t).replace(/ ([:;!?»])/g, '&nbsp;$1').replace(/« /g, '«&nbsp;').replace(/'/g, '’');
 const url = (p) => SITE + '/' + p.chemin;
@@ -53,6 +61,8 @@ figure{margin:0 -24px 1.6em}figure img{display:block;width:100%;height:auto;aspe
 figcaption{font:13px/1.4 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif;opacity:.7;padding:8px 24px 0}
 h2{font:700 27px/1.15 "Bodoni 72","Bodoni 72 Oldstyle",Didot,"Bodoni MT",Georgia,serif;margin:1.6em 0 .45em}
 p{margin:0 0 1em;text-wrap:pretty}
+main>p,main section>p,.liste p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.jeu p,.genre{text-align:left;hyphens:manual}
 .reperes{margin:1.6em 0;padding:16px 20px;background:#fffdf6;border:2px solid var(--encre);border-radius:2px}
 .reperes div{display:grid;grid-template-columns:minmax(110px,30%) 1fr;gap:4px 16px;padding:5px 0;border-top:1px solid var(--planche)}
 .reperes div:first-child{border-top:0}.reperes dt{font:600 14px/1.5 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif}.reperes dd{margin:0;font-size:16px;line-height:1.45}
@@ -73,8 +83,8 @@ footer div{max-width:712px;margin:0 auto}footer a{color:inherit}
 
 function page(p, t) {
   const hist = p.genre === 'histoire', village = p.genre === 'village' || hist, lien = p.at ? `/?at=${p.at.join(',')}` : '/', image = p.img === null ? null : (p.img || p.id);
-  const autres = PLAN.filter((q) => q.id !== p.id), recits = PLAN_H.filter((q) => q.id !== p.id);
-  const fil = [{ nom: 'Hell-Bourg, la balade du chat', u: SITE + '/' }, ...(hist ? [{ nom: ACCUEIL_H.nom, u: url(ACCUEIL_H) }] : village ? [] : [{ nom: 'Visiter Hell-Bourg', u: url(PLAN[0]) }]), { nom: p.nom, u: url(p) }];
+  const autres = PLAN.filter((q) => q.id !== p.id), recits = PLAN_H.filter((q) => q.id !== p.id), randos = PLAN_R.filter((q) => q.id !== p.id), rando = p.nature === 'randonnée';
+  const fil = [{ nom: 'Hell-Bourg, la balade du chat', u: SITE + '/' }, ...(hist ? [{ nom: p.acc.nom, u: url(p.acc) }] : village ? [] : [{ nom: 'Visiter Hell-Bourg', u: url(PLAN[0]) }]), { nom: p.nom, u: url(p) }];
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: fil.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.nom, item: f.u })) },
     { '@context': 'https://schema.org', ...(hist ? { '@type': 'Article', headline: p.nom, inLanguage: 'fr', about: { '@type': 'Place', name: 'Hell-Bourg, Salazie, La Réunion' } } : { '@type': village ? 'TouristDestination' : 'TouristAttraction', name: p.id === 'hell-bourg' ? 'Hell-Bourg' : p.id === 'salazie' ? 'Cirque de Salazie' : p.nom }), description: t.description, url: url(p), ...(image ? { image: `${SITE}/lieux/img/${image}.jpg` } : {}),
@@ -104,12 +114,13 @@ ${ld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script
 </head>
 <body>
 <div class="toit"></div><div class="frise"></div>
-<nav class="nav" aria-label="Fil d’Ariane"><a href="/">Hell-Bourg, la balade du chat</a>${hist ? `<span>›</span><a href="/${ACCUEIL_H.chemin}">${ACCUEIL_H.nom}</a>` : village ? '' : `<span>›</span><a href="/${PLAN[0].chemin}">Visiter Hell-Bourg</a>`}</nav>
+<nav class="nav" aria-label="Fil d’Ariane"><a href="/">Hell-Bourg, la balade du chat</a>${hist ? `<span>›</span><a href="/${p.acc.chemin}">${p.acc.nom}</a>` : village ? '' : `<span>›</span><a href="/${PLAN[0].chemin}">Visiter Hell-Bourg</a>`}</nav>
 <main>
-${hist ? `<p class="genre">${p.nature === 'légende' ? 'Légende' : 'Histoire'}</p>` : ''}<h1>${typo(p.id === 'hell-bourg' ? 'Visiter Hell-Bourg' : p.id === 'salazie' ? 'Le cirque de Salazie' : p.nom)}</h1>
+${hist ? `<p class="genre">${ETIQ[p.nature] || 'Histoire'}</p>` : ''}<h1>${typo(p.id === 'hell-bourg' ? 'Visiter Hell-Bourg' : p.id === 'salazie' ? 'Le cirque de Salazie' : p.nom)}</h1>
 <p class="chapo">${typo(t.chapo)}</p>
 ${image ? `<figure><img src="/lieux/img/${image}.jpg" width="1200" height="675" alt="${ech(p.alt || `${p.nom}, à Hell-Bourg, dans la reconstitution 3D du village.`)}"><figcaption>Vue tirée de la reconstitution 3D du village. Ce n’est pas une photographie.</figcaption></figure>` : ''}
 ${t.sections.map((s) => `<h2>${typo(s.titre)}</h2>\n${s.paragraphes.map((x) => `<p>${typo(x)}</p>`).join('\n')}`).join('\n')}
+${rando ? AVIS_R : ''}
 ${['marthe', 'alice', 'cimes', 'heva', 'office'].includes(p.id) ? '<p><em>Ouverture, carte et services changent : vérifiez-les auprès de l’établissement ou de l’office de tourisme avant de vous déplacer.</em></p>' : ''}
 ${t.reperes?.length ? `<dl class="reperes">${t.reperes.map((r) => `<div><dt>${typo(r.label)}</dt><dd>${typo(r.valeur)}</dd></div>`).join('')}</dl>` : ''}
 <section class="jeu">
@@ -117,7 +128,9 @@ ${t.reperes?.length ? `<dl class="reperes">${t.reperes.map((r) => `<div><dt>${ty
 <p>${village ? 'Le village a été reconstitué à partir du relief et du plan réels. On s’y promène à hauteur de chat, dans le navigateur, sans rien installer.' : `${typo(p.nom)} fait partie des treize lieux à retrouver dans la reconstitution du village. Le lien vous dépose juste à côté.`}</p>
 <a class="btn" href="${lien}">${village ? 'Entrer dans le village' : 'M’y déposer'}</a><a class="btn clair" href="/?visite">Suivre la visite guidée</a>
 </section>
-${recits.length ? `<h2>${hist ? 'Autres légendes et histoires' : 'Légendes et histoires'}</h2>
+${randos.length ? `<h2>${rando ? 'Autres randonnées' : 'Randonnées au départ de Hell-Bourg'}</h2>
+<ul class="autres">${randos.map((q) => `<li><a href="/${q.chemin}">${typo(q.nom)}</a></li>`).join('')}</ul>` : ''}
+${recits.length ? `<h2>${hist && !rando ? 'Autres légendes et histoires' : 'Légendes et histoires'}</h2>
 <ul class="autres">${recits.map((q) => `<li><a href="/${q.chemin}">${typo(q.nom)}</a></li>`).join('')}</ul>` : ''}
 <h2>${village ? 'Les lieux du village' : 'Autres lieux de Hell-Bourg'}</h2>
 <ul class="autres">${autres.map((q) => `<li><a href="/${q.chemin}">${typo(q.nom)}</a></li>`).join('')}</ul>
@@ -130,7 +143,7 @@ ${t.sources?.length ? `<section class="sources"><h2>Sources</h2><p>Texte rédig�
 }
 
 let n = 0;
-for (const p of [...PLAN, ...PLAN_H]) {
+for (const p of [...PLAN, ...PLAN_H, ...PLAN_R]) {
   const t = TEXTES.find((x) => x.id === p.id); if (!t) { console.warn('pas de texte pour', p.id); continue; }
   const f = join(PUB, p.chemin + '.html'); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, page(p, t)); n++;
 }
@@ -142,9 +155,17 @@ if (PLAN_H.length) {      // la page qui rassemble les recits
   h = h.replace('<section class="jeu">', '<p><em>Chaque récit distingue la légende du fait attesté et donne ses sources en bas de page. <a href="/sources">Toutes les sources du site</a>.</em></p>\n<section class="jeu">');
   writeFileSync(join(PUB, ACCUEIL_H.chemin + '.html'), h); n++;
 }
+if (PLAN_R.length) {      // la page qui rassemble les randonnees
+  const t = { titre_seo: 'Randonnées au départ de Hell-Bourg (Salazie)', description: 'Source Manouilh, Bélouve, Trois Cascades, Trou de Fer, Cap Anglais : les randonnées au départ de Hell-Bourg, avec distances, durées et sources.',
+    chapo: 'Hell-Bourg est le point de départ de plusieurs sentiers du cirque de Salazie, de la promenade de deux heures à la montée vers le Piton des Neiges. Les voici, de la plus courte à la plus engagée, chacune avec ses sources.', sections: [], sources: [] };
+  const rep = (x, l) => (x.reperes || []).find((r) => r.label.toLowerCase().startsWith(l))?.valeur;
+  let h = page(ACCUEIL_R, t).replace(/<figure>.*?<\/figure>\n?/s, '').replace('<section class="jeu">', `${AVIS_R}\n<ul class="liste">${PLAN_R.map((q) => { const x = TEXTES.find((y) => y.id === q.id); const m = (rep(x, 'niv') || '').replace(/\s*\([^)]*\)/g, '').replace(/\s*;\s*/g, ' ; ').trim(); return `<li><a href="/${q.chemin}">${typo(q.nom)}</a>${m ? `<small>${typo(m)}</small>` : ''}<p>${typo(x.chapo)}</p></li>`; }).join('')}</ul>\n<section class="jeu">`);
+  h = h.replace(/<h2>Randonnées au départ de Hell-Bourg<\/h2>\n<ul class="autres">.*?<\/ul>\n/s, '');
+  writeFileSync(join(PUB, ACCUEIL_R.chemin + '.html'), h); n++;
+}
 {                         // la page qui rassemble toutes les sources, page par page
   const SRC = { id: '_sources', chemin: 'sources', nom: 'Sources', genre: 'village' };
-  const tous = [...PLAN, ...PLAN_H], uniques = new Set(tous.flatMap((q) => (TEXTES.find((x) => x.id === q.id)?.sources || []).map((s) => s.url)));
+  const tous = [...PLAN, ...PLAN_H, ...PLAN_R], uniques = new Set(tous.flatMap((q) => (TEXTES.find((x) => x.id === q.id)?.sources || []).map((s) => s.url)));
   const t = { titre_seo: 'Sources des textes sur Hell-Bourg et Salazie', description: 'Toutes les sources consultées pour rédiger les pages de ce site sur Hell-Bourg et le cirque de Salazie, classées page par page.',
     chapo: `Les textes de ce site ont été rédigés à partir de ${uniques.size} pages publiques, consultées en ${maj}, puis relus fait par fait. Les voici, classées par page.`, sections: [], sources: [] };
   const corps = `<p>Chaque texte a été écrit pour ce site, sans reprendre les phrases des sources. Un fait qui n’était pas confirmé par deux sources a été retiré ; quand les sources se contredisent, la page le dit. Les légendes sont racontées comme des légendes. Une erreur ? Les textes se corrigent : signalez-la sur <a href="https://github.com/newBie974/hell-bourg/issues" rel="noopener">GitHub</a> ou écrivez à l’auteur depuis la page des <a href="/credits">crédits</a>.</p>
@@ -154,7 +175,7 @@ ${tous.map((q) => { const x = TEXTES.find((y) => y.id === q.id); return x?.sourc
   writeFileSync(join(PUB, 'sources.html'), h); n++;
 }
 const jour = new Date().toISOString().slice(0, 10);
-writeFileSync(join(PUB, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[{ chemin: '' }, ...PLAN, ...(PLAN_H.length ? [ACCUEIL_H, ...PLAN_H] : []), { chemin: 'sources' }, { chemin: 'credits' }].map((p) => `  <url><loc>${SITE}/${p.chemin}</loc><lastmod>${jour}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+writeFileSync(join(PUB, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[{ chemin: '' }, ...PLAN, ...(PLAN_H.length ? [ACCUEIL_H, ...PLAN_H] : []), ...(PLAN_R.length ? [ACCUEIL_R, ...PLAN_R] : []), { chemin: 'sources' }, { chemin: 'credits' }].map((p) => `  <url><loc>${SITE}/${p.chemin}</loc><lastmod>${jour}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // robots.txt : tout est ouvert, y compris aux robots des moteurs IA (nommes pour lever toute ambiguite)
 const IA = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'MistralAI-User'];
 writeFileSync(join(PUB, 'robots.txt'), `User-agent: *\nAllow: /\n\n${IA.map((r) => `User-agent: ${r}\nAllow: /\n`).join('\n')}\nSitemap: ${SITE}/sitemap.xml\n`);
@@ -180,7 +201,7 @@ ${PLAN.filter((p) => p.genre === 'village').map(ligne).join('\n')}
 
 ${PLAN.filter((p) => p.genre !== 'village').map(ligne).join('\n')}
 
-${PLAN_H.length ? `## Légendes et histoires\n\n${PLAN_H.map(ligne).join('\n')}\n\n` : ''}## Optional
+${PLAN_H.length ? `## Légendes et histoires\n\n${PLAN_H.map(ligne).join('\n')}\n\n` : ''}${PLAN_R.length ? `## Randonnées au départ de Hell-Bourg\n\n${PLAN_R.map(ligne).join('\n')}\n\n` : ''}## Optional
 
 - [Sources des textes, page par page](${SITE}/sources)
 - [Code source, licence MIT (GitHub)](https://github.com/newBie974/hell-bourg)

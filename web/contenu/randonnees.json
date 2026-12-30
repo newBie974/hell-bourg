@@ -1,0 +1,933 @@
+{
+ "pages": [
+  {
+   "id": "anciens-thermes",
+   "nom": "Les anciens thermes",
+   "titre_seo": "Anciens thermes de Hell-Bourg : courte marche du village",
+   "description": "Du centre de Hell-Bourg aux ruines des anciens thermes : une courte marche vers la ravine du Bras Sec, sur les traces de la station thermale.",
+   "chapo": "Hell-Bourg s'est développé autour de ses sources thermales, dont les ruines se trouvent en contrebas du village, au bord du Bras Sec. Lonely Planet compte une dizaine de minutes de marche depuis la rue principale.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "Lonely Planet décrit une balade d'une dizaine de minutes depuis la rue principale, par un chemin indiqué qui descend vers la rivière, du côté de l'hôtel Le Relais des Cimes et de la gendarmerie. Plusieurs circuits plus longs passent par les thermes : la boucle des Trois Cascades et la boucle de Terre Plate sur Visorando, l'itinéraire de la source Manouilh sur Komoot. Selon Lonely Planet, on peut aussi continuer à pied vers Îlet à Vidot."
+     ]
+    },
+    {
+     "titre": "Ce qu'on y voit",
+     "paragraphes": [
+      "Les ruines sont en bord de rivière, gagnées par la végétation. Lonely Planet y relève un bassin avec sa fontaine, un reste de mur carrelé, des cabines de bain et des chaudières rouillées. Un contributeur de Komoot parle d'un petit parc où subsistent quelques murs.",
+      "Les sources ont été découvertes en 1831 selon Lonely Planet et Wikipédia. L'établissement thermal date de 1852 d'après l'office de tourisme régional et Wikipédia, et le village a grandi avec les curistes. Les sources ont été perdues autour du cyclone de 1948. Les récits diffèrent sur le détail : un éboulement, et une tentative de dégagement à l'explosif qui a échoué."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "C'est une sortie très courte au départ du village, adaptée à ceux qui ne veulent pas partir en randonnée. Le chemin descend dans une ravine : il y a donc une remontée au retour, et le sol peut glisser après la pluie. Aucune source lue ne dit si le chemin convient aux poussettes ou aux fauteuils roulants."
+     ]
+    },
+    {
+     "titre": "Préparer la sortie",
+     "paragraphes": [
+      "Prévoir des chaussures fermées. Une fiche Visorando de septembre 2024 signale que la passerelle métallique sur le Bras Sec n'était plus praticable et qu'il fallait traverser à gué. Ne pas s'engager dans le lit de la rivière si l'eau est haute ou s'il pleut en amont.",
+      "Cette page donne des repères et ne remplace pas un plan du village. Demander l'état du chemin le jour même à l'office de tourisme, qui pourra aussi indiquer le meilleur accès. Les fermetures sont fréquentes à La Réunion après les fortes pluies."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Rue principale de Hell-Bourg (rue du Général de Gaulle)"
+    },
+    {
+     "label": "Distance",
+     "valeur": "Non confirmée"
+    },
+    {
+     "label": "Durée",
+     "valeur": "Une dizaine de minutes (Lonely Planet)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "Non confirmé"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Non classé par les sources ; remontée au retour"
+    },
+    {
+     "label": "Type",
+     "valeur": "Aller-retour"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "Chemin indiqué (Lonely Planet)"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Lonely Planet : Anciens thermes, Hell-Bourg",
+     "url": "https://www.lonelyplanet.fr/poi/reunion-cirquesdecilaossalazireunioncg-anciens-thermes"
+    },
+    {
+     "titre": "Komoot : Anciens thermes de Hell-Bourg",
+     "url": "https://www.komoot.com/fr-fr/highlight/176660"
+    },
+    {
+     "titre": "Visorando : Boucle dans la forêt de Terre Plate depuis Hell-Bourg",
+     "url": "https://www.visorando.com/en/walk-boucle-dans-la-foret-de-terre-plate-depu/"
+    },
+    {
+     "titre": "Visorando : Hell Bourg et les Trois Cascades",
+     "url": "https://www.visorando.com/randonnee-hell-bourg-et-les-trois-cascades"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Hell Bourg - Bélouve (historique des thermes), version anglaise",
+     "url": "https://en.reunion.fr/offers/hell-bourg-belouve-salazie-en-575448/"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Hell Bourg - Bélouve (historique des thermes)",
+     "url": "https://www.reunion.fr/offres/hell-bourg-belouve-salazie-fr-575448/"
+    },
+    {
+     "titre": "Wikipédia : Hell-Bourg",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    }
+   ],
+   "incertitudes": [
+    "La durée (une dizaine de minutes) ne vient que de Lonely Planet. Aucune distance ni dénivelé n'a été trouvé pour le trajet du village aux thermes, et aucune source ne classe ce chemin par niveau.",
+    "Lonely Planet décrit un accès par une passerelle sur le Bras Sec ; une fiche Visorando créée en septembre 2024 indique que le pont métallique n'est plus praticable et qu'il faut passer à gué. L'état actuel de la passerelle n'a pas pu être vérifié.",
+    "Le tracé exact de l'accès diffère entre les sources (descente depuis la rue du Général de Gaulle pour Visorando, sentier avant la gendarmerie pour Lonely Planet).",
+    "La fin des thermes est racontée de trois façons : comblement par le cyclone de 1948 (Lonely Planet), éboulement dû au cyclone puis travaux à l'explosif qui bouchent les sources (Wikipédia), dynamitage manqué puis cyclone de 1948 (office de tourisme).",
+    "Le déclin avant 1948 varie aussi : établissement désaffecté dans les années 1930 pour une fiche Visorando, eau à chauffer dès 1920 environ selon un contributeur Komoot.",
+    "La page du ministère de la Culture sur les thermes de Hell-Bourg n'a pas pu être lue (contenu non accessible).",
+    "Ce chemin n'apparaît pas sous ce nom sur la carte de l'ONF consultée le 30 décembre 2026."
+   ]
+  },
+  {
+   "id": "source-manouilh",
+   "nom": "La source Manouilh",
+   "titre_seo": "Source Manouilh : randonnée depuis Hell-Bourg (Salazie)",
+   "description": "De Hell-Bourg à la source Manouilh par la forêt de Terre Plate : chiffres des fiches, niveau demandé et vérifications à faire avant de partir.",
+   "chapo": "Au-dessus de Hell-Bourg, un sentier traverse la forêt de Terre Plate puis descend vers la rivière du Mât, où sortent des sources aux dépôts ocre. La sortie occupe une demi-journée et le terrain glisse beaucoup.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "L'office de tourisme régional fait partir la randonnée du stade de Hell-Bourg, côté Bé Mahot, près de la pisciculture. Le sentier monte au plateau de Terre Plate, traverse une forêt de cryptomérias, puis descend dans la ravine de la rivière du Mât. Les sources se trouvent sur l'autre rive.",
+      "Les chiffres changent avec le point de départ. L'office de tourisme annonce 3,9 km et 2 h pour l'aller seul, avec 510 m de montée et 180 m de descente. Komoot, qui part du village et passe par les anciens thermes, compte 9,5 km, 4 h 24 et 650 m de montée pour son tracé complet. L'office de tourisme décrit aussi une variante depuis Îlet à Vidot : 2,9 km, 1 h 30 et 434 m de montée pour l'aller. Il la présente comme plus courte et sans les passages glissants de Terre Plate."
+     ]
+    },
+    {
+     "titre": "Ce qu'on y voit",
+     "paragraphes": [
+      "À Terre Plate, un kiosque et un belvédère donnent sur le cirque de Salazie et le piton d'Anchaing. Plus loin, la descente laisse voir les cascades de la rivière du Mât et les pentes du Piton des Neiges.",
+      "D'après l'office de tourisme, l'eau sort à environ 31 °C, chargée en calcaire et en fer. Elle recouvre les plantes voisines d'une croûte minérale de couleur ocre. Le lieu porte le surnom de Lucien Emmanuel Lucilly, dit Manouilh, qui aurait trouvé ces sources en 1916 selon la même fiche."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "L'office de tourisme classe l'itinéraire du stade en niveau moyen et la variante d'Îlet à Vidot en facile. Komoot classe son tracé en difficile et signale un passage exposé près des sources. L'office de tourisme décrit des racines et des pierres moussues très glissantes à Terre Plate, puis une échelle en bois d'environ deux mètres dans la descente finale. Avec des enfants ou des marcheurs peu sûrs de leur pied, le départ d'Îlet à Vidot mérite d'être étudié."
+     ]
+    },
+    {
+     "titre": "Préparer la sortie",
+     "paragraphes": [
+      "Prévoir de l'eau, un imperméable, un vêtement chaud et des chaussures qui accrochent. Partir tôt, avant la montée des nuages. Il faut traverser la rivière du Mât pour atteindre les sources : après de fortes pluies, mieux vaut renoncer.",
+      "Cette page donne des repères et ne remplace pas une carte. Les sentiers de La Réunion ferment souvent après des pluies ou des éboulis. Vérifier l'état du sentier le jour même sur la carte en ligne de l'ONF ou auprès de l'office de tourisme."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Stade de Hell-Bourg, côté Bé Mahot (office de tourisme)"
+    },
+    {
+     "label": "Distance",
+     "valeur": "3,9 km l'aller (office de tourisme) ; 9,5 km au total (Komoot)"
+    },
+    {
+     "label": "Durée",
+     "valeur": "2 h l'aller (office de tourisme) ; 4 h 24 au total (Komoot)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "510 m de montée à l'aller (office de tourisme) ; 650 m (Komoot)"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Moyen (office de tourisme) à difficile (Komoot)"
+    },
+    {
+     "label": "Type",
+     "valeur": "Aller-retour"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "Panneaux aux intersections (office de tourisme) ; couleur non précisée"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Île de La Réunion Tourisme : Hell-Bourg - Source Manouilh (Salazie)",
+     "url": "https://www.reunion.fr/offres/hell-bourg-source-manouilh-salazie-fr-575445/"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Îlet à Vidot - Source Manouilh (Salazie), version anglaise",
+     "url": "https://en.reunion.fr/offers/ilet-a-vidot-source-manouilh-salazie-en-575460/"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Îlet à Vidot - Source Manouilh (Salazie)",
+     "url": "https://www.reunion.fr/offres/ilet-a-vidot-source-manouilh-salazie-fr-575460/"
+    },
+    {
+     "titre": "Komoot : La source Manouilh",
+     "url": "https://www.komoot.com/fr-fr/smarttour/e1387340913"
+    },
+    {
+     "titre": "ONF : Randonnée à La Réunion, connaître les sentiers fermés",
+     "url": "https://www.onf.fr/onf/+/b90::randonnee-la-reunion-connaitre-les-sentiers-fermes.html"
+    },
+    {
+     "titre": "ONF : carte interactive des sentiers de La Réunion (données lues le 30 décembre 2026)",
+     "url": "https://experience.arcgis.com/experience/1c677d1fd4d84d6987369cfddcd42ed9"
+    }
+   ],
+   "incertitudes": [
+    "Distance, durée et dénivelé ne sont pas comparables entre l'office de tourisme (aller seul depuis le stade) et Komoot (tracé complet depuis le village) : aucune valeur n'est confirmée par deux sources sur le même tracé.",
+    "La date de 1916 et la température de l'eau (environ 31 °C) ne viennent que de l'office de tourisme. Komoot cite aussi Lucien Lucilly, dit Manouilh, sans date.",
+    "Komoot n'indique pas clairement si son tracé est une boucle ou un aller-retour.",
+    "La couleur du balisage n'est donnée par aucune source lue.",
+    "Le 30 décembre 2026, la carte de l'ONF ne signalait pas de fermeture sur les tronçons Hell Bourg - Cap Anglais et Terre Plate - Source Manouilh. Elle classe hors gestion ONF, donc d'état non connu, environ 650 m du premier et une partie du sentier Îlet à Vidot - Terre Plate. Cet état change vite et ne vaut pas pour le jour de la sortie.",
+    "La fiche randopitons.re n'a pas pu être lue (accès refusé)."
+   ]
+  },
+  {
+   "id": "trois-cascades",
+   "nom": "Les Trois Cascades",
+   "titre_seo": "Les Trois Cascades : balade depuis Hell-Bourg (Salazie)",
+   "description": "Une courte randonnée de Hell-Bourg aux Trois Cascades : montée raide sous les filaos, oratoire, retour possible par les anciens thermes et le village.",
+   "chapo": "Les Trois Cascades se trouvent à peu de distance de Hell-Bourg, au bout d'un chemin court mais très raide. La fiche Visorando associe cette montée à un tour du village et de ses cases créoles.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "Le chemin des Trois Cascades part de la route départementale, à la sortie du village. Il monte fort parmi les chouchous et les filaos, sur un sol couvert de racines. On revient par le même chemin. Visorando compte environ 2 km pour cet aller-retour.",
+      "Visorando propose une boucle de 6,3 km et 2 h 45, avec environ 330 m de montée. Elle part de l'aire de pique-nique de Bellevue, va aux cascades, puis revient par les anciens thermes et les rues du village. Decathlon Outdoor décrit un autre tracé, un aller-retour de 5,2 km et 3 h qui continue jusqu'au belvédère de Terre Plate, avec près de 550 m de montée. Les deux tracés ne sont donc pas comparables."
+     ]
+    },
+    {
+     "titre": "Ce qu'on y voit",
+     "paragraphes": [
+      "Au pied des cascades se trouve un oratoire. D'après Visorando, les trois cascades coulent surtout par forte pluie. Un marcheur écrit sur Decathlon Outdoor, en novembre 2025, que le balisage s'arrête à l'oratoire et qu'il reste une centaine de mètres jusqu'au bassin de la grande cascade.",
+      "La boucle de Visorando passe ensuite par les ruines des anciens thermes, la Villa Lucilly, le cimetière, l'église, la Maison Folio et la Maison Morange. Elle permet de voir le village à pied dans la même sortie."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "Visorando classe sa boucle en niveau moyen. La difficulté tient à l'aller-retour aux cascades : pente très raide, racines glissantes, descente à faire lentement. Un avis de marcheur rappelle que le parcours est parfois présenté comme facile et qu'il demande pourtant de la prudence. Un autre le dit plus technique sous la pluie. Avec de jeunes enfants, mieux vaut prévoir de faire demi-tour si le sol est mouillé."
+     ]
+    },
+    {
+     "titre": "Préparer la sortie",
+     "paragraphes": [
+      "Chaussures à semelles crantées, eau, imperméable. Prévoir un peu d'argent si l'on veut visiter les maisons créoles et les musées, en se renseignant avant sur leurs horaires.",
+      "Cette page donne des repères et ne remplace pas une carte. Les sentiers de La Réunion ferment souvent après des pluies ou des éboulis. Ce chemin n'apparaît pas sous ce nom sur la carte de l'ONF : demander son état le jour même à l'office de tourisme."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Hell-Bourg, aire de Bellevue pour la boucle Visorando"
+    },
+    {
+     "label": "Distance",
+     "valeur": "6,3 km (boucle Visorando) ; 5,2 km avec Terre Plate (Decathlon Outdoor)"
+    },
+    {
+     "label": "Durée",
+     "valeur": "2 h 45 (Visorando) ; 3 h avec Terre Plate (Decathlon Outdoor)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "330 m (Visorando) ; 550 m avec Terre Plate (Decathlon Outdoor)"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Moyen (Visorando) ; difficile avec Terre Plate (Decathlon Outdoor)"
+    },
+    {
+     "label": "Type",
+     "valeur": "Boucle avec aller-retour aux cascades (Visorando)"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "Jusqu'à l'oratoire selon un avis de marcheur ; couleur non précisée"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Visorando : Hell Bourg et les Trois Cascades",
+     "url": "https://www.visorando.com/randonnee-hell-bourg-et-les-trois-cascades"
+    },
+    {
+     "titre": "Decathlon Outdoor : Balade vers les trois cascades et Terre Plate",
+     "url": "https://www.decathlon-outdoor.com/fr-fr/explore/france/balade-vers-les-trois-cascades-et-terre-plate-642cf6735cbbe"
+    },
+    {
+     "titre": "ONF : Randonnée à La Réunion, connaître les sentiers fermés",
+     "url": "https://www.onf.fr/onf/+/b90::randonnee-la-reunion-connaitre-les-sentiers-fermes.html"
+    },
+    {
+     "titre": "ONF : carte interactive des sentiers de La Réunion (données lues le 30 décembre 2026)",
+     "url": "https://experience.arcgis.com/experience/1c677d1fd4d84d6987369cfddcd42ed9"
+    }
+   ],
+   "incertitudes": [
+    "Aucun chiffre n'est confirmé par deux sources sur le même tracé : Visorando et Decathlon Outdoor décrivent deux circuits différents. Les valeurs sont données en nommant chaque source.",
+    "La distance du seul aller-retour aux cascades (environ 2 km) ne vient que de Visorando. La fiche randopitons.re n'a pas pu être lue.",
+    "Aucune fiche de l'office de tourisme régional n'a été trouvée pour ce sentier.",
+    "Le chemin des Trois Cascades ne figure pas sous ce nom dans la carte de l'ONF consultée le 30 décembre 2026 : son gestionnaire et son état n'ont pas pu être vérifiés.",
+    "La remarque sur le balisage et celle sur la pluie viennent d'avis de marcheurs publiés sur Decathlon Outdoor, pas de la fiche elle-même.",
+    "Une fiche Visorando de septembre 2024 sur Terre Plate signale que la passerelle métallique sur le Bras Sec, près des anciens thermes, n'était plus praticable et qu'il fallait passer à gué. L'état actuel n'a pas pu être vérifié."
+   ]
+  },
+  {
+   "id": "terre-plate",
+   "nom": "La boucle de Terre Plate",
+   "titre_seo": "Terre Plate : boucle en forêt au-dessus de Hell-Bourg",
+   "description": "Une boucle d'environ trois heures depuis Hell-Bourg : montée raide au plateau de Terre Plate, forêt de cryptomérias, kiosques et vues sur le cirque.",
+   "chapo": "Terre Plate est le petit plateau boisé qui domine Hell-Bourg. Visorando en décrit le tour en une demi-journée depuis le village, par une montée et une descente toutes deux raides.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "Visorando décrit une boucle au départ du bas du village. Elle descend vers les anciens thermes, traverse le Bras Sec, monte du côté d'Îlet à Vidot jusqu'au plateau, puis redescend par le sentier du stade. Decathlon Outdoor propose un circuit voisin, au départ d'une autre rue du village.",
+      "Les deux fiches donnent un effort comparable : un peu plus de 500 m de montée, pour 3 h 05 de marche selon Visorando et 3 h 30 selon Decathlon Outdoor. La distance va de 5,7 km (Visorando) à 7 km (Decathlon Outdoor). L'office de tourisme régional situe le plateau à un peu plus d'un kilomètre du stade par le sentier direct."
+     ]
+    },
+    {
+     "titre": "Ce qu'on y voit",
+     "paragraphes": [
+      "Le plateau est couvert d'une forêt de cryptomérias, sombre et humide. Visorando y relève deux kiosques. Près de l'un d'eux, un belvédère donne sur Hell-Bourg, le cirque et le piton d'Anchaing. Des marcheurs signalent des goyaviers en saison et de nombreuses toiles d'araignées dans la montée."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "Visorando classe la boucle en niveau moyen, Decathlon Outdoor en difficile. La montée est très raide et Visorando décrit la descente finale comme technique. En forêt, les racines et les pierres moussues glissent beaucoup, ce que souligne aussi l'office de tourisme. Avec des enfants, l'aller-retour au belvédère par le sentier du stade est plus court."
+     ]
+    },
+    {
+     "titre": "Préparer la sortie",
+     "paragraphes": [
+      "Chaussures de randonnée, eau, imperméable. Partir le matin pour profiter des vues avant les nuages. La fiche Visorando de septembre 2024 indique un passage à gué du Bras Sec, la passerelle n'étant plus praticable : renoncer à ce passage si l'eau est haute.",
+      "Cette page donne des repères et ne remplace pas une carte. Vérifier l'état des sentiers le jour même sur la carte de l'ONF ou auprès de l'office de tourisme. D'après cette carte, une partie du sentier entre Îlet à Vidot et Terre Plate ne relève pas de l'ONF."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Bas de Hell-Bourg, rue du Général de Gaulle (Visorando)"
+    },
+    {
+     "label": "Distance",
+     "valeur": "5,7 km (Visorando) à 7 km (Decathlon Outdoor)"
+    },
+    {
+     "label": "Durée",
+     "valeur": "3 h 05 (Visorando) à 3 h 30 (Decathlon Outdoor)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "507 m (Visorando) à 532 m (Decathlon Outdoor) de montée"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Moyen (Visorando) à difficile (Decathlon Outdoor)"
+    },
+    {
+     "label": "Type",
+     "valeur": "Boucle (Visorando)"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "Non précisé par les sources lues"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Visorando : Boucle dans la forêt de Terre Plate depuis Hell-Bourg",
+     "url": "https://www.visorando.com/en/walk-boucle-dans-la-foret-de-terre-plate-depu/"
+    },
+    {
+     "titre": "Decathlon Outdoor : Terre Plate",
+     "url": "https://www.decathlon-outdoor.com/fr-fr/explore/france/terre-plate-64c4e19ec9905"
+    },
+    {
+     "titre": "Decathlon Outdoor : Balade vers les trois cascades et Terre Plate (altitude du belvédère)",
+     "url": "https://www.decathlon-outdoor.com/fr-fr/explore/france/balade-vers-les-trois-cascades-et-terre-plate-642cf6735cbbe"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Hell-Bourg - Source Manouilh (passage par Terre Plate)",
+     "url": "https://www.reunion.fr/offres/hell-bourg-source-manouilh-salazie-fr-575445/"
+    },
+    {
+     "titre": "ONF : Randonnée à La Réunion, connaître les sentiers fermés",
+     "url": "https://www.onf.fr/onf/+/b90::randonnee-la-reunion-connaitre-les-sentiers-fermes.html"
+    },
+    {
+     "titre": "ONF : carte interactive des sentiers de La Réunion (données lues le 30 décembre 2026)",
+     "url": "https://experience.arcgis.com/experience/1c677d1fd4d84d6987369cfddcd42ed9"
+    }
+   ],
+   "incertitudes": [
+    "Visorando et Decathlon Outdoor ne partent pas du même point : leurs distances (5,7 et 7 km) ne décrivent pas exactement le même tracé. La fiche Decathlon Outdoor ne dit pas explicitement s'il s'agit d'une boucle.",
+    "L'altitude du plateau n'est pas écrite : environ 1 300 m pour le belvédère selon une autre fiche Decathlon Outdoor, 1 381 m au point haut de la boucle Visorando.",
+    "Le passage à gué du Bras Sec (passerelle impraticable) est signalé par la seule fiche Visorando, créée en septembre 2024. L'état actuel n'a pas pu être vérifié.",
+    "L'aller-retour court au belvédère depuis le stade n'est pas chiffré en durée par les sources lues ; l'office de tourisme le place à 1,2 km du stade.",
+    "Le 30 décembre 2026, la carte de l'ONF ne signalait pas de fermeture sur Hell Bourg - Cap Anglais et Îlet à Vidot - Terre Plate. Elle classe une partie de chacun hors gestion ONF, donc d'état non connu. Cet état ne vaut pas pour le jour de la sortie."
+   ]
+  },
+  {
+   "id": "belouve",
+   "nom": "De Hell-Bourg à Bélouve",
+   "titre_seo": "Hell-Bourg - Bélouve : montée au gîte et au belvédère",
+   "description": "La montée de Hell-Bourg au gîte de Bélouve : un sentier en lacets le long du rempart, des vues sur le cirque de Salazie, et ce qu'il faut vérifier.",
+   "chapo": "Depuis le haut de Hell-Bourg, un sentier grimpe le rempart jusqu'au plateau de Bélouve, vers 1 500 m d'altitude. À l'arrivée, le belvédère du gîte donne sur le village et le cirque de Salazie.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "Le sentier part du haut du village. Visorando situe le départ à l'aire de pique-nique de Bellevue, l'office de tourisme régional au fond d'un parking. Il monte ensuite en lacets le long du rempart, d'abord parmi les filaos et les champs de chouchous, puis dans la forêt de bois de couleurs. Une autre fiche Visorando et le site Randozone rattachent cette montée au GR R1, le tour du Piton des Neiges.",
+      "L'aller fait environ 3 km : 3,2 km selon l'office de tourisme, 3 km sur la carte de l'ONF. L'office de tourisme compte 2 h de montée et 625 m de dénivelé. Visorando donne 5,3 km et 3 h 05 pour l'aller-retour, avec environ 550 m de montée. Le gîte se trouve vers 1 500 m d'altitude."
+     ]
+    },
+    {
+     "titre": "Ce qu'on y voit",
+     "paragraphes": [
+      "La première moitié offre plusieurs vues sur le cirque de Salazie. Visorando y signale des sources le long du sentier, un oratoire près de la dernière et, plus haut, une croix.",
+      "En haut, on passe près des restes d'un ancien monte-charge à câbles. Selon l'office de tourisme, il a été réalisé en 1953 pour l'exploitation du bois de tamarin du plateau, et ses câbles ont été retirés après le cyclone Hyacinthe de 1980. Le belvédère du gîte est environ 500 m plus loin d'après la même fiche."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "Les deux fiches classent la montée en niveau moyen. La pente est régulière mais presque continue. Le sol est caillouteux, boueux par endroits, et les passages étroits ou humides sont équipés de câbles. Les avis de marcheurs sur Visorando divergent : l'un l'a faite avec un enfant de six ans, un autre la juge trop dure pour des marcheurs âgés."
+     ]
+    },
+    {
+     "titre": "Préparer la sortie",
+     "paragraphes": [
+      "Partir tôt, avant que les nuages ne cachent la vue. Prendre de l'eau, un imperméable et de bonnes chaussures. Pour dormir ou manger au gîte de Bélouve, se renseigner et réserver avant de monter.",
+      "Ce sentier a déjà été interdit. Le 3 mars 2025, après le cyclone Garance, la Fédération française de randonnée annonçait que la marche était suspendue sur tous les sites gérés par l'ONF. Le 30 décembre 2026, la carte de l'ONF ne signalait pas de fermeture sur le tronçon Hell Bourg - Bélouve, ce qui ne dit rien du jour de votre sortie.",
+      "Cette page donne des repères et ne remplace pas une carte. Vérifier l'état du sentier le jour même sur la carte en ligne de l'ONF ou auprès de l'office de tourisme."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Haut de Hell-Bourg, aire de Bellevue (Visorando)"
+    },
+    {
+     "label": "Distance",
+     "valeur": "Environ 3 km l'aller (office de tourisme, ONF) ; 5,3 km aller-retour (Visorando)"
+    },
+    {
+     "label": "Durée",
+     "valeur": "2 h de montée (office de tourisme) ; 3 h 05 aller-retour (Visorando)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "550 m (Visorando) à 625 m (office de tourisme) de montée"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Moyen"
+    },
+    {
+     "label": "Type",
+     "valeur": "Aller-retour"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "GR R1 selon Visorando et Randozone"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Île de La Réunion Tourisme : Hell Bourg - Bélouve (Salazie), version anglaise",
+     "url": "https://en.reunion.fr/offers/hell-bourg-belouve-salazie-en-575448/"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Hell Bourg - Bélouve (Salazie)",
+     "url": "https://www.reunion.fr/offres/hell-bourg-belouve-salazie-fr-575448/"
+    },
+    {
+     "titre": "Visorando : De Hell-Bourg à Bélouve",
+     "url": "https://www.visorando.com/en/walk-de-hell-bourg-a-belouve/"
+    },
+    {
+     "titre": "Visorando : Le Trou de Fer depuis Hell-Bourg et boucle dans la forêt de Bélouve (mention du GR R1)",
+     "url": "https://www.visorando.com/en/walk-le-trou-de-fer-depuis-hell-bourg-et-bouc/"
+    },
+    {
+     "titre": "Randozone : sentiers de grande randonnée de La Réunion (étapes du GR R1)",
+     "url": "https://www.randozone.com/fiche/11963/sentiers-de-grande-randonnee-sur-l-ile-de-la-reunion-gr1-gr2-gr3.html"
+    },
+    {
+     "titre": "FFRandonnée : La Réunion, les sentiers fermés après le cyclone Garance (3 mars 2025)",
+     "url": "https://www.ffrandonnee.fr/s-informer/actualites/la-reunion-les-sentiers-de-randonnee-fermes-apres-le-cyclone-garance"
+    },
+    {
+     "titre": "info.fr : Salazie, sentiers fermés, cascades sous surveillance (16 avril 2026)",
+     "url": "https://info.fr/salazie-sentiers-fermes-cascades-ecotourisme-2026/"
+    },
+    {
+     "titre": "ONF : Randonnée à La Réunion, connaître les sentiers fermés",
+     "url": "https://www.onf.fr/onf/+/b90::randonnee-la-reunion-connaitre-les-sentiers-fermes.html"
+    },
+    {
+     "titre": "ONF : carte interactive des sentiers de La Réunion (données lues le 30 décembre 2026)",
+     "url": "https://experience.arcgis.com/experience/1c677d1fd4d84d6987369cfddcd42ed9"
+    }
+   ],
+   "incertitudes": [
+    "Le dénivelé diffère entre l'office de tourisme (625 m) et Visorando (environ 550 m) ; des avis de marcheurs citent 550 à 650 m.",
+    "L'altitude du gîte est de 1 494 m selon Visorando et de 1 504 m selon l'office de tourisme : le texte dit « vers 1 500 m ».",
+    "La date de 1953 pour le monte-charge ne vient que de l'office de tourisme.",
+    "info.fr (16 avril 2026, article signé d'une rédactrice IA) affirme que le sentier Hell-Bourg - Bélouve a été rouvert partiellement le 20 mars 2026 par arrêté préfectoral. Cette information n'a pas été recoupée et s'accorde mal avec des avis Visorando de marcheurs passés en août et en octobre 2025. Elle n'est pas reprise dans le texte.",
+    "L'arrêté préfectoral n° 2026-2580 du 26 décembre 2026, en ligne sur la page de l'ONF, n'a pas pu être lu (document numérisé sans texte). Seule la carte de l'ONF a été consultée.",
+    "Le 30 décembre 2026, la carte de l'ONF ne signalait pas de fermeture sur Hell Bourg - Bélouve. Cet état ne vaut pas pour le jour de la sortie.",
+    "Aucune information vérifiée sur l'ouverture ou les services du gîte de Bélouve."
+   ]
+  },
+  {
+   "id": "trou-de-fer",
+   "nom": "Le Trou de Fer par Bélouve",
+   "titre_seo": "Trou de Fer depuis Hell-Bourg par la forêt de Bélouve",
+   "description": "Le belvédère du Trou de Fer à pied depuis Hell-Bourg, par le gîte et la forêt de Bélouve : une longue journée, des travaux et des fermetures à vérifier.",
+   "chapo": "Depuis Hell-Bourg, on peut gagner le belvédère du Trou de Fer en montant d'abord au gîte de Bélouve, puis en traversant la forêt du plateau. C'est une longue journée de marche. Fin décembre 2026, la carte de l'ONF affichait une partie du sentier du Trou de Fer fermée pour travaux.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "La sortie commence par la montée du rempart jusqu'au gîte de Bélouve. Elle continue sur le plateau, où le relief est plus doux, jusqu'au belvédère du Trou de Fer. On ne descend pas dans le gouffre, on le regarde depuis le belvédère. Le retour passe par le gîte, puis par la même descente vers Hell-Bourg.",
+      "Les distances dépendent du tracé choisi sur le plateau. Decathlon Outdoor annonce 14,9 km, 6 h 15 et environ 720 m de montée. Komoot donne 16,6 km, 5 h 42 et 740 m. Visorando décrit une boucle plus large de 19,5 km et 8 h 15, avec 955 m de montée."
+     ]
+    },
+    {
+     "titre": "Ce qu'on y voit",
+     "paragraphes": [
+      "Le belvédère fait face à une grande dépression où tombent plusieurs cascades. La forêt de Bélouve mêle tamarins des Hauts, bois de couleurs et fougères arborescentes. Le gîte donne de son côté sur le cirque de Salazie."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "Les trois sources classent l'itinéraire en difficile, surtout à cause de sa longueur et de la montée initiale. Visorando décrit des chemins très boueux sur le plateau. Les familles et les marcheurs occasionnels peuvent se contenter de la montée à Bélouve. Decathlon Outdoor décrit aussi un départ par la route forestière de Bélouve, côté Plaine-des-Palmistes : 9,2 km et 3 h 15, en niveau moyen."
+     ]
+    },
+    {
+     "titre": "Fermetures et préparation",
+     "paragraphes": [
+      "Le 30 décembre 2026, la carte de l'ONF affichait deux tronçons du sentier du Trou de Fer fermés pour travaux, soit environ 2,4 km, avec le 15 janvier 2027 comme date de réouverture prévisionnelle. Elle indiquait une déviation temporaire par la route forestière des Fleurs Jaunes. Un court tronçon du sentier de l'École Normale, décrit comme sans équipement et très boueux, y figurait en accès temporaire vers le belvédère pendant les travaux.",
+      "À la même date, la carte montrait aussi comme fermés le reste du sentier de l'École Normale, le tour de la Grande Mare et le sentier de la Tamarinaie de Bélouve. Selon info.fr (16 avril 2026), qui cite Le Quotidien, le Trou de Fer avait déjà été fermé par arrêté préfectoral en octobre 2025, mesure maintenue en janvier 2026.",
+      "Cette page donne des repères et ne remplace pas une carte. Vérifier l'état de chaque tronçon le jour même sur la carte de l'ONF ou auprès de l'office de tourisme. Partir très tôt : le gouffre se couvre souvent de brume. Prévoir des chaussures étanches, de l'eau et de quoi manger. Pour une nuit au gîte de Bélouve, se renseigner et réserver."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Hell-Bourg, départ du sentier de Bélouve"
+    },
+    {
+     "label": "Distance",
+     "valeur": "14,9 km (Decathlon Outdoor), 16,6 km (Komoot), 19,5 km (Visorando)"
+    },
+    {
+     "label": "Durée",
+     "valeur": "5 h 42 (Komoot), 6 h 15 (Decathlon Outdoor), 8 h 15 (Visorando)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "720 m (Decathlon Outdoor), 740 m (Komoot), 955 m (Visorando)"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Difficile"
+    },
+    {
+     "label": "Type",
+     "valeur": "Aller-retour ou boucle sur le plateau, selon les sentiers accessibles"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "GR R1 jusqu'à Bélouve (Visorando) ; non précisé ensuite"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Visorando : Le Trou de Fer depuis Hell-Bourg et boucle dans la forêt de Bélouve",
+     "url": "https://www.visorando.com/en/walk-le-trou-de-fer-depuis-hell-bourg-et-bouc/"
+    },
+    {
+     "titre": "Komoot : Le Trou de Fer depuis Hell-Bourg",
+     "url": "https://www.komoot.com/fr-fr/smarttour/e1387632921/le-trou-de-fer-depuis-hell-bourg"
+    },
+    {
+     "titre": "Decathlon Outdoor : Randonnée au Trou de Fer, La Réunion",
+     "url": "https://www.decathlon-outdoor.com/fr-fr/inspire/france/randonnee-trou-de-fer-la-reunion"
+    },
+    {
+     "titre": "info.fr : Salazie, sentiers fermés, cascades sous surveillance (16 avril 2026)",
+     "url": "https://info.fr/salazie-sentiers-fermes-cascades-ecotourisme-2026/"
+    },
+    {
+     "titre": "ONF : Randonnée à La Réunion, connaître les sentiers fermés",
+     "url": "https://www.onf.fr/onf/+/b90::randonnee-la-reunion-connaitre-les-sentiers-fermes.html"
+    },
+    {
+     "titre": "ONF : carte interactive des sentiers de La Réunion (données lues le 30 décembre 2026)",
+     "url": "https://experience.arcgis.com/experience/1c677d1fd4d84d6987369cfddcd42ed9"
+    },
+    {
+     "titre": "Wikipédia : Trou de Fer",
+     "url": "https://fr.wikipedia.org/wiki/Trou_de_Fer"
+    }
+   ],
+   "incertitudes": [
+    "La date du 15 janvier 2027 est une prévision affichée par la carte de l'ONF le 30 décembre 2026. Elle peut être repoussée.",
+    "La déviation par la route forestière des Fleurs Jaunes et l'accès temporaire par le sentier de l'École Normale sont des dispositions de chantier relevées le 30 décembre 2026. Elles peuvent changer.",
+    "La fermeture d'octobre 2025 et son maintien en janvier 2026 ne viennent que d'info.fr (article signé d'une rédactrice IA, qui cite Le Quotidien). Les arrêtés n'ont pas été lus.",
+    "L'arrêté préfectoral n° 2026-2580 du 26 décembre 2026, en ligne sur la page de l'ONF, n'a pas pu être lu (document numérisé sans texte).",
+    "La page de l'ONF mentionne une interdiction de stationner au parking Côteau Monique, à l'entrée de Bélouve : à vérifier pour qui choisit le départ par la route forestière.",
+    "Distances et durées diffèrent selon les tracés (14,9 à 19,5 km, 5 h 42 à 8 h 15). La boucle Visorando emprunte des sentiers que des marcheurs disaient fermés en 2022 et 2023, et que la carte de l'ONF montrait encore fermés le 30 décembre 2026.",
+    "La carte de l'ONF distingue un « Sentier de la Tamarinaie de Bélouve », affiché fermé pour arbres en travers le 30 décembre 2026, et un « Sentier de la Tamarinaie » sans fermeture signalée. Les fiches lues ne permettent pas de dire lequel elles empruntent.",
+    "La profondeur du gouffre (près de 300 m selon Decathlon Outdoor et Wikipédia) n'est pas écrite dans le texte."
+   ]
+  },
+  {
+   "id": "piton-d-anchaing",
+   "nom": "Le Piton d'Anchaing",
+   "titre_seo": "Piton d'Anchaing : randonnée depuis Îlet à Vidot, Salazie",
+   "description": "Le Piton d'Anchaing se gravit depuis Îlet à Vidot, près de Hell-Bourg : montée raide, court passage aérien et tour du sommet sur le cirque.",
+   "chapo": "Le Piton d'Anchaing est le sommet isolé qui se dresse au milieu du cirque de Salazie, face à Hell-Bourg. Le sentier ne part pas du village mais d'un parking situé après Îlet à Vidot, au bout du chemin de Bras Marron.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "L'office de tourisme régional, Visorando et Decathlon Outdoor s'accordent sur le départ : un parking au bout de la route, après Îlet à Vidot. Le sentier descend d'abord vers la rivière du Mât, franchie par une passerelle. Il remonte ensuite parmi les cultures, puis grimpe en lacets jusqu'au sommet, vers 1 350 m d'altitude. Là-haut, un sentier fait le tour du plateau sommital. Le retour se fait par le même chemin.",
+      "L'office de tourisme affiche 3,8 km pour l'aller, 3 h et environ 690 m de montée. Decathlon Outdoor annonce 7,8 km, 4 h 40 et près de 850 m de montée pour l'ensemble."
+     ]
+    },
+    {
+     "titre": "Ce qu'on y voit",
+     "paragraphes": [
+      "Le tour du sommet ouvre plusieurs points de vue sur le cirque de Salazie : l'est du cirque, sa sortie vers la côte, puis le nord. En bas, le sentier longe des champs de chouchous et de fruits de la passion.",
+      "Le piton porte le nom d'Anchaing, esclave en fuite qui, selon la légende rapportée par l'office de tourisme, s'y réfugia avec sa compagne Héva. Près du départ, Visorando signale un sentier pédagogique sur l'esclavage et le marronnage."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "L'office de tourisme classe la randonnée en niveau moyen, Decathlon Outdoor en difficile. La montée est raide et continue. Un court passage, long d'environ trois mètres selon l'office de tourisme, a du vide des deux côtés. Un marcheur écrit sur Decathlon Outdoor que les passages en bord de vide sont nombreux et déconseille la sortie aux débutants et aux jeunes enfants."
+     ]
+    },
+    {
+     "titre": "Préparer la sortie",
+     "paragraphes": [
+      "Ne pas y aller par temps de pluie : les deux sources insistent sur un sol très glissant, surtout à la descente. Partir tôt pour avoir les vues dégagées. Chaussures de randonnée, eau, bâtons si l'on en a l'habitude.",
+      "Cette page donne des repères et ne remplace pas une carte. Vérifier l'état du sentier le jour même sur la carte de l'ONF ou auprès de l'office de tourisme."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Parking de Bras Marron, après Îlet à Vidot (pas Hell-Bourg)"
+    },
+    {
+     "label": "Distance",
+     "valeur": "3,8 km l'aller (office de tourisme) ; 7,8 km au total (Decathlon Outdoor)"
+    },
+    {
+     "label": "Durée",
+     "valeur": "3 h (office de tourisme) ; 4 h 40 (Decathlon Outdoor)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "690 m (office de tourisme) à 850 m (Decathlon Outdoor) de montée"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Moyen (office de tourisme) à difficile (Decathlon Outdoor)"
+    },
+    {
+     "label": "Type",
+     "valeur": "Aller-retour avec petite boucle au sommet"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "Panneaux de l'ONF (office de tourisme, Decathlon Outdoor)"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Île de La Réunion Tourisme : Piton d'Anchaing (Salazie), version anglaise",
+     "url": "https://en.reunion.fr/offers/piton-d-anchaing-salazie-en-575430/"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Piton d'Anchaing (Salazie)",
+     "url": "https://www.reunion.fr/offres/piton-d-anchaing-salazie-fr-575430/"
+    },
+    {
+     "titre": "Decathlon Outdoor : Piton d'Anchaing",
+     "url": "https://www.decathlon-outdoor.com/fr-fr/explore/france/pyton-d-anchaing-6319e5f7a0d8f"
+    },
+    {
+     "titre": "Visorando : Sentier pédagogique sur l'esclavage à La Réunion",
+     "url": "https://www.visorando.com/randonnee-sentier-pedagogique-sur-l-esclavage-a-la/"
+    },
+    {
+     "titre": "Wikipédia : Piton d'Anchain",
+     "url": "https://fr.wikipedia.org/wiki/Piton_d%27Anchain"
+    },
+    {
+     "titre": "info.fr : Salazie, sentiers fermés, cascades sous surveillance (16 avril 2026)",
+     "url": "https://info.fr/salazie-sentiers-fermes-cascades-ecotourisme-2026/"
+    },
+    {
+     "titre": "ONF : Randonnée à La Réunion, connaître les sentiers fermés",
+     "url": "https://www.onf.fr/onf/+/b90::randonnee-la-reunion-connaitre-les-sentiers-fermes.html"
+    },
+    {
+     "titre": "ONF : carte interactive des sentiers de La Réunion (données lues le 30 décembre 2026)",
+     "url": "https://experience.arcgis.com/experience/1c677d1fd4d84d6987369cfddcd42ed9"
+    }
+   ],
+   "incertitudes": [
+    "L'altitude du sommet varie selon les sources : 1 356 m (Wikipédia, texte de Decathlon Outdoor), 1 350 m sur un panneau photographié, 1 336 m au point haut de la trace de l'office de tourisme. Le texte dit « vers 1 350 m ».",
+    "La fiche de l'office de tourisme affiche 3,8 km et 3 h en « aller simple », mais son détail d'étapes va jusqu'à 4,3 km avec le tour du sommet. Elle ne dit pas clairement ce que couvrent ses 3 h.",
+    "Le dénivelé diffère nettement entre l'office de tourisme (environ 690 m) et Decathlon Outdoor (près de 850 m).",
+    "L'accès à pied depuis Hell-Bourg jusqu'au parking de Bras Marron n'est décrit par aucune source lue ; il ajoute de la distance par la route.",
+    "L'office de tourisme note, sans date, que l'autre sentier partant du même parking, vers la Source Pétrifiante, est fermé au-delà de Trou Blanc. info.fr (16 avril 2026) écrit que la Source Pétrifiante restait inaccessible après mars 2026. Ce sentier ne figure pas sous ce nom sur la carte de l'ONF.",
+    "Le 30 décembre 2026, la carte de l'ONF ne signalait pas de fermeture sur le sentier du Piton d'Enchaing. Elle en classe environ 1,5 km hors gestion ONF, donc d'état non connu. Cet état ne vaut pas pour le jour de la sortie."
+   ]
+  },
+  {
+   "id": "cap-anglais",
+   "nom": "Le Cap Anglais",
+   "titre_seo": "Cap Anglais depuis Hell-Bourg : montée et boucle Bélouve",
+   "description": "Le Cap Anglais depuis Hell-Bourg par Terre Plate, et la boucle par le gîte de Bélouve : une randonnée très raide, pour marcheurs entraînés.",
+   "chapo": "Le Cap Anglais est le haut du rempart qui domine Hell-Bourg au sud, sur le chemin du Piton des Neiges. On y monte par Terre Plate, et des marcheurs reviennent par le gîte de Bélouve pour former une boucle.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "L'office de tourisme régional place le départ au stade de Hell-Bourg, côté Bé Mahot. Le début est commun avec le sentier de la source Manouilh : montée à Terre Plate, puis forêt de cryptomérias. Après la séparation des deux sentiers, celui du Cap Anglais attaque le rempart dans une forêt humide de tamarins, de bois de couleurs et de fougères arborescentes. Une croix blanche marque le Cap Anglais.",
+      "L'office de tourisme place le Cap Anglais à 4,2 km du stade. La carte de l'ONF compte 4,5 km pour le tronçon qu'elle gère, plus environ 650 m hors de sa gestion. L'office de tourisme estime qu'un marcheur entraîné y arrive en moins de 3 h."
+     ]
+    },
+    {
+     "titre": "La boucle par le gîte de Bélouve",
+     "paragraphes": [
+      "La boucle est décrite par deux sources. Du Cap Anglais, on suit le rempart vers le plateau de Bélouve, puis on redescend sur Hell-Bourg par le sentier du gîte. Visorando compte 14 km, 7 h et environ 1 250 m de montée. Le blog Outzer annonce 16 km, 7 h 30 et 1 300 m.",
+      "Visorando décrit la montée par Terre Plate et la descente par Bélouve, tout en notant que le sens inverse est un peu moins rude. La partie entre le Cap Anglais et Bélouve compte une quinzaine de petites échelles et beaucoup de boue.",
+      "Sur le plateau, la fiche Visorando passe par le sentier de la Tamarinaie. Le 30 décembre 2026, la carte de l'ONF affichait le sentier de la Tamarinaie de Bélouve fermé pour arbres en travers."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "Pour des marcheurs entraînés uniquement. L'office de tourisme range ce sentier parmi les plus difficiles de l'île. Dans le haut du rempart, les marches sont hautes et il faut souvent s'aider des mains. Ce n'est pas une sortie pour de jeunes enfants. Les familles peuvent s'arrêter au belvédère de Terre Plate."
+     ]
+    },
+    {
+     "titre": "Préparer la sortie",
+     "paragraphes": [
+      "Partir très tôt : selon l'office de tourisme, la brume remonte le rempart vers 10 h, et deux marcheurs racontent sur Visorando être arrivés en haut dans les nuages. Emporter vêtements chauds, veste imperméable, eau et nourriture pour la journée.",
+      "Cette page donne des repères et ne remplace pas une carte. Vérifier l'état des sentiers le jour même sur la carte de l'ONF ou auprès de l'office de tourisme. La boucle dépend de plusieurs tronçons distincts : il suffit qu'un seul soit fermé pour devoir changer de projet."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Stade de Hell-Bourg, côté Bé Mahot (office de tourisme)"
+    },
+    {
+     "label": "Distance",
+     "valeur": "4,2 km l'aller (office de tourisme) ; boucle 14 km (Visorando) à 16 km (Outzer)"
+    },
+    {
+     "label": "Durée",
+     "valeur": "Moins de 3 h de montée (office de tourisme) ; boucle 7 h (Visorando) à 7 h 30 (Outzer)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "Boucle : 1 250 m (Visorando) à 1 300 m (Outzer)"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Difficile (office de tourisme) à très difficile (Visorando)"
+    },
+    {
+     "label": "Type",
+     "valeur": "Aller-retour, ou boucle par le gîte de Bélouve"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "Panneaux directionnels (office de tourisme) ; couleur non précisée"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Île de La Réunion Tourisme : Hell Bourg - Cap Anglais - Gîte du Piton des Neiges, version anglaise",
+     "url": "https://en.reunion.fr/offers/hell-bourg-cap-anglais-gite-du-piton-des-neiges-salazie-en-575458/"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Hell Bourg - Cap Anglais - Gîte du Piton des Neiges",
+     "url": "https://www.reunion.fr/offres/hell-bourg-cap-anglais-gite-du-piton-des-neiges-salazie-fr-575458/"
+    },
+    {
+     "titre": "Visorando : Le Cap Anglais",
+     "url": "https://www.visorando.com/en/walk-le-cap-anglais/"
+    },
+    {
+     "titre": "Outzer : Randonnées autour d'Hell-Bourg (13 avril 2022)",
+     "url": "https://www.outzer.fr/mag/randonnees-autour-d-hell-bourg-ile-de-la.html"
+    },
+    {
+     "titre": "ONF : Randonnée à La Réunion, connaître les sentiers fermés",
+     "url": "https://www.onf.fr/onf/+/b90::randonnee-la-reunion-connaitre-les-sentiers-fermes.html"
+    },
+    {
+     "titre": "ONF : carte interactive des sentiers de La Réunion (données lues le 30 décembre 2026)",
+     "url": "https://experience.arcgis.com/experience/1c677d1fd4d84d6987369cfddcd42ed9"
+    }
+   ],
+   "incertitudes": [
+    "Le dénivelé du seul aller Hell-Bourg - Cap Anglais n'est donné par aucune source lue ; il n'est pas écrit.",
+    "La distance de l'aller varie entre 4,2 km (office de tourisme) et 4,5 à 5,2 km (carte de l'ONF, selon que l'on compte ou non le tronçon hors gestion).",
+    "L'altitude du Cap Anglais n'est pas confirmée : la fiche Visorando donne environ 2 155 m au Cap Anglais et 2 183 m au point haut de la boucle. Elle n'est pas écrite dans le texte.",
+    "La fiche Visorando de la boucle part du gîte de Bélouve et non de Hell-Bourg ; deux marcheurs disent l'avoir faite depuis Hell-Bourg (avis de 2023 et 2024).",
+    "La carte de l'ONF distingue un « Sentier de la Tamarinaie de Bélouve », affiché fermé le 30 décembre 2026, et un « Sentier de la Tamarinaie » sans fermeture signalée. La fiche Visorando ne permet pas de dire lequel elle emprunte. Une fiche Visorando voisine dit ce sentier impraticable depuis le 24 juin 2026.",
+    "Le 30 décembre 2026, la carte de l'ONF ne signalait pas de fermeture sur Hell Bourg - Cap Anglais, Bélouve - Cap Anglais et Hell Bourg - Bélouve. Cet état ne vaut pas pour le jour de la sortie.",
+    "Le sentier de Terre Plate est décrit comme envahi par la végétation et un peu effondré par endroits dans la fiche Visorando (mise à jour fin 2023).",
+    "La fiche Visorando indique que la route forestière de Bébour-Bélouve est fermée le week-end sur ses derniers kilomètres : sans effet sur un départ de Hell-Bourg, non vérifié."
+   ]
+  },
+  {
+   "id": "caverne-dufour",
+   "nom": "De Hell-Bourg à la Caverne Dufour",
+   "titre_seo": "Hell-Bourg - Caverne Dufour : vers le Piton des Neiges",
+   "description": "De Hell-Bourg au refuge de la Caverne Dufour par le Cap Anglais : près de 1 500 m de montée, pour marcheurs entraînés, vers le Piton des Neiges.",
+   "chapo": "Le refuge de la Caverne Dufour est le gîte d'altitude d'où l'on part pour le sommet du Piton des Neiges. Depuis Hell-Bourg, on l'atteint par le Cap Anglais, au prix d'une montée longue et très raide.",
+   "sections": [
+    {
+     "titre": "Le parcours selon les sources",
+     "paragraphes": [
+      "L'itinéraire direct part du stade de Hell-Bourg, monte à Terre Plate, puis gravit le rempart jusqu'au Cap Anglais. Au-delà, la pente s'adoucit. La forêt laisse place à des fourrés de plus en plus bas, jusqu'au refuge, situé vers 2 480 m d'altitude.",
+      "L'office de tourisme régional annonce 6,7 km, 3 h 55 et près de 1 490 m de montée depuis le stade. Visorando, qui part d'un gîte du village, compte 8,5 km, 5 h et environ 1 610 m. Une autre fiche Visorando passe par le gîte de Bélouve : 11,9 km et 7 h, pour un dénivelé voisin. Un marcheur dit cette variante plus longue mais un peu moins physique."
+     ]
+    },
+    {
+     "titre": "Ce qu'on y voit",
+     "paragraphes": [
+      "La montée donne plusieurs vues sur le cirque de Salazie, depuis le belvédère de Terre Plate puis depuis le rempart. On traverse des milieux très différents en quelques heures : cryptomérias, forêt humide de tamarins et de fougères arborescentes, puis végétation basse d'altitude. D'après l'office de tourisme, on aperçoit le refuge de loin sur la fin."
+     ]
+    },
+    {
+     "titre": "Pour qui",
+     "paragraphes": [
+      "Pour des marcheurs entraînés et bien équipés. L'office de tourisme classe l'étape en difficile, Visorando en très difficile. L'office de tourisme range le sentier du Cap Anglais parmi les plus difficiles de l'île. Les durées relevées par les marcheurs sur Visorando vont de 2 h 45 à 8 h. Ce n'est pas un itinéraire pour des enfants ni pour une première randonnée à La Réunion."
+     ]
+    },
+    {
+     "titre": "Préparer la sortie",
+     "paragraphes": [
+      "Visorando signale qu'il n'y a pas de point d'eau en chemin : partir avec toute son eau. Il fait froid en altitude et la brume monte tôt. Prévoir vêtements chauds, veste imperméable, lampe et nourriture. Pour une nuit au refuge, se renseigner sur son ouverture et ses services, et réserver avant de s'engager.",
+      "Cette page donne des repères et ne remplace pas une carte. Vérifier l'état des sentiers le jour même sur la carte de l'ONF ou auprès de l'office de tourisme, y compris pour le tronçon entre le refuge et le sommet si l'on compte y monter."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Départ",
+     "valeur": "Stade de Hell-Bourg (office de tourisme) ou village (Visorando)"
+    },
+    {
+     "label": "Distance",
+     "valeur": "6,7 km (office de tourisme) ; 8,5 km (Visorando) ; 11,9 km par Bélouve (Visorando)"
+    },
+    {
+     "label": "Durée",
+     "valeur": "3 h 55 (office de tourisme) ; 5 h (Visorando) ; 7 h par Bélouve (Visorando)"
+    },
+    {
+     "label": "Dénivelé",
+     "valeur": "1 490 m (office de tourisme) à 1 610 m (Visorando) de montée"
+    },
+    {
+     "label": "Niveau",
+     "valeur": "Difficile (office de tourisme) à très difficile (Visorando)"
+    },
+    {
+     "label": "Type",
+     "valeur": "Aller simple, étape avec nuit au refuge"
+    },
+    {
+     "label": "Balisage",
+     "valeur": "GR R1 sur la partie haute (Visorando) ; non précisé avant"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Île de La Réunion Tourisme : Hell Bourg - Cap Anglais - Gîte du Piton des Neiges, version anglaise",
+     "url": "https://en.reunion.fr/offers/hell-bourg-cap-anglais-gite-du-piton-des-neiges-salazie-en-575458/"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : Hell Bourg - Cap Anglais - Gîte du Piton des Neiges",
+     "url": "https://www.reunion.fr/offres/hell-bourg-cap-anglais-gite-du-piton-des-neiges-salazie-fr-575458/"
+    },
+    {
+     "titre": "Visorando : Hell-Bourg - Caverne Dufour (par le Cap Anglais)",
+     "url": "https://www.visorando.com/randonnee-hell-bourg-caverne-dufour-1er-jour/"
+    },
+    {
+     "titre": "Visorando : Hell-Bourg - Caverne Dufour (par Bélouve)",
+     "url": "https://www.visorando.com/randonnee-hell-bourg-caverne-dufour/"
+    },
+    {
+     "titre": "Randozone : sentiers de grande randonnée de La Réunion (étapes du GR R1)",
+     "url": "https://www.randozone.com/fiche/11963/sentiers-de-grande-randonnee-sur-l-ile-de-la-reunion-gr1-gr2-gr3.html"
+    },
+    {
+     "titre": "ONF : Randonnée à La Réunion, connaître les sentiers fermés",
+     "url": "https://www.onf.fr/onf/+/b90::randonnee-la-reunion-connaitre-les-sentiers-fermes.html"
+    },
+    {
+     "titre": "ONF : carte interactive des sentiers de La Réunion (données lues le 30 décembre 2026)",
+     "url": "https://experience.arcgis.com/experience/1c677d1fd4d84d6987369cfddcd42ed9"
+    }
+   ],
+   "incertitudes": [
+    "La fiche de l'office de tourisme affiche 6,7 km en tête mais 7,1 km dans son détail d'étapes ; la carte de l'ONF donne environ 7,4 km en additionnant ses deux tronçons gérés, plus environ 650 m hors gestion au départ.",
+    "Les durées relevées par les marcheurs sur Visorando vont de 2 h 45 à 8 h pour le même tracé.",
+    "Le tronçon entre le refuge et le sommet du Piton des Neiges n'a pas été étudié : ni sa durée ni l'altitude du sommet ne sont écrites.",
+    "Les informations sur le refuge (peu d'eau, douche difficile) datent d'avis de 2017 à 2023 et ne sont pas reprises comme des faits actuels.",
+    "L'absence de point d'eau ne vient que des deux fiches Visorando.",
+    "Le 30 décembre 2026, la carte de l'ONF ne signalait pas de fermeture sur Hell Bourg - Cap Anglais, Caverne Dufour - Cap Anglais et Bélouve - Cap Anglais. Cet état ne vaut pas pour le jour de la sortie.",
+    "Aucune information vérifiée sur l'ouverture du refuge de la Caverne Dufour."
+   ]
+  }
+ ]
+}
