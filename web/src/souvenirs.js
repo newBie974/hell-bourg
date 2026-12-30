@@ -172,13 +172,13 @@ const OBJETS = {
   },
 
   chaises(g) {
-    const cols = ['#3f6a52', '#7a5a3c', '#8a2f2a', '#c9c2ae', '#2f4f6b', '#6b5238'];
-    for (let i = 0; i < 6; i++) {
-      const x = (i - 2.5) * 0.36, z = Math.abs(i - 2.5) * 0.07, h = 0.22 + (i % 3) * 0.03, col = C(cols[i]), r = (i - 2.5) * -0.12;
+    const cols = ['#3f6a52', '#7a5a3c', '#8a2f2a', '#c9c2ae', '#2f4f6b'];      // cinq chaises : une par enfant
+    for (let i = 0; i < 5; i++) {
+      const x = (i - 2) * 0.36, z = Math.abs(i - 2) * 0.07, h = 0.22 + (i % 3) * 0.03, col = C(cols[i]), r = (i - 2) * -0.12;
       g.box(x, h, z, 0.14, 0.012, 0.14, col, r); for (const a of [-1, 1]) for (const b of [-1, 1]) g.box(x + 0.12 * a, h / 2, z + 0.12 * b, 0.014, h / 2, 0.014, col, r);
       g.box(x, h + 0.17, z - 0.13, 0.14, 0.035, 0.012, col, r); for (const a of [-1, 1]) g.box(x + 0.12 * a, h + 0.1, z - 0.13, 0.014, 0.1, 0.014, col, r);
     }
-    rose(g, 1.15, 0.15);
+    rose(g, 1.0, 0.15);
   },
   jouets(g) {
     const Q = ['#c9372c', '#f1ede2', '#2f5f8a', '#e2b93b', '#c9372c', '#f1ede2', '#3f8a5a', '#e2b93b'].map(C), BL = C('#f1ede2');
