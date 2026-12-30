@@ -25,3 +25,13 @@ export const LIEUX_VISITE = {
   intro: 'Dix souvenirs sont posés dans le village. Les voici, un par un.',
   banc: 'Un banc, face au cirque. Une rose pour chaque souvenir.',
 };
+
+// ---- Generique de fin (jeu et visite) : le remerciement, puis ces lignes, puis les boutons ----
+export const GENERIQUE = {
+  note: 'Hell-Bourg est mon village de cœur. J’y ai passé une partie de mon enfance, et je m’y retrouve encore.',
+  hommage: 'En hommage à notre mamie.',
+  role: 'Conception et réalisation',
+  auteur: 'Aymeric Dijoux',
+};
+const ech = (t) => t.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+export const generique = (merci) => `<div class="gen"><div class="g1"><p class="gm">${ech(merci)}</p><p class="gn">${ech(GENERIQUE.note)}</p></div><div class="g2"><p class="gh">${ech(GENERIQUE.hommage)}</p><p class="ga"><small>${ech(GENERIQUE.role)}</small>${ech(GENERIQUE.auteur)}</p></div></div>`;

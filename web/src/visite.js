@@ -1,7 +1,7 @@
 // Visite guidee : la camera va toute seule d'un souvenir a l'autre et affiche sa phrase. Rien a diriger.
 // Pour ceux qui veulent voir sans jouer. Ne touche pas a la progression du joueur (rien n'est « ramasse »).
 import * as THREE from 'three';
-import { FIN_VISITE, LIEUX_VISITE } from './souvenirs-textes.js';
+import { FIN_VISITE, LIEUX_VISITE, generique } from './souvenirs-textes.js';
 
 const ORDRE = ['chapeau', 'cafe', 'feu', 'grains', 'mercredi', 'chaises', 'jouets', 'chats', 'terre', 'chapelet'];
 const RECUL = { terre: 1.05, chaises: 2.3, mercredi: 1.9, feu: 1.6, chapeau: 1.5, chapelet: 1.4 };      // metres ; 1,25 par defaut (les objets sont petits)
@@ -85,10 +85,9 @@ export async function init(ctx) {
   const ui = document.createElement('div'); ui.id = 'visite'; ui.hidden = true;
   ui.innerHTML = '<div class="haut"><span class="lieu"></span><span class="pas"></span><button type="button" class="suivant">Suivant</button><button type="button" class="quitter">Quitter la visite</button></div>'
     + '<div class="texte" role="status"><b></b><p></p></div>'
-    + '<div class="fin"><p></p><button type="button" class="revoir">Revoir la visite</button><button type="button" class="jouer">Entrer dans le village</button><a href="/credits.html">Crédits</a></div>';
+    + '<div class="fin">' + generique(FIN_VISITE) + '<span class="gb"><button type="button" class="revoir">Revoir la visite</button><button type="button" class="jouer">Entrer dans le village</button><a href="/credits.html">Crédits</a></span></div>';
   document.body.appendChild(ui);
   const q = (s) => ui.querySelector(s), elTexte = q('.texte');
-  q('.fin p').textContent = FIN_VISITE;
   const nbSouv = plans.filter((s) => s.titre && s !== plans[0]).length;
 
   let actif = false, n = 0, t = 0, trans = null, fini = false;
@@ -110,7 +109,7 @@ export async function init(ctx) {
   function terminer() { fini = true; ui.classList.add('fini'); elTexte.classList.remove('on'); }
   function demarrer() {
     if (!plans.length) return;
-    actif = true; fini = false; n = 0; t = 0; trans = null; ui.hidden = false; ui.classList.remove('fini');
+    actif = true; fini = false; n = 0; t = 0; trans = null; ui.hidden = false; ui.classList.remove('fini', 'direct');
     document.documentElement.classList.add('visite'); document.exitPointerLock?.();
     S.fleurir?.(S.items.length);                         // le bouquet complet, le temps de la visite
     pose.set(plans[0].pose(0)); ctx.vol = proxy; afficher();
@@ -124,7 +123,7 @@ export async function init(ctx) {
   q('.quitter').addEventListener('click', (e) => { e.stopPropagation(); arreter(); });
   q('.jouer').addEventListener('click', (e) => { e.stopPropagation(); arreter(); });
   q('.revoir').addEventListener('click', (e) => { e.stopPropagation(); demarrer(); });
-  ui.addEventListener('click', (e) => { if (!e.target.closest('button, a')) suivant(); });
+  ui.addEventListener('click', (e) => { if (e.target.closest('button, a')) return; if (fini) ui.classList.add('direct'); else suivant(); });
   addEventListener('keydown', (e) => { if (!actif) return; if (['Space', 'ArrowRight', 'Enter'].includes(e.code)) { e.preventDefault(); suivant(); } else if (e.code === 'Escape') arreter(); });
 
   function update(dt) {

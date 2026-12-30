@@ -2,7 +2,7 @@
 // un carnet qui se remplit, et un rosier au cimetiere qui fleurit a mesure. Rien n'est nomme : les objets parlent.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { SOUVENIRS, FIN } from './souvenirs-textes.js';
+import { SOUVENIRS, FIN, generique } from './souvenirs-textes.js';
 
 const CLE = 'hellbourg.souvenirs.v1', TAU = Math.PI * 2;
 const C = (h) => new THREE.Color(h);
@@ -374,10 +374,10 @@ export async function init(ctx) {
 #carnet p{margin:0 0 .9rem}#carnet p.vide{color:#9a978c}
 #carnet p b{display:block;font-weight:400;font-style:italic;color:#1f7a4d}
 #carnet .bas{margin-top:1.2rem;font-size:.9rem;color:#6d6a60}
-#fin{position:fixed;inset:0;display:none;place-items:end center;padding-bottom:16vh;z-index:45;pointer-events:none}
+#fin{position:fixed;inset:0;display:none;place-items:end center;padding-bottom:13vh;z-index:45;--d:.4s}
 #fin.on{display:grid}
-#fin div{text-align:center;opacity:0;transition:opacity 2.5s ease;pointer-events:auto}
-#fin.vu div{opacity:1}
+#fin>div{width:min(38rem,90vw);text-align:center;opacity:0;transition:opacity 2.5s ease;pointer-events:auto}
+#fin.vu>div{opacity:1}
 #fin p{font:italic 1.5rem/1.4 "Bodoni 72","Didot","Bodoni MT",Georgia,serif;color:#fbf8ee;text-shadow:0 1px 12px rgba(0,0,0,.8);margin:0 0 1rem}
 #fin a,#fin button{font:1rem Georgia,serif;text-transform:none;letter-spacing:0;border-radius:0;box-shadow:none;color:#fbf8ee;background:none;border:0;border-bottom:1px solid rgba(251,248,238,.7);padding:.1rem 0;margin:0 .8rem;cursor:pointer;text-decoration:none}`;
   document.head.appendChild(st);
@@ -389,10 +389,11 @@ export async function init(ctx) {
   const ouvrirCarnet = (v) => { if (v) pageCarnet(); carnet.classList.toggle('on', v); if (v) document.exitPointerLock?.(); };
   addEventListener('keydown', (e) => { if (e.code === 'KeyJ' && document.getElementById('start')?.classList.contains('gone')) ouvrirCarnet(!carnet.classList.contains('on')); else if (e.code === 'Escape') ouvrirCarnet(false); });
   carnet.addEventListener('click', (e) => { if (e.target === carnet) ouvrirCarnet(false); });
-  fin.innerHTML = `<div><p>${esc(FIN)}</p><button type="button" id="fin-suite">Continuer la balade</button><a href="/credits.html">Crédits</a></div>`;
+  fin.innerHTML = `<div>${generique(FIN)}<span class="gb"><button type="button" id="fin-suite">Continuer la balade</button><a href="/credits.html">Crédits</a></span></div>`;
+  fin.addEventListener('click', (e) => { if (!e.target.closest('button, a')) fin.classList.add('direct'); });
   let phraseFin = 0, finT = -1, finVue = false;
   const sauver = () => { try { localStorage.setItem(CLE, JSON.stringify(items.filter((i) => i.vu).map((i) => i.id))); } catch { /* stockage indisponible */ } };
-  fin.querySelector('#fin-suite').addEventListener('click', () => { fin.classList.remove('on', 'vu'); finT = -1; ctx.freeCam = null; });
+  fin.querySelector('#fin-suite').addEventListener('click', () => { fin.classList.remove('on', 'vu', 'direct'); finT = -1; ctx.freeCam = null; });
 
   // la visite guidee montre le bouquet complet sans toucher a la progression (n = null : retour a l'etat reel)
   const fleurir = (n) => { if (n == null) return majRosier(); fleurs.forEach((f, i) => { f.visible = i < n; if (f.userData.bouton) f.userData.bouton.visible = i >= n; }); if (banc) banc.hat.visible = n >= items.length; };
