@@ -52,6 +52,7 @@ Le village est reconstitué à partir du relief (IGN) et du plan (OpenStreetMap)
 - [Le Piton d'Anchaing](https://hell-bourg.dijoux.dev/randonnees/piton-d-anchaing): Le Piton d'Anchaing se gravit depuis Îlet à Vidot, près de Hell-Bourg : montée raide, court passage aérien et tour du sommet sur le cirque.
 - [Le Cap Anglais](https://hell-bourg.dijoux.dev/randonnees/cap-anglais): Le Cap Anglais depuis Hell-Bourg par Terre Plate, et la boucle par le gîte de Bélouve : une randonnée très raide, pour marcheurs entraînés.
 - [De Hell-Bourg à la Caverne Dufour](https://hell-bourg.dijoux.dev/randonnees/caverne-dufour): De Hell-Bourg au refuge de la Caverne Dufour par le Cap Anglais : près de 1 500 m de montée, pour marcheurs entraînés, vers le Piton des Neiges.
+- [Le Piton des Neiges depuis Hell-Bourg](https://hell-bourg.dijoux.dev/randonnees/piton-des-neiges): Le Piton des Neiges vu de Hell-Bourg : le sommet de La Réunion, le refuge de la Caverne Dufour, les accès et leurs chiffres, avec les sources.
 
 ## Optional
 

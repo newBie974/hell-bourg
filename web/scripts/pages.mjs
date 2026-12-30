@@ -156,7 +156,7 @@ if (PLAN_H.length) {      // la page qui rassemble les recits
   writeFileSync(join(PUB, ACCUEIL_H.chemin + '.html'), h); n++;
 }
 if (PLAN_R.length) {      // la page qui rassemble les randonnees
-  const t = { titre_seo: 'Randonnées au départ de Hell-Bourg (Salazie)', description: 'Source Manouilh, Bélouve, Trois Cascades, Trou de Fer, Cap Anglais : les randonnées au départ de Hell-Bourg, avec distances, durées et sources.',
+  const t = { titre_seo: 'Randonnées au départ de Hell-Bourg (Salazie)', description: 'Source Manouilh, Bélouve, Trou de Fer, Cap Anglais, Piton des Neiges : les randonnées au départ de Hell-Bourg, avec distances, durées et sources.',
     chapo: 'Hell-Bourg est le point de départ de plusieurs sentiers du cirque de Salazie, de la promenade de deux heures à la montée vers le Piton des Neiges. Les voici, de la plus courte à la plus engagée, chacune avec ses sources.', sections: [], sources: [] };
   const rep = (x, l) => (x.reperes || []).find((r) => r.label.toLowerCase().startsWith(l))?.valeur;
   let h = page(ACCUEIL_R, t).replace(/<figure>.*?<\/figure>\n?/s, '').replace('<section class="jeu">', `${AVIS_R}\n<ul class="liste">${PLAN_R.map((q) => { const x = TEXTES.find((y) => y.id === q.id); const m = (rep(x, 'niv') || '').replace(/\s*\([^)]*\)/g, '').replace(/\s*;\s*/g, ' ; ').trim(); return `<li><a href="/${q.chemin}">${typo(q.nom)}</a>${m ? `<small>${typo(m)}</small>` : ''}<p>${typo(x.chapo)}</p></li>`; }).join('')}</ul>\n<section class="jeu">`);
