@@ -139,10 +139,22 @@ if (PLAN_H.length) {      // la page qui rassemble les recits
     chapo: 'Le cirque de Salazie se raconte autant qu’il se visite. Voici ses légendes et quelques histoires vraies, chacune avec ses sources.', sections: [], sources: [] };
   let h = page(ACCUEIL_H, t).replace(/<figure>.*?<\/figure>\n?/s, '').replace('<section class="jeu">', `<ul class="liste">${PLAN_H.map((q) => `<li><a href="/${q.chemin}">${typo(q.nom)}</a><small>${q.nature === 'légende' ? 'Légende' : 'Histoire'}</small><p>${typo(TEXTES.find((x) => x.id === q.id).chapo)}</p></li>`).join('')}</ul>\n<section class="jeu">`);
   h = h.replace(/<h2>Légendes et histoires<\/h2>\n<ul class="autres">.*?<\/ul>\n/s, '');
+  h = h.replace('<section class="jeu">', '<p><em>Chaque récit distingue la légende du fait attesté et donne ses sources en bas de page. <a href="/sources">Toutes les sources du site</a>.</em></p>\n<section class="jeu">');
   writeFileSync(join(PUB, ACCUEIL_H.chemin + '.html'), h); n++;
 }
+{                         // la page qui rassemble toutes les sources, page par page
+  const SRC = { id: '_sources', chemin: 'sources', nom: 'Sources', genre: 'village' };
+  const tous = [...PLAN, ...PLAN_H], uniques = new Set(tous.flatMap((q) => (TEXTES.find((x) => x.id === q.id)?.sources || []).map((s) => s.url)));
+  const t = { titre_seo: 'Sources des textes sur Hell-Bourg et Salazie', description: 'Toutes les sources consultées pour rédiger les pages de ce site sur Hell-Bourg et le cirque de Salazie, classées page par page.',
+    chapo: `Les textes de ce site ont été rédigés à partir de ${uniques.size} pages publiques, consultées en ${maj}, puis relus fait par fait. Les voici, classées par page.`, sections: [], sources: [] };
+  const corps = `<p>Chaque texte a été écrit pour ce site, sans reprendre les phrases des sources. Un fait qui n’était pas confirmé par deux sources a été retiré ; quand les sources se contredisent, la page le dit. Les légendes sont racontées comme des légendes. Une erreur ? Les textes se corrigent : écrivez à l’auteur depuis la page des <a href="/credits">crédits</a>.</p>
+<p>Les données du village en 3D (plan, relief, textures, sons) ont leurs propres sources et licences, détaillées dans les <a href="/credits">crédits</a>.</p>
+${tous.map((q) => { const x = TEXTES.find((y) => y.id === q.id); return x?.sources?.length ? `<section class="sources"><h2><a href="/${q.chemin}">${typo(q.nom)}</a></h2><ul>${x.sources.map((s) => `<li><a href="${ech(s.url)}" rel="nofollow noopener">${typo(s.titre)}</a></li>`).join('')}</ul></section>` : ''; }).join('\n')}`;
+  const h = page(SRC, t).replace(/<figure>.*?<\/figure>\n?/s, '').replace('<section class="jeu">', corps + '\n<section class="jeu">');
+  writeFileSync(join(PUB, 'sources.html'), h); n++;
+}
 const jour = new Date().toISOString().slice(0, 10);
-writeFileSync(join(PUB, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[{ chemin: '' }, ...PLAN, ...(PLAN_H.length ? [ACCUEIL_H, ...PLAN_H] : []), { chemin: 'credits' }].map((p) => `  <url><loc>${SITE}/${p.chemin}</loc><lastmod>${jour}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+writeFileSync(join(PUB, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[{ chemin: '' }, ...PLAN, ...(PLAN_H.length ? [ACCUEIL_H, ...PLAN_H] : []), { chemin: 'sources' }, { chemin: 'credits' }].map((p) => `  <url><loc>${SITE}/${p.chemin}</loc><lastmod>${jour}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // robots.txt : tout est ouvert, y compris aux robots des moteurs IA (nommes pour lever toute ambiguite)
 const IA = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'MistralAI-User'];
 writeFileSync(join(PUB, 'robots.txt'), `User-agent: *\nAllow: /\n\n${IA.map((r) => `User-agent: ${r}\nAllow: /\n`).join('\n')}\nSitemap: ${SITE}/sitemap.xml\n`);
@@ -170,6 +182,7 @@ ${PLAN.filter((p) => p.genre !== 'village').map(ligne).join('\n')}
 
 ${PLAN_H.length ? `## Légendes et histoires\n\n${PLAN_H.map(ligne).join('\n')}\n\n` : ''}## Optional
 
+- [Sources des textes, page par page](${SITE}/sources)
 - [Crédits et sources des données](${SITE}/credits): licences, auteurs des modèles et textures, ce qui est réel et ce qui est généré
 - [Plan du site](${SITE}/sitemap.xml)
 `);

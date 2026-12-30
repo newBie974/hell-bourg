@@ -32,12 +32,12 @@ const LIEUX = [
   { id: 'folio', nom: 'Maison Folio', x: -111.65, z: 8.18, desc: 'La demeure la plus connue du village, son jardin parfumé et ses varangues.' },
   { id: 'cimetiere', nom: 'Cimetière paysager', x: -379, z: -309, aire: 'cemetery', desc: 'Très fleuri, face au Piton d\'Anchaing.' },
   { id: 'thermes', nom: 'Anciens Thermes de Salazie', x: -459.13, z: 206.46, desc: 'Vestiges de l\'établissement thermal qui lança la villégiature au XIXᵉ siècle.' },
-  { id: 'morange', nom: 'Maison Morange', x: -70.38, z: -3.0, desc: 'Musée des Musiques et Instruments de l\'océan Indien.' },
-  { id: 'barau', nom: 'Maison Barau et son guétali', x: 119, z: -45, desc: 'Un des rares guétalis encore visibles, à l\'entrée du bourg.' },
-  { id: 'ame', nom: 'L\'Âme de la France', x: 175.26, z: -69.59, desc: 'Monument aux morts en bronze, 1930, classé.' },
+  { id: 'morange', nom: 'Maison Morange', x: -70.38, z: -3.0, desc: 'Villa des années 1940, ancien musée des musiques de l\'océan Indien.' },
+  { id: 'barau', nom: 'Maison Barau et son guétali', x: 119, z: -45, desc: 'Son guétali, kiosque d\'où l\'on regardait la rue sans être vu, est protégé.' },
+  { id: 'ame', nom: 'L\'Âme de la France', x: 175.26, z: -69.59, desc: 'Monument aux morts en bronze, fondu en 1930, classé en 2004.' },
   { id: 'marthe', nom: 'Villa Marthe', x: -146.37, z: 140.97, desc: 'Restaurant du village.' },
   { id: 'office', nom: 'Office de Tourisme', x: 30.98, z: 31.93, desc: 'Point d\'information, à deux pas de la fontaine.' },
-  { id: 'alice', nom: 'Chez Alice', x: -24.23, z: 89.86, desc: 'Restaurant et chambres d\'hôtes.' },
+  { id: 'alice', nom: 'Chez Alice', x: -24.23, z: 89.86, desc: 'Restaurant du village.' },
   { id: 'cimes', nom: 'Le Relais des Cimes', x: -103.02, z: 110.96, desc: 'Hôtel-restaurant du bourg.' },
   { id: 'heva', nom: 'Les Jardins d\'Héva', x: 106.24, z: 393.3, desc: 'Hôtel au sud du village.' },
   { id: 'eglise', nom: 'Église Saint-Henri', x: -165.19, z: 21.76, desc: 'L\'église paroissiale d\'Hell-Bourg.' },
@@ -143,6 +143,7 @@ export async function init(ctx) {
       ul.appendChild(li);
     }
     panneau.appendChild(ul);
+    panneau.appendChild(el('p', 'src', '<a href="/sources" target="_blank" rel="noopener">Histoire des lieux et sources</a>'));
   }
   function majPanneau(cat) {
     for (const r of lignes.values()) {

@@ -60,6 +60,7 @@ button:not(:disabled):hover { background:var(--accent); }
 #lieux.on, #grandecarte.on { opacity:1; }
 #lieux { position:absolute; right:28px; top:120px; width:300px; max-height:calc(100vh - 150px); overflow:hidden; padding:16px 18px 12px;
   background:linear-gradient(180deg, rgba(14,18,16,.66), rgba(14,18,16,.44)); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-radius:3px; text-shadow:0 1px 3px rgba(0,0,0,.5); }
+#lieux .src { margin:8px 0 0; font:12px/1.3 ui-sans-serif,system-ui,sans-serif; } #lieux .src a { color:inherit; opacity:.8; pointer-events:auto; }
 #lieux h2 { margin:0 0 10px; font-size:11px; font-weight:500; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
 #lieux ul { list-style:none; margin:0; padding:0; }
 #lieux li { display:flex; align-items:baseline; gap:10px; padding:4px 0; }
