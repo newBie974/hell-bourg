@@ -1,0 +1,132 @@
+// Fabrique les pages de texte du site (une par lieu, plus le village et le cirque), le plan du site et robots.txt.
+// Les textes sont dans contenu/lieux.json ; tout se corrige la-bas, puis : npm run pages
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ICI = dirname(fileURLToPath(import.meta.url)), WEB = join(ICI, '..'), PUB = join(WEB, 'public');
+const SITE = (process.env.SITE || 'https://hell-bourg.aymericelie-dijoux.workers.dev').replace(/\/$/, '');
+const { maj, pages: TEXTES } = JSON.parse(readFileSync(join(WEB, 'contenu/lieux.json'), 'utf8'));
+
+// adresse de chaque page, nom court, point d'arrivee dans le jeu (x, z, cap) et legende de l'image
+const PLAN = [
+  { id: 'hell-bourg', chemin: 'visiter-hell-bourg', nom: 'Visiter Hell-Bourg', genre: 'village', img: 'hell-bourg', alt: 'La place de la fontaine de Hell-Bourg vue du ciel, dans la reconstitution 3D.' },
+  { id: 'salazie', chemin: 'cirque-de-salazie', nom: 'Le cirque de Salazie', genre: 'village', img: 'salazie', alt: 'Le cimetière de Hell-Bourg et les remparts du cirque de Salazie, dans la reconstitution 3D.' },
+  { id: 'folio', chemin: 'lieux/maison-folio', nom: 'Maison Folio', at: [-118.1, 10.9, 1.96] },
+  { id: 'morange', chemin: 'lieux/maison-morange', nom: 'Maison Morange', at: [-84.2, 10.8, 2.36] },
+  { id: 'barau', chemin: 'lieux/villa-barau-guetali', nom: 'Villa Barau et son guétali', at: [125.5, -42.3, -1.96] },
+  { id: 'thermes', chemin: 'lieux/anciens-thermes', nom: 'Anciens thermes', at: [-459.1, 228.5, 3.14] },
+  { id: 'eglise', chemin: 'lieux/eglise', nom: 'Église', at: [-149.5, 15.3, -1.18] },
+  { id: 'cimetiere', chemin: 'lieux/cimetiere-paysager', nom: 'Cimetière paysager', at: [-379, -287, 3.14] },
+  { id: 'ame', chemin: 'lieux/ame-de-la-france', nom: 'L’Âme de la France', at: [181.7, -66.9, -1.96] },
+  { id: 'fontaine', chemin: 'lieux/fontaine-de-la-place', nom: 'Fontaine de la place', at: [22.9, 18.1, 0.39] },
+  { id: 'office', chemin: 'lieux/office-de-tourisme', nom: 'Office de tourisme', at: [33.7, 25.5, -0.39] },
+  { id: 'marthe', chemin: 'lieux/villa-marthe', nom: 'Villa Marthe', at: [-146.4, 134, 0] },
+  { id: 'alice', chemin: 'lieux/chez-alice', nom: 'Chez Alice', at: [-31.2, 89.9, 1.57] },
+  { id: 'cimes', chemin: 'lieux/relais-des-cimes', nom: 'Le Relais des Cimes', at: [-103, 104, 0] },
+  { id: 'heva', chemin: 'lieux/jardins-d-heva', nom: 'Les Jardins d’Héva', at: [106.2, 415.3, 3.14] },
+];
+const ech = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const typo = (t) => ech(t).replace(/ ([:;!?»])/g, '&nbsp;$1').replace(/« /g, '«&nbsp;').replace(/'/g, '’');
+const url = (p) => SITE + '/' + p.chemin;
+
+const CSS = `:root{--chaux:#f6f3ea;--planche:#e9e4d6;--tole:#b3352b;--tole-ombre:#8f271f;--volet:#1f7a4d;--volet-ombre:#17603c;--encre:#26282a;--bleu:#1d4f8f}
+*{box-sizing:border-box}html{background:var(--chaux)}
+body{margin:0;color:var(--encre);background:var(--chaux);font:18px/1.65 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;-webkit-text-size-adjust:100%}
+.toit{height:40px;background:repeating-linear-gradient(90deg,var(--tole) 0 7px,#c9463b 7px 10px,var(--tole) 10px 14px,var(--tole-ombre) 14px 18px)}
+.frise{height:34px;margin-bottom:-34px;position:relative;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34'%3E%3Cpath fill='%23fffdf6' fill-rule='evenodd' d='M0 0h34v7c-4 1-7 4-8 9-1 6-4 12-9 17C12 28 9 22 8 16 7 11 4 8 0 7zM17 11a3.4 3.4 0 100 6.800 3.400 3.400 0 000-6.800z'/%3E%3C/svg%3E") repeat-x;filter:drop-shadow(0 2px 1.500px rgba(0,0,0,.3))}
+.nav{max-width:760px;margin:0 auto;padding:58px 24px 0;font:600 15px/1.3 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif}
+.nav a{color:var(--encre);text-decoration:underline;text-decoration-color:var(--tole);text-decoration-thickness:2px;text-underline-offset:4px}
+.nav span{opacity:.55;margin:0 .45em}
+main{max-width:760px;margin:0 auto;padding:22px 24px 40px}
+h1{font:700 clamp(38px,8vw,60px)/1 "Bodoni 72","Bodoni 72 Oldstyle",Didot,"Bodoni MT",Georgia,serif;letter-spacing:-.012em;margin:0 0 .35em;text-wrap:balance}
+.chapo{font-size:21px;line-height:1.5;margin:0 0 1.2em;text-wrap:pretty}
+figure{margin:0 -24px 1.6em}figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#2b3a30}
+figcaption{font:13px/1.4 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif;opacity:.7;padding:8px 24px 0}
+h2{font:700 27px/1.15 "Bodoni 72","Bodoni 72 Oldstyle",Didot,"Bodoni MT",Georgia,serif;margin:1.6em 0 .45em}
+p{margin:0 0 1em;text-wrap:pretty}
+.reperes{margin:1.6em 0;padding:16px 20px;background:#fffdf6;border:2px solid var(--encre);border-radius:2px}
+.reperes div{display:grid;grid-template-columns:minmax(110px,30%) 1fr;gap:4px 16px;padding:5px 0;border-top:1px solid var(--planche)}
+.reperes div:first-child{border-top:0}.reperes dt{font:600 14px/1.5 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif}.reperes dd{margin:0;font-size:16px;line-height:1.45}
+dl{margin:0}
+.jeu{margin:2em 0;padding:22px 22px 24px;background:var(--bleu);color:#fff;border:2px solid #fff;outline:2px solid var(--bleu);border-radius:3px}
+.jeu h2{margin:0 0 .3em;color:#fff}.jeu p{margin:0 0 1em;font-size:17px}
+.btn{display:inline-block;font:600 17px/1 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif;color:#fff;text-decoration:none;padding:17px 22px 16px;margin:0 10px 10px 0;border:3px solid var(--volet-ombre);border-radius:2px;background:repeating-linear-gradient(180deg,var(--volet) 0 7px,var(--volet-ombre) 7px 9px);text-shadow:0 1px 2px rgba(0,0,0,.45);box-shadow:0 4px 0 var(--volet-ombre)}
+.btn:active{transform:translateY(4px);box-shadow:none}
+.btn.clair{color:var(--encre);background:#fffdf6;border:2px solid var(--encre);box-shadow:0 4px 0 var(--encre);text-shadow:none}
+:is(a,.btn):focus-visible{outline:3px solid #f2c14e;outline-offset:3px}
+.autres{list-style:none;margin:.6em 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.autres a{display:block;height:100%;padding:11px 14px;background:#fffdf6;border:2px solid var(--encre);border-radius:2px;color:var(--encre);text-decoration:none;font:600 15px/1.25 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif}
+.autres a:hover{border-color:var(--tole)}
+.sources{font-size:14.5px;line-height:1.5;opacity:.85}.sources ul{margin:.3em 0 0;padding-left:1.2em}.sources a{color:inherit;overflow-wrap:anywhere}
+footer{background:#2b2d2f;color:#e9e6dc;font:13px/1.6 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif;padding:20px 24px 28px;margin-top:30px}
+footer div{max-width:712px;margin:0 auto}footer a{color:inherit}
+@media (min-width:820px){figure{margin-left:0;margin-right:0}figcaption{padding-left:0}}`;
+
+function page(p, t) {
+  const village = p.genre === 'village', lien = p.at ? `/?at=${p.at.join(',')}` : '/';
+  const autres = PLAN.filter((q) => q.id !== p.id);
+  const fil = [{ nom: 'Hell-Bourg, la balade du chat', u: SITE + '/' }, ...(village ? [] : [{ nom: 'Visiter Hell-Bourg', u: url(PLAN[0]) }]), { nom: p.nom, u: url(p) }];
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: fil.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.nom, item: f.u })) },
+    { '@context': 'https://schema.org', '@type': village ? 'TouristDestination' : 'TouristAttraction', name: p.id === 'hell-bourg' ? 'Hell-Bourg' : p.id === 'salazie' ? 'Cirque de Salazie' : p.nom, description: t.description, url: url(p), image: `${SITE}/lieux/img/${p.img || p.id}.jpg`,
+      ...(p.id === 'hell-bourg' ? {} : { containedInPlace: { '@type': 'Place', name: p.id === 'salazie' ? 'La Réunion' : 'Hell-Bourg, Salazie, La Réunion' } }) },
+  ];
+  return `<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${ech(t.titre_seo)}</title>
+<meta name="description" content="${ech(t.description)}">
+<link rel="canonical" href="${url(p)}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hell-Bourg, la balade du chat">
+<meta property="og:title" content="${ech(t.titre_seo)}">
+<meta property="og:description" content="${ech(t.description)}">
+<meta property="og:url" content="${url(p)}">
+<meta property="og:image" content="${SITE}/lieux/img/${p.img || p.id}.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="/icone-64.png">
+<link rel="apple-touch-icon" href="/icone-180.png">
+<meta name="theme-color" content="#b3352b">
+<style>${CSS}</style>
+${ld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
+</head>
+<body>
+<div class="toit"></div><div class="frise"></div>
+<nav class="nav" aria-label="Fil d’Ariane"><a href="/">Hell-Bourg, la balade du chat</a>${village ? '' : `<span>›</span><a href="/${PLAN[0].chemin}">Visiter Hell-Bourg</a>`}</nav>
+<main>
+<h1>${typo(p.id === 'hell-bourg' ? 'Visiter Hell-Bourg' : p.id === 'salazie' ? 'Le cirque de Salazie' : p.nom)}</h1>
+<p class="chapo">${typo(t.chapo)}</p>
+<figure><img src="/lieux/img/${p.img || p.id}.jpg" width="1200" height="675" alt="${ech(p.alt || `${p.nom}, à Hell-Bourg, dans la reconstitution 3D du village.`)}"><figcaption>Vue tirée de la reconstitution 3D du village. Ce n’est pas une photographie.</figcaption></figure>
+${t.sections.map((s) => `<h2>${typo(s.titre)}</h2>\n${s.paragraphes.map((x) => `<p>${typo(x)}</p>`).join('\n')}`).join('\n')}
+${['marthe', 'alice', 'cimes', 'heva', 'office'].includes(p.id) ? '<p><em>Ouverture, carte et services changent : vérifiez-les auprès de l’établissement ou de l’office de tourisme avant de vous déplacer.</em></p>' : ''}
+${t.reperes?.length ? `<dl class="reperes">${t.reperes.map((r) => `<div><dt>${typo(r.label)}</dt><dd>${typo(r.valeur)}</dd></div>`).join('')}</dl>` : ''}
+<section class="jeu">
+<h2>${village ? 'Parcourir le village en 3D' : 'Y aller dans la balade en 3D'}</h2>
+<p>${village ? 'Le village a été reconstitué à partir du relief et du plan réels. On s’y promène à hauteur de chat, dans le navigateur, sans rien installer.' : `${typo(p.nom)} fait partie des treize lieux à retrouver dans la reconstitution du village. Le lien vous dépose juste à côté.`}</p>
+<a class="btn" href="${lien}">${village ? 'Entrer dans le village' : 'M’y déposer'}</a><a class="btn clair" href="/?visite">Suivre la visite guidée</a>
+</section>
+<h2>${village ? 'Les lieux du village' : 'Autres lieux de Hell-Bourg'}</h2>
+<ul class="autres">${autres.map((q) => `<li><a href="/${q.chemin}">${typo(q.nom)}</a></li>`).join('')}</ul>
+${t.sources?.length ? `<section class="sources"><h2>Sources</h2><p>Texte rédigé pour ce site à partir des pages suivantes, consultées en ${ech(maj)}.</p><ul>${t.sources.map((s) => `<li><a href="${ech(s.url)}" rel="nofollow noopener">${typo(s.titre)}</a></li>`).join('')}</ul></section>` : ''}
+</main>
+<footer><div>Hell-Bourg, la balade du chat. Projet indépendant, sans lien avec la commune ni les établissements cités. Les images viennent de la reconstitution 3D : façades, jardins et mobilier y sont en partie générés et ne représentent pas fidèlement les lieux réels. <a href="/credits">Crédits et sources des données</a>.</div></footer>
+</body>
+</html>
+`;
+}
+
+let n = 0;
+for (const p of PLAN) {
+  const t = TEXTES.find((x) => x.id === p.id); if (!t) { console.warn('pas de texte pour', p.id); continue; }
+  const f = join(PUB, p.chemin + '.html'); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, page(p, t)); n++;
+}
+const jour = new Date().toISOString().slice(0, 10);
+writeFileSync(join(PUB, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[{ chemin: '' }, ...PLAN, { chemin: 'credits' }].map((p) => `  <url><loc>${SITE}/${p.chemin}</loc><lastmod>${jour}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+writeFileSync(join(PUB, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// liste des pages pour l'accueil (index.html l'inclut tel quel)
+writeFileSync(join(WEB, 'contenu/liens.html'), PLAN.map((p) => `<a href="/${p.chemin}">${typo(p.nom)}</a>`).join('\n'));
+console.log(n + ' pages, sitemap.xml, robots.txt');

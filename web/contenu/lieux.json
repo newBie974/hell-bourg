@@ -1,0 +1,1373 @@
+{
+ "maj": "décembre 2026",
+ "pages": [
+  {
+   "id": "hell-bourg",
+   "titre_seo": "Visiter Hell-Bourg : histoire, cases créoles, accès",
+   "description": "Hell-Bourg, village créole du cirque de Salazie à La Réunion : ancienne station thermale, cases du XIXe siècle, sentiers et accès par la route.",
+   "chapo": "Hell-Bourg est un village de la commune de Salazie, posé sur un plateau à environ 930 mètres d'altitude dans les hauts de La Réunion. Ancienne station thermale du XIXe siècle, il a gardé ses cases créoles et fait partie des Plus Beaux Villages de France.",
+   "sections": [
+    {
+     "titre": "D'où vient le nom de Hell-Bourg",
+     "paragraphes": [
+      "Le nom n'a aucun rapport avec l'anglais. Il rend hommage à Anne Chrétien Louis de Hell, officier de marine, gouverneur de l'île Bourbon de 1838 à 1841. Le lieu-dit des sources était connu sous le nom de Bémaho, que l'on trouve aussi écrit Bé-Mahot.",
+      "Avant la colonisation officielle du cirque, engagée dans les années 1830, ces hauteurs difficiles d'accès ont servi de refuge à des esclaves en fuite, les marrons. Plusieurs noms de lieux du cirque gardent la trace de cette période."
+     ]
+    },
+    {
+     "titre": "Une station thermale au XIXe siècle",
+     "paragraphes": [
+      "Au début des années 1830, deux chasseurs, Adrien Pignolet de Fresnes et Adam de Villiers, repèrent des sources chaudes en contrebas du plateau, du côté de l'Îlet à Vidot. Un village se forme peu à peu autour de cette ressource. En juillet 1852, une société des eaux thermales de Salazie est constituée et fait construire l'établissement de bains. Un hôpital militaire s'y ajoute par la suite.",
+      "Hell-Bourg devient alors un lieu de villégiature. Les familles aisées de la côte y montent pour les eaux et pour la fraîcheur. C'est de cette époque que datent les maisons de bois qui bordent encore les rues.",
+      "Le déclin commence au XXe siècle. Après la Première Guerre mondiale, la station de Cilaos attire davantage. Les installations se dégradent, puis un éboulement consécutif au cyclone de 1948 met fin à l'activité thermale. Les anciens thermes sont aujourd'hui en ruine."
+     ]
+    },
+    {
+     "titre": "Ce qu'on voit dans le village",
+     "paragraphes": [
+      "À son apogée, vers 1875, la station comptait environ 150 cases créoles, dont une bonne partie est conservée. On les reconnaît à leur varangue, la galerie ouverte en façade, à leurs lambrequins découpés sous les toits et à leurs jardins. Un circuit des cases créoles permet d'en faire le tour à pied en deux heures environ.",
+      "La Villa Folio, bâtie au XIXe siècle, est inscrite au titre des monuments historiques depuis 1989, avec son jardin. Elle se visite. Devant la mairie annexe se dresse L'Âme de la France, un bronze de 1930 du sculpteur Charles Sarrabezolles. La statue sert de monument aux morts et elle est classée monument historique depuis 2004.",
+      "Le cimetière, ouvert en 1864, fait face au Piton d'Anchaing. Les restes du poète réunionnais Auguste Lacaussade y ont été transférés en 2006. On peut aussi voir l'église Saint-Henri. Hell-Bourg porte le label des Plus Beaux Villages de France depuis 1998."
+     ]
+    },
+    {
+     "titre": "Comment venir depuis la côte",
+     "paragraphes": [
+      "On accède à Hell-Bourg par la route départementale 48, dite route de Salazie. Elle part de Saint-André, sur la côte est, remonte la vallée de la Rivière du Mât, traverse le bourg de Salazie puis passe par Mare à Poule d'Eau avant d'atteindre le village. Elle se termine un peu plus loin, à l'Îlet à Vidot. C'est une route de montagne : mieux vaut prévoir du temps pour les virages et les arrêts.",
+      "Le climat est frais et très pluvieux. Un vêtement de pluie est utile en toute saison. Le village sert aussi de point de départ à des sentiers, notamment vers la forêt de Bélouve et le Piton d'Anchaing."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Commune",
+     "valeur": "Salazie, La Réunion (97433)"
+    },
+    {
+     "label": "Altitude",
+     "valeur": "Environ 930 m"
+    },
+    {
+     "label": "Origine du nom",
+     "valeur": "Gouverneur de Hell, en poste de 1838 à 1841"
+    },
+    {
+     "label": "Thermalisme",
+     "valeur": "Société des eaux thermales fondée en 1852, activité arrêtée après le cyclone de 1948"
+    },
+    {
+     "label": "Label",
+     "valeur": "Plus Beaux Villages de France depuis 1998"
+    },
+    {
+     "label": "Accès",
+     "valeur": "RD 48 depuis Saint-André"
+    }
+   ],
+   "incertitudes": [
+    "Date de découverte des sources : 1831, 1832 ou entre 1831 et 1833 selon les sources. Le texte dit seulement « au début des années 1830 ».",
+    "Date exacte de la société thermale : 13 ou 14 juillet 1852 selon les articles. Le texte dit « juillet 1852 ».",
+    "Hôpital militaire : 1856 selon l'article Wikipédia des thermes, 1860 selon d'autres pages. Date retirée.",
+    "Histoire de la statue L'Âme de la France : la notice Mérimée (dynamitage en 1941, réinstallation en 1948 devant la mairie annexe) contredit le récit Wikipédia (renversée par le cyclone de 1948, retrouvée en 1968). Aucun des deux récits n'est repris.",
+    "Villa Folio : 1860 selon Wikipédia, « vers 1860 » selon l'inventaire des jardins, « XIXe siècle » selon la notice Mérimée. Le texte dit « XIXe siècle ».",
+    "Vocable Saint-Henri de l'église : attesté par Geneawiki (première église de 1860) et une fiche de voyage, pas par une page du diocèse.",
+    "Altitude : 930 m selon Wikipédia, des fiches de randonnée donnent 955 à 970 m selon le point de mesure.",
+    "Pluviométrie chiffrée de la station de Bellevue (3 167 mm par an, record de janvier 2002) : chiffres trouvés seulement sur Wikipédia, non recoupés, donc retirés.",
+    "Année du nom Hell-Bourg (1841 selon Wikipédia) non recoupée, donc non écrite.",
+    "Distance et temps de route depuis Saint-André non confirmés, donc non indiqués."
+   ],
+   "sources": [
+    {
+     "titre": "Hell-Bourg (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Hell-Bourg, Les Plus Beaux Villages de France",
+     "url": "https://www.les-plus-beaux-villages-de-france.org/fr/nos-villages/hell-bourg/"
+    },
+    {
+     "titre": "Thermes d'Hell-Bourg (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Thermes_d'Hell-Bourg"
+    },
+    {
+     "titre": "Anne Chrétien Louis de Hell (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Anne_Chrétien_Louis_de_Hell"
+    },
+    {
+     "titre": "Route départementale 48 (La Réunion) (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Route_départementale_48_(La_Réunion)"
+    },
+    {
+     "titre": "Salazie (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Salazie"
+    },
+    {
+     "titre": "Villa Folio, notice Mérimée PA00105838 (POP, ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00105838"
+    },
+    {
+     "titre": "Monument aux morts L'Âme de la France, notice PA97400037 (Monumentum)",
+     "url": "https://monumentum.fr/monument-historique/pa97400037/salazie-monument-aux-morts-intitule-lame-de-la-france-situe-a-hell-bourg"
+    },
+    {
+     "titre": "La Maison Folio (Outremers 360)",
+     "url": "https://outremers360.com/bassin-indien-appli/serie-a-la-decouverte-des-monuments-de-la-reunion-la-maison-folio"
+    },
+    {
+     "titre": "Auguste Lacaussade (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Lacaussade"
+    },
+    {
+     "titre": "Hell-Bourg (Geneawiki)",
+     "url": "https://fr.geneawiki.com/wiki/97446_-_Hell-Bourg"
+    },
+    {
+     "titre": "Hell-Bourg (Lonely Planet)",
+     "url": "https://www.lonelyplanet.fr/destinations/france/reunion/hell-bourg"
+    },
+    {
+     "titre": "Hell-Bourg et les trois cascades (Visorando)",
+     "url": "https://www.visorando.com/en/walk-hell-bourg-et-les-trois-cascades/"
+    }
+   ]
+  },
+  {
+   "id": "salazie",
+   "titre_seo": "Cirque de Salazie : reliefs, cascades, Hell-Bourg",
+   "description": "Découvrir le cirque de Salazie à La Réunion : Piton d'Anchaing, Voile de la Mariée, villages, climat et randonnées au départ de Hell-Bourg.",
+   "chapo": "Salazie est l'un des trois cirques du massif du Piton des Neiges, au nord-est de La Réunion. C'est le plus arrosé et le seul que l'on atteint par une route venant de la côte est, jusqu'au village de Hell-Bourg.",
+   "sections": [
+    {
+     "titre": "Un cirque ouvert vers l'est",
+     "paragraphes": [
+      "Avec Cilaos et Mafate, Salazie forme l'ensemble des trois cirques creusés autour du Piton des Neiges, point culminant de l'île à environ 3 070 mètres. Le cirque s'ouvre vers le nord-est par la vallée de la Rivière du Mât, qui rejoint l'océan près de Saint-André.",
+      "Sa partie centrale correspond à la commune de Salazie, qui couvre un peu plus de 100 km² et compte environ 7 100 habitants. Les altitudes y vont de 230 mètres à plus de 3 000 mètres. La partie basse du cirque déborde sur les communes de Bras-Panon et de Saint-André."
+     ]
+    },
+    {
+     "titre": "Remparts, piton et cascades",
+     "paragraphes": [
+      "Le fond du cirque est entouré de hautes parois que l'on appelle ici des remparts. Au centre se dresse le Piton d'Anchaing, à 1 356 mètres. Il porte le nom d'un esclave marron qui, selon la tradition, y aurait trouvé refuge.",
+      "L'eau est partout. Le climat est très humide, les pentes sont donc très vertes et les cascades nombreuses. La plus connue, le Voile de la Mariée, se voit depuis la route entre le bourg de Salazie et Hell-Bourg, peu avant l'embranchement vers Grand Îlet.",
+      "Cette humidité convient au chouchou, nom local de la chayote, introduit à La Réunion au XIXe siècle. Il est devenu la culture emblématique de Salazie."
+     ]
+    },
+    {
+     "titre": "Les villages du cirque",
+     "paragraphes": [
+      "La commune réunit trois localités principales : le bourg de Salazie, Hell-Bourg et Grand Îlet. S'y ajoutent des hameaux comme Mare à Poule d'Eau, Mare à Vieille Place ou L'Escalier. À Grand Îlet, l'église Saint-Martin est classée monument historique depuis 1982.",
+      "Le cirque a d'abord servi de refuge aux esclaves en fuite. Sa colonisation officielle débute dans les années 1830, et la découverte de sources chaudes fait ensuite la réputation de Hell-Bourg. Le relief reste instable : en novembre 1875, l'éboulement de Grand Sable a enseveli un hameau entier."
+     ]
+    },
+    {
+     "titre": "Patrimoine mondial et randonnées",
+     "paragraphes": [
+      "Les pitons, cirques et remparts de La Réunion sont inscrits au patrimoine mondial depuis 2010. Le bien couvre un peu plus de 40 % de l'île et correspond pour l'essentiel au cœur du parc national. Le fond habité de Salazie se trouve dans la zone tampon, tandis que le Piton d'Anchaing fait partie du bien lui-même.",
+      "Depuis Hell-Bourg, un sentier raide monte jusqu'au gîte de Bélouve, à près de 1 500 mètres d'altitude, en bordure d'un plateau forestier connu pour ses tamarins des Hauts. De là, un autre sentier mène à un point de vue sur le Trou de Fer, un gouffre où tombe une chute de 725 mètres. Il faut compter une journée de marche, et la brume cache souvent la vue. Un autre sentier monte au Piton d'Anchaing depuis l'Îlet à Vidot. Depuis Grand Îlet, une route mène au col des Bœufs, porte d'entrée du cirque de Mafate."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Massif",
+     "valeur": "Piton des Neiges, nord-est de La Réunion"
+    },
+    {
+     "label": "Rivière",
+     "valeur": "Rivière du Mât"
+    },
+    {
+     "label": "Piton d'Anchaing",
+     "valeur": "1 356 m"
+    },
+    {
+     "label": "Commune de Salazie",
+     "valeur": "103,82 km², environ 7 100 habitants"
+    },
+    {
+     "label": "Patrimoine mondial",
+     "valeur": "Pitons, cirques et remparts, inscrits en 2010"
+    },
+    {
+     "label": "Accès",
+     "valeur": "RD 48 depuis Saint-André"
+    }
+   ],
+   "incertitudes": [
+    "Voile de la Mariée : localisation (route de Hell-Bourg, juste avant l'embranchement de Grand Îlet) d'après Lonely Planet et Visorando. Hauteur et légende du nom non recoupées, donc non écrites.",
+    "Pluviométrie : chiffres divergents sur Wikipédia (1 428 mm pour Salazie, 3 167 mm à Bellevue) et non recoupés ailleurs. Tous les chiffres de pluie ont été retirés. Seul le caractère « le plus arrosé des cirques » est confirmé (Routard).",
+    "Chouchou : introduction en 1840 selon Wikipédia, en 1834 selon un document de l'ARS La Réunion. Le texte dit « au XIXe siècle ».",
+    "Altitude du Piton des Neiges : 3 070 m ou 3 071 m selon les articles. Le texte dit « environ 3 070 mètres ».",
+    "Zonage UNESCO : d'après Wikipédia seulement (Salazie en zone tampon, Piton d'Anchaing inclus dans le bien). La page UNESCO n'a pas pu être lue.",
+    "Altitude de Bélouve : environ 1 300 m pour la forêt selon Wikipédia, 1 494 m pour le gîte selon Visorando. Le texte retient l'altitude du gîte.",
+    "Durée vers le Trou de Fer depuis Hell-Bourg : de 5 h 40 à 7 heures selon les sources. Le texte dit « une journée de marche ».",
+    "Éboulement de Grand Sable : 25 ou 26 novembre 1875, 62 ou 63 morts selon les sources. Le texte ne donne ni le jour ni le bilan.",
+    "Population : 7 136 habitants au 1er janvier 2025 selon l'Insee, chiffre qui change à chaque recensement."
+   ],
+   "sources": [
+    {
+     "titre": "Cirque de Salazie (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Cirque_de_Salazie"
+    },
+    {
+     "titre": "Salazie (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Salazie"
+    },
+    {
+     "titre": "Piton d'Anchaing (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Piton_d'Anchaing"
+    },
+    {
+     "titre": "Pitons, cirques et remparts de l'île de La Réunion (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Pitons,_cirques_et_remparts_de_l'île_de_La_Réunion"
+    },
+    {
+     "titre": "Forêt de Bélouve (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Forêt_de_Bélouve"
+    },
+    {
+     "titre": "Trou de Fer (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Trou_de_Fer"
+    },
+    {
+     "titre": "Hell-Bourg (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Route départementale 48 (La Réunion) (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Route_départementale_48_(La_Réunion)"
+    },
+    {
+     "titre": "Hell-Bourg, Les Plus Beaux Villages de France",
+     "url": "https://www.les-plus-beaux-villages-de-france.org/fr/nos-villages/hell-bourg/"
+    },
+    {
+     "titre": "Le Voile de la Mariée au départ de Salazie (Visorando)",
+     "url": "https://www.visorando.com/randonnee-le-voile-de-la-mariee-au-depart-de-salaz/"
+    },
+    {
+     "titre": "Église Saint-Martin de Grand-Îlet, notice Mérimée PA00105834 (POP, ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00105834"
+    },
+    {
+     "titre": "Le Voile de la Mariée (Lonely Planet)",
+     "url": "https://www.lonelyplanet.fr/poi/reunion-cirquesdecilaossalazireunioncg-le-voile-de-la-mariee"
+    },
+    {
+     "titre": "Grand Îlet et accès au col des Bœufs (Lonely Planet)",
+     "url": "https://www.lonelyplanet.fr/poi/grand-ilet"
+    },
+    {
+     "titre": "Piton d'Anchaing, fiche randonnée (Île de La Réunion Tourisme)",
+     "url": "https://en.reunion.fr/offers/piton-d-anchaing-salazie-en-575430/"
+    },
+    {
+     "titre": "De Hell-Bourg à Bélouve (Visorando)",
+     "url": "https://www.visorando.com/en/walk-de-hell-bourg-a-belouve/"
+    },
+    {
+     "titre": "Fiche risques naturels, DEAL Réunion (éboulement de Grand Sable)",
+     "url": "https://www.reunion.developpement-durable.gouv.fr/IMG/pdf/fiche_risques_naturels_maj_2026v3.pdf"
+    },
+    {
+     "titre": "L'éboulement de Grand Sable, L. Michon (HAL, Université de La Réunion)",
+     "url": "https://hal.univ-reunion.fr/hal-01588892v1/document"
+    },
+    {
+     "titre": "Populations légales de La Réunion (Insee)",
+     "url": "https://www.insee.fr/fr/statistiques/9199059"
+    },
+    {
+     "titre": "Recette et histoire du chouchou (ARS La Réunion)",
+     "url": "https://www.lareunion.ars.sante.fr/system/files/2021-11/recette-chouchou.pdf"
+    },
+    {
+     "titre": "Cirque de Salazie (Routard)",
+     "url": "https://www.routard.com/fr/guide/afrique/reunion/cirques-et-hautes-plaines/cirque-de-salazie"
+    }
+   ]
+  },
+  {
+   "id": "folio",
+   "titre_seo": "Maison Folio à Hell-Bourg : case créole et jardin",
+   "description": "Maison Folio, villa créole du XIXe siècle à Hell-Bourg : maison, cour, jardin et kiosques, inscrits aux monuments historiques depuis 1989.",
+   "chapo": "La Maison Folio, aussi appelée villa Folio, est une maison créole du XIXe siècle située au centre de Hell-Bourg, dans le cirque de Salazie. La villa, ses dépendances et son jardin sont inscrits au titre des monuments historiques depuis 1989.",
+   "sections": [
+    {
+     "titre": "Une maison de villégiature du XIXe siècle",
+     "paragraphes": [
+      "Hell-Bourg s'est développé au XIXe siècle autour de sources thermales découvertes en 1831. Les familles aisées de la côte montaient alors dans le cirque pour profiter de la fraîcheur, à plus de 900 mètres d'altitude. La Maison Folio date de cette période. Wikipédia et des sites touristiques situent sa construction en 1860 ; la base Mérimée du ministère de la Culture indique simplement le XIXe siècle.",
+      "La maison est construite en bois local, avec des pièces disposées de façon symétrique. On y retrouve les éléments habituels de la case créole bourgeoise : une varangue, c'est-à-dire une véranda, un plafond en bois, un plancher et des lambrequins, ces frises découpées qui bordent le toit. L'intérieur est meublé avec du mobilier d'époque."
+     ]
+    },
+    {
+     "titre": "La cour et les dépendances",
+     "paragraphes": [
+      "Derrière la maison, de petits pavillons séparés abritaient autrefois la cuisine, la salle à manger, la salle de bains et des chambres d'amis. Cet ensemble forme la cour créole, où se déroulait une bonne partie de la vie quotidienne.",
+      "Une annexe présente des ustensiles anciens et des échantillons de bois de l'île."
+     ]
+    },
+    {
+     "titre": "Le jardin, la fontaine et le guétali",
+     "paragraphes": [
+      "Le jardin fait partie de la protection au même titre que la maison. Des allées dallées de pierres anciennes le traversent. On y trouve une fontaine, un kiosque et un guétali, petit pavillon de bois ajouré d'où l'on pouvait regarder la rue sans être vu.",
+      "Les plantations mêlent fougères arborescentes, orchidées et plantes utiles du jardin créole : vétiver, patchouli, curcuma, citronnelle, quatre-épices, plantes médicinales et aromatiques."
+     ]
+    },
+    {
+     "titre": "Préparer sa visite",
+     "paragraphes": [
+      "La Maison Folio se trouve au 5, rue Amiral-Lacaze. C'est une propriété privée, qui figure sur le circuit des cases créoles de Hell-Bourg. Les conditions d'accès n'ont pas pu être confirmées : mieux vaut se renseigner auprès de l'office de tourisme avant de monter dans le cirque."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Époque",
+     "valeur": "XIXe siècle (1860 selon Wikipédia et des sites touristiques)"
+    },
+    {
+     "label": "Protection",
+     "valeur": "Inscrite au titre des monuments historiques par arrêté du 6 avril 1989"
+    },
+    {
+     "label": "Éléments protégés",
+     "valeur": "Villa, dépendances, cours, jardins, allées, fontaines et kiosques"
+    },
+    {
+     "label": "Adresse",
+     "valeur": "5, rue Amiral-Lacaze, Hell-Bourg, 97433 Salazie"
+    },
+    {
+     "label": "Statut",
+     "valeur": "Propriété privée"
+    },
+    {
+     "label": "Référence Mérimée",
+     "valeur": "PA00105838"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Base Mérimée (POP), notice PA00105838, Villa Folio",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00105838"
+    },
+    {
+     "titre": "Wikipédia, Maison Folio",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Folio"
+    },
+    {
+     "titre": "Outremers 360, À la découverte des monuments de La Réunion : la Maison Folio",
+     "url": "https://outremers360.com/bassin-indien-appli/serie-a-la-decouverte-des-monuments-de-la-reunion-la-maison-folio"
+    },
+    {
+     "titre": "Wikipédia, Hell-Bourg",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Pixidia, Maison Folio (Hell-Bourg) : une case créole du XIXe siècle et son jardin",
+     "url": "https://pixidia.com/exp-act/maison-folio-hell-bourg-une-case-creole-du-xix%e1%b5%89-siecle-et-son-jardin/"
+    }
+   ],
+   "incertitudes": [
+    "Date de construction : 1860 vient de Wikipédia (article Hell-Bourg) ; Mérimée et Outremers 360 disent seulement XIXe siècle.",
+    "Ouverture effective à la visite fin 2026 non confirmée : deux annuaires touristiques évoquent des visites, sans horaires vérifiés. Le texte n'affirme plus que la maison est ouverte.",
+    "La description intérieure, les pavillons, les allées, la fontaine, le kiosque et le guétali reposent sur une seule source rédactionnelle (Outremers 360) ; Mérimée confirme seulement la protection des dépendances, cours, jardins, allées, fontaines et kiosques.",
+    "La source mairie.biz citée à l'origine n'a pas été consultée lors de cette relecture et a été retirée de la liste."
+   ]
+  },
+  {
+   "id": "morange",
+   "titre_seo": "Maison Morange à Hell-Bourg : le musée des musiques",
+   "description": "La Maison Morange, villa bâtie vers 1940 à Hell-Bourg, a accueilli le musée des musiques de l'océan Indien. Histoire du lieu et situation du musée.",
+   "chapo": "La Maison Morange est une villa construite vers 1940 au-dessus du village de Hell-Bourg, inscrite au titre des monuments historiques depuis 2018. Elle a abrité à partir de 2015 le musée des Musiques et Instruments de l'océan Indien, fermé au public depuis 2023.",
+   "sections": [
+    {
+     "titre": "Une villa des années 1940",
+     "paragraphes": [
+      "Les cases créoles de Hell-Bourg datent pour la plupart de la seconde moitié du XIXe siècle et du début du XXe. La Maison Morange est plus récente. Elle a été construite autour de 1940 comme résidence secondaire par Henri Morange, qui dirigeait la société Adrien Bellier. Après un déclin, le village connaissait depuis les années 1910 un renouveau comme lieu de villégiature.",
+      "La maison domine le village. Son plan en éventail ouvre largement sur le paysage du cirque de Salazie. On y monte depuis le bas par un escalier pris entre de hauts murs de soutènement et des claustras en béton, où sont installées des plantations."
+     ]
+    },
+    {
+     "titre": "Le musée des Musiques et Instruments de l'océan Indien",
+     "paragraphes": [
+      "Le musée a ouvert en 2015 dans la villa, dont les intérieurs ont été modifiés. Il était géré par une association, dans un bâtiment dont la commune de Salazie lui avait proposé l'usage.",
+      "La collection, réunie par deux collectionneurs, comptait environ 1 500 instruments traditionnels. Le parcours, organisé en quatre espaces, allait de l'Afrique à la Chine et de l'Inde à Madagascar. Des dispositifs d'écoute accompagnaient la visite."
+     ]
+    },
+    {
+     "titre": "Un musée fermé depuis 2023",
+     "paragraphes": [
+      "Le musée est fermé depuis 2023 ; la mairie avait annoncé la fermeture pour le 6 juin. La convention entre la commune et l'association gestionnaire n'a pas été renouvelée, et la mairie a mis en avant des travaux importants à réaliser sur le bâtiment. La décision a été contestée à l'époque par le fondateur de l'association.",
+      "D'après la presse locale, une étude préalable à la réhabilitation a démarré en juin 2026, sans que la mairie ait communiqué de calendrier ni de coût des travaux. Certains sites continuent de présenter le musée comme ouvert : il vaut mieux vérifier auprès de la mairie de Salazie ou de l'office de tourisme avant de prévoir une visite.",
+      "La villa se trouve au 4, rue de la Cayenne."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Construction",
+     "valeur": "Vers 1940, par Henri Morange"
+    },
+    {
+     "label": "Protection",
+     "valeur": "Inscrite au titre des monuments historiques par arrêté du 7 juin 2018"
+    },
+    {
+     "label": "Adresse",
+     "valeur": "4, rue de la Cayenne, Hell-Bourg, 97433 Salazie"
+    },
+    {
+     "label": "Musée",
+     "valeur": "Ouvert en 2015, fermé au public depuis 2023"
+    },
+    {
+     "label": "Collection",
+     "valeur": "Environ 1 500 instruments"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Préfecture de La Réunion / DAC océan Indien, communiqué du 4 juillet 2018 : cinq nouveaux édifices inscrits au titre des monuments historiques",
+     "url": "https://www.culture.gouv.fr/Media/Regions/Dac-de-la-Reunion/Files/2018/press-2018-07-04_DACOI_cinq-nouveaux-edifices-inscrits-MH"
+    },
+    {
+     "titre": "Wikipédia, Maison Morange",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Morange"
+    },
+    {
+     "titre": "Imaz Press Réunion, Hell-Bourg : polémique autour de la fermeture du musée des Musiques de l'océan Indien (21 avril 2023)",
+     "url": "https://imazpress.com/actus-reunion/salazie-le-mairie-souhaite-fermer-le-musee-des-musiques-de-l-ocean-indien"
+    },
+    {
+     "titre": "Parallèle Sud, Le musée des musiques et instruments de l'océan Indien entre en travaux pour une réouverture (15 juin 2026)",
+     "url": "https://parallelesud.com/la-reouverture-du-musee-des-musiques-et-instruments-de-locean-indien-envisagee-dans-les-annees-a-venir/"
+    },
+    {
+     "titre": "Wikipédia, Hell-Bourg",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Lonely Planet, Musée des Musiques et Instruments de l'océan Indien",
+     "url": "https://www.lonelyplanet.fr/poi/reunion-cirquesdecilaossalazireunioncg-musee-des-musiques-et-instruments-de-locean-indien"
+    }
+   ],
+   "incertitudes": [
+    "Jour exact de fermeture : Imaz Press annonçait en avril 2023 une fermeture au 6 juin 2023 ; Parallèle Sud (2026) confirme seulement « fermé depuis 2023 ».",
+    "L'étude de réhabilitation lancée en juin 2026 n'est rapportée que par un seul article (Parallèle Sud). Aucune information postérieure n'a été trouvée.",
+    "Date d'ouverture : Wikipédia donne le 5 novembre 2015, Lonely Planet octobre 2015, le communiqué de la préfecture seulement 2015. Le texte dit 2015.",
+    "Les quatre espaces et les aires culturelles (Afrique, Chine, Inde, Madagascar) viennent de la fiche Lonely Planet, lue en extrait de résultat de recherche et non en page complète.",
+    "Le sort de la collection est incertain : un ancien responsable de l'association dit en détenir 70 % à 85 % selon les déclarations. Le texte n'en dit rien.",
+    "La propriété communale du bâtiment n'est énoncée explicitement par aucune source ; Imaz Press indique que la commune en a proposé l'usage à l'association en 2015.",
+    "Les pages de la commune de Salazie et de l'office de tourisme n'ont pas été relues lors de cette vérification ; la page de la commune a été retirée des sources."
+   ]
+  },
+  {
+   "id": "barau",
+   "titre_seo": "Villa Barau à Hell-Bourg : le guétali expliqué",
+   "description": "À Hell-Bourg, le guétali de la villa Barau est inscrit aux monuments historiques. Ce qu'est un guétali et où en voir d'autres.",
+   "chapo": "La villa Barau est une maison créole privée de Hell-Bourg, connue pour son guétali. Ce petit pavillon est inscrit au titre des monuments historiques depuis 1996.",
+   "sections": [
+    {
+     "titre": "Qu'est-ce qu'un guétali ?",
+     "paragraphes": [
+      "Le guétali est une petite construction propre à l'architecture créole de La Réunion. Il ressemble à un kiosque, mais il est privé : il appartient à une maison et se dresse traditionnellement à l'angle d'une cour close de murs, en bordure de la propriété, au-dessus de la rue.",
+      "Il est couvert d'un toit, souvent bordé de lambrequins, et fermé par des panneaux de bois ajourés. Ces claires-voies permettaient de suivre ce qui se passait dans la rue tout en restant caché des passants.",
+      "Le mot vient du créole réunionnais et se rattache au verbe guetter : « guèt' a li », regarde-le. L'usage est rapproché de la mode des gloriettes dans l'architecture de villégiature du XIXe siècle."
+     ]
+    },
+    {
+     "titre": "Le guétali de la villa Barau",
+     "paragraphes": [
+      "Hell-Bourg conserve deux guétalis protégés pour eux-mêmes, tous deux inscrits le même jour : celui de la villa Barau et celui de la villa Lucilly. Dans les deux cas, c'est le guétali seul qui est inscrit, et non la maison.",
+      "La notice du ministère de la Culture décrit la villa Barau comme une construction typiquement créole, sans préciser sa date. Wikipédia la situe rue du Général-de-Gaulle."
+     ]
+    },
+    {
+     "titre": "D'autres guétalis à comparer",
+     "paragraphes": [
+      "La villa Barau est une propriété privée.",
+      "À Hell-Bourg, on peut comparer son guétali avec celui de la villa Lucilly, puis avec celui du jardin de la Maison Folio, rue Amiral-Lacaze. À Saint-Denis, plusieurs grandes maisons créoles possèdent aussi le leur."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Élément protégé",
+     "valeur": "Le guétali seul (parcelle cadastrale BC 58)"
+    },
+    {
+     "label": "Protection",
+     "valeur": "Inscrit au titre des monuments historiques par arrêté du 29 mars 1996"
+    },
+    {
+     "label": "Rue",
+     "valeur": "Rue du Général-de-Gaulle, Hell-Bourg, Salazie (selon Wikipédia)"
+    },
+    {
+     "label": "Statut",
+     "valeur": "Propriété privée"
+    },
+    {
+     "label": "Référence Mérimée",
+     "valeur": "PA97400013"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Base Mérimée (POP), notice PA97400013, Villa Barau, située à Hell-Bourg",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA97400013"
+    },
+    {
+     "titre": "Base Mérimée (POP), notice PA97400012, Villa Lucilly, située à Hell-Bourg",
+     "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA97400012"
+    },
+    {
+     "titre": "Wikipédia, Villa Barau",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Barau"
+    },
+    {
+     "titre": "Wikipédia, Guétali",
+     "url": "https://fr.wikipedia.org/wiki/Guétali"
+    },
+    {
+     "titre": "Wikipédia, Hell-Bourg",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Outremers 360, À la découverte des monuments de La Réunion : la Maison Folio",
+     "url": "https://outremers360.com/bassin-indien-appli/serie-a-la-decouverte-des-monuments-de-la-reunion-la-maison-folio"
+    }
+   ],
+   "incertitudes": [
+    "Date de construction de la villa et du guétali : aucune source ne la donne.",
+    "Adresse : la rue du Général-de-Gaulle vient de Wikipédia seulement ; la notice Mérimée ne donne que la parcelle cadastrale BC 58.",
+    "La définition du guétali repose essentiellement sur l'article Wikipédia, qui cite une ancienne page de l'ONF Réunion.",
+    "La position exacte du guétali de la villa Barau sur sa parcelle et sa visibilité depuis la rue n'ont été confirmées par aucune source consultée ; ces précisions ont été retirées.",
+    "La notice Mérimée de la villa Lucilly (PA97400012) a été lue en extrait de résultat de recherche : inscription du guétali seul, arrêté du 29 mars 1996, parcelle BC 192."
+   ]
+  },
+  {
+   "id": "thermes",
+   "titre_seo": "Anciens thermes de Hell-Bourg : histoire et vestiges",
+   "description": "Des sources découvertes en 1831 à l'éboulement de 1948 : l'histoire des anciens thermes de Hell-Bourg, à Salazie, et ce qu'il en reste aujourd'hui.",
+   "chapo": "Hell-Bourg doit son existence à des sources thermales repérées au début des années 1830, en contrebas du plateau où se trouve aujourd'hui le village. L'établissement de bains a fonctionné environ un siècle avant d'être abandonné, et ses ruines se visitent à pied.",
+   "sections": [
+    {
+     "titre": "Des sources à l'origine du village",
+     "paragraphes": [
+      "Les sources sont découvertes au début des années 1830 par des chasseurs de cabris, parmi lesquels Adrien Pignolet de Fresnes et Adam de Villiers. La date de 1831 est la plus souvent retenue. Elles se trouvent au bord du Bras-Sec, près du lieu-dit Bé-Mahot, entre le plateau de Hell-Bourg et l'Îlet à Vidot.",
+      "Leur intérêt médical est vite reconnu. Dès 1834, l'administration de la colonie nomme un conservateur des eaux thermales de Salazie, et en 1835 une commission cherche le meilleur emplacement pour bâtir un village et des bains à proximité. Le village qui se forme alors prend le nom d'Anne Chrétien Louis de Hell, gouverneur de l'île de 1838 à 1841."
+     ]
+    },
+    {
+     "titre": "La station thermale au XIXe siècle",
+     "paragraphes": [
+      "En juillet 1852, une société anonyme des eaux thermales de Salazie est créée pour exploiter les sources. Un hôpital militaire thermal s'ajoute à l'ensemble quelques années plus tard.",
+      "Les familles aisées du littoral montent à Hell-Bourg pour les eaux, mais aussi pour la fraîcheur du cirque, une pratique que l'on appelle le changement d'air. Des hôtels et un casino accueillent les curistes. La vie de la station reste animée pendant la seconde moitié du XIXe siècle et jusqu'au début du XXe."
+     ]
+    },
+    {
+     "titre": "Le déclin et l'éboulement de 1948",
+     "paragraphes": [
+      "Au XXe siècle, la fréquentation baisse. Cilaos attire davantage les curistes, et la source de Hell-Bourg se refroidit. Un courrier du surveillant de l'établissement, daté de décembre 1939, décrit des douches défectueuses et un bassin circulaire qui fuit.",
+      "Le cyclone de 1948 provoque un éboulement sur le site. Les tentatives menées ensuite pour dégager les sources, y compris à l'explosif, échouent. L'activité thermale ne reprendra pas."
+     ]
+    },
+    {
+     "titre": "Voir les vestiges aujourd'hui",
+     "paragraphes": [
+      "Les ruines se trouvent en contrebas du village, au bord du Bras-Sec, et on les rejoint par un sentier depuis Hell-Bourg. Il reste des murs et des bassins maçonnés, en partie repris par la végétation. Autour de 1990, l'association CHAM y a mené des chantiers de fouilles et de restauration avec des jeunes bénévoles.",
+      "Le terrain est humide et le sentier peut glisser après la pluie : de bonnes chaussures sont utiles. Aucune source ne coule plus sur place, on vient ici pour les traces d'une station disparue."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Découverte des sources",
+     "valeur": "Début des années 1830 (1831 selon la plupart des sources)"
+    },
+    {
+     "label": "Emplacement",
+     "valeur": "Au bord du Bras-Sec, près de Bé-Mahot, entre le plateau de Hell-Bourg et l'Îlet à Vidot"
+    },
+    {
+     "label": "Société des eaux thermales",
+     "valeur": "Créée en juillet 1852"
+    },
+    {
+     "label": "Fin de l'activité",
+     "valeur": "Éboulement consécutif au cyclone de 1948"
+    },
+    {
+     "label": "Commune",
+     "valeur": "Salazie, La Réunion"
+    }
+   ],
+   "incertitudes": [
+    "Date exacte de la découverte : 1831 (Wikipédia Hell-Bourg, Imaz Press, Lonely Planet), « entre 1831 et 1833 » (Wikipédia Thermes d'Hell-Bourg), 1830 (Wikipédia en anglais).",
+    "Nombre de découvreurs : deux noms dans Wikipédia, « trois hommes » selon Imaz Press. Le texte ne donne plus de nombre.",
+    "Conservateur de 1834, commission de 1835 et courrier de décembre 1939 : une seule source (article Wikipédia Thermes d'Hell-Bourg, qui s'appuie sur les archives). Conservés, mais à recouper si possible avec la page du ministère de la Culture.",
+    "Date de la société anonyme : 13 ou 14 juillet 1852 selon l'article Wikipédia. Le texte dit « juillet 1852 ».",
+    "Hôpital militaire thermal : 1856 (Wikipédia en français) ou 1857 (Wikipédia en anglais). Non daté dans le texte.",
+    "Apogée : « vers 1875 » selon Wikipédia Hell-Bourg, début du XXe siècle selon Wikipédia Thermes d'Hell-Bourg. Date retirée.",
+    "Imaz Press mentionne un premier éboulement en 1943 qui aurait enseveli une première source : une seule source, non repris.",
+    "État et sécurité de l'accès aujourd'hui : un plan de sauvegarde de 2019 prévoyait la sécurisation du site et de son accès. L'ouverture actuelle du sentier n'a pas pu être vérifiée, à contrôler sur place.",
+    "La page du ministère de la Culture (archeologie.culture.gouv.fr) exige JavaScript et n'a pas pu être lue : à consulter à la main.",
+    "Aucune protection au titre des monuments historiques n'a été trouvée pour les thermes ; rien n'est affirmé à ce sujet."
+   ],
+   "sources": [
+    {
+     "titre": "Hell-Bourg, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Thermes d'Hell-Bourg, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Thermes_d%27Hell-Bourg"
+    },
+    {
+     "titre": "Hell-Bourg : un plan pour sauvegarder les anciens thermes, Imaz Press Réunion (2019)",
+     "url": "https://imazpress.com/actus-reunion/hell-bourg-un-plan-pour-sauvegarder-les-anciens-thermes"
+    },
+    {
+     "titre": "Sauvegarde et renouveau de Hell-Bourg dans les années 1980/90, DPR974",
+     "url": "https://dpr974.wordpress.com/2013/07/20/sauvegarde-et-renouveau-de-hell-bourg-dans-les-annees-198090/"
+    },
+    {
+     "titre": "Anne Chrétien Louis de Hell, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Anne_Chr%C3%A9tien_Louis_de_Hell"
+    },
+    {
+     "titre": "Hell-Bourg, Wikipédia en anglais",
+     "url": "https://en.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Hell-Bourg, Les Plus Beaux Villages de France",
+     "url": "https://www.les-plus-beaux-villages-de-france.org/fr/nos-villages/hell-bourg/"
+    }
+   ]
+  },
+  {
+   "id": "eglise",
+   "titre_seo": "Église Saint-Henri de Hell-Bourg : histoire et visite",
+   "description": "Paroisse fondée en 1858, églises détruites par les cyclones de 1862 et 1948, édifice actuel en béton : repères sur l'église de Hell-Bourg.",
+   "chapo": "L'église de Hell-Bourg est placée sous le vocable de saint Henri depuis la création de la paroisse, en 1858. Le bâtiment en béton que l'on voit aujourd'hui date de la seconde moitié du XXe siècle : les cyclones ont eu raison des églises précédentes.",
+   "sections": [
+    {
+     "titre": "Une paroisse née avec la station thermale",
+     "paragraphes": [
+      "Au milieu du XIXe siècle, Hell-Bourg grandit autour de ses sources thermales et accueille de plus en plus de curistes et de résidents. Le 5 janvier 1858, l'évêque de Saint-Denis, Mgr Maupoint, visite le village avec le gouverneur Henri Hubert Delisle et décide d'y installer un curé à demeure.",
+      "La paroisse est érigée officiellement le 4 mai 1858. Elle reçoit le patronage de saint Henri, un choix qui rend hommage au prénom du gouverneur. Ce vocable est resté : on parle toujours de la paroisse Saint-Henri de Hell-Bourg."
+     ]
+    },
+    {
+     "titre": "Trois églises, deux cyclones",
+     "paragraphes": [
+      "La première église et la cure sont bâties grâce aux dons et au travail des paroissiens. L'église ouvre le 15 juillet 1860. Elle ne tient pas longtemps : le cyclone de 1862 la détruit, ainsi que la cure.",
+      "Les habitants reconstruisent. Selon l'historique de la paroisse, la nouvelle église mesure 35 mètres sur 20, possède un campanile avec des cloches, et sa couverture en zinc remplace le chaume de vétiver du premier édifice.",
+      "En 1948, le cyclone qui met aussi fin à l'activité des thermes renverse l'église et emporte son clocher. L'ancienne église en bois est ensuite remplacée par l'édifice actuel, en béton."
+     ]
+    },
+    {
+     "titre": "L'édifice actuel",
+     "paragraphes": [
+      "L'église d'aujourd'hui est une construction en béton du XXe siècle, bien différente des cases créoles en bois qui l'entourent. Elle n'a donc pas l'ancienneté des villas du village, mais son histoire résume celle de Hell-Bourg : l'essor de la station, puis les dégâts répétés des cyclones dans le cirque de Salazie.",
+      "La paroisse met en avant ses vitraux, qui sont le principal élément à regarder à l'intérieur. L'adresse de la paroisse est le 24 rue Amiral Lacaze. C'est un lieu de culte en activité : la visite se fait en dehors des offices, dans le calme."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Vocable",
+     "valeur": "Saint Henri"
+    },
+    {
+     "label": "Création de la paroisse",
+     "valeur": "4 mai 1858"
+    },
+    {
+     "label": "Première église",
+     "valeur": "Ouverte le 15 juillet 1860, détruite par le cyclone de 1862"
+    },
+    {
+     "label": "Deuxième église",
+     "valeur": "Reconstruite après 1862, renversée par le cyclone de 1948"
+    },
+    {
+     "label": "Église actuelle",
+     "valeur": "En béton, seconde moitié du XXe siècle"
+    },
+    {
+     "label": "Adresse de la paroisse",
+     "valeur": "24 rue Amiral Lacaze, Hell-Bourg, 97433 Salazie"
+    }
+   ],
+   "incertitudes": [
+    "Date de l'église actuelle : « début des années 1960 » selon la paroisse, 1960 selon Geneawiki (extrait), mais reconstruction en béton en 1975 selon Réunion La 1ère (2022). Sources contradictoires, d'où la formule « seconde moitié du XXe siècle ».",
+    "Cyclone responsable de la perte du clocher : 1948 selon la paroisse, les Oblats et Geneawiki ; le reportage de La 1ère cite le cyclone Jenny (1962). Le texte retient 1948, version majoritaire.",
+    "Chronologie du XIXe siècle (5 janvier et 4 mai 1858, 15 juillet 1860, 1862, dimensions) : elle repose sur l'historique publié par la paroisse. Elle est cohérente avec les mandats de Mgr Maupoint et du gouverneur Hubert Delisle, mais aucune source indépendante détaillée n'a été lue. Pas de notice Mérimée trouvée.",
+    "En 2022, les paroissiens ont lancé la reconstruction d'un clocher d'une dizaine de mètres (La 1ère). L'achèvement du chantier n'a pas été vérifié, donc non écrit.",
+    "Architecte, auteur et date des vitraux : non confirmés, non écrits.",
+    "La paroisse dit l'église ouverte toute la journée : non repris, à vérifier avant d'annoncer des horaires.",
+    "Le 24 rue Amiral Lacaze est l'adresse de contact de la paroisse ; il n'est pas certain que ce soit le numéro exact de l'église plutôt que de la cure.",
+    "Aucune protection au titre des monuments historiques n'a été trouvée pour l'église de Hell-Bourg."
+   ],
+   "sources": [
+    {
+     "titre": "Historique, Paroisse Saint Henri de Hell-Bourg",
+     "url": "https://paroissesainthenrihellbourg.re/historique/"
+    },
+    {
+     "titre": "Contact, Paroisse Saint Henri de Hell-Bourg",
+     "url": "https://paroissesainthenrihellbourg.re/contact/"
+    },
+    {
+     "titre": "Salazie : les paroissiens de l'église d'Hell-Bourg vont faire ressusciter leur clocher, Réunion La 1ère (2022)",
+     "url": "https://la1ere.franceinfo.fr/reunion/salazie/salazie-les-paroissiens-de-l-eglise-d-hell-bourg-vont-faire-ressusciter-leur-clocher-1333360.html"
+    },
+    {
+     "titre": "Hell-Bourg, Oblats de Marie Immaculée (vu en extrait de recherche)",
+     "url": "https://oblatsmalagasy.org/fr/nos-maisons/missions-ad-gentes/ile-de-la-reunion/hell-bourg"
+    },
+    {
+     "titre": "97421 - Salazie, Geneawiki (vu en extrait de recherche)",
+     "url": "https://fr.geneawiki.com/wiki/97421_-_Salazie"
+    },
+    {
+     "titre": "Hell-Bourg, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    }
+   ]
+  },
+  {
+   "id": "cimetiere",
+   "titre_seo": "Cimetière paysager de Hell-Bourg : tombes fleuries",
+   "description": "Le cimetière de Hell-Bourg aligne des tombes en pleine terre couvertes de fleurs, face au piton d'Anchaing. Le poète Auguste Lacaussade y repose.",
+   "chapo": "Le cimetière de Hell-Bourg ne ressemble pas à un cimetière minéral : beaucoup de tombes sont de simples carrés de terre plantés de fleurs. Il fait face au piton d'Anchaing et abrite la sépulture du poète réunionnais Auguste Lacaussade.",
+   "sections": [
+    {
+     "titre": "Un cimetière de tombes en pleine terre",
+     "paragraphes": [
+      "Le cimetière se trouve à l'extrémité nord du village, au bout de la rue Amiral Lacaze. Sa particularité tient à la forme des sépultures. Beaucoup sont en pleine terre, et les familles y plantent directement des fleurs. Le résultat est un ensemble d'allées colorées où le végétal domine la pierre.",
+      "C'est ce caractère qui lui vaut le nom de cimetière paysager. Il compte parmi les éléments du village mis en avant par l'association Les Plus Beaux Villages de France, dont Hell-Bourg est membre."
+     ]
+    },
+    {
+     "titre": "La vue sur le piton d'Anchaing",
+     "paragraphes": [
+      "Le cimetière est tourné vers le piton d'Anchaing, le sommet isolé qui se dresse au milieu du cirque de Salazie. Dans les Hauts, le ciel se couvre souvent en cours de journée : la vue est en général plus dégagée le matin."
+     ]
+    },
+    {
+     "titre": "La tombe d'Auguste Lacaussade",
+     "paragraphes": [
+      "Auguste Lacaussade, né à Saint-Denis le 8 février 1815 et mort à Paris le 31 juillet 1897, est un poète réunionnais du XIXe siècle, engagé pour l'abolition de l'esclavage. Son premier recueil, paru en 1839, s'intitule Les Salaziennes.",
+      "Il avait d'abord été enterré au cimetière du Montparnasse. En février 2006, ses restes ont été transférés à La Réunion et inhumés à Hell-Bourg, dans le cirque qui a donné son titre à ce recueil.",
+      "L'office de tourisme de l'Est signale une autre tombe, plus sombre : celle de Volcenay Zitte, un bandit qui a marqué l'île en 1919, enterré ici sous une grosse pierre surmontée d'une croix."
+     ]
+    },
+    {
+     "titre": "Conseils pour la visite",
+     "paragraphes": [
+      "Le cimetière reste un lieu de recueillement utilisé par les habitants. On s'y promène à pied, discrètement, sans marcher sur les tombes, dont les limites ne sont pas toujours marquées, et sans cueillir les fleurs."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Type",
+     "valeur": "Tombes en pleine terre, fleuries"
+    },
+    {
+     "label": "Emplacement",
+     "valeur": "Au bout de la rue Amiral Lacaze, au nord du village"
+    },
+    {
+     "label": "Vue",
+     "valeur": "Face au piton d'Anchaing"
+    },
+    {
+     "label": "Personnalité inhumée",
+     "valeur": "Auguste Lacaussade (1815-1897), restes transférés en février 2006"
+    },
+    {
+     "label": "Commune",
+     "valeur": "Salazie, La Réunion"
+    }
+   ],
+   "incertitudes": [
+    "Date d'ouverture 1864 : donnée seulement par Wikipédia et des blogs qui la reprennent, sans source indépendante. Retirée du texte.",
+    "William Falconer : Wikipédia et l'office de tourisme de l'Est affirment qu'un poète écossais de ce nom repose à côté de Lacaussade et qu'il était son ami. Le poète écossais William Falconer connu est mort en mer en 1769, avant la naissance de Lacaussade ; Find a Grave relève cette incohérence. Fait non écrit. À vérifier sur place avant toute mention.",
+    "Jour exact du transfert de Lacaussade : 8 février 2006 selon Wikipédia (Hell-Bourg) et Find a Grave, « février 2006 » selon l'office de tourisme, « 2006 » selon la Fondation pour la mémoire de l'esclavage. Le texte dit février 2006.",
+    "Lien entre Les Salaziennes et la légende d'Anchaing : non confirmé. Le poème de Lacaussade sur le piton d'Anchaing semble appartenir à un autre recueil (Poèmes et Paysages). Mention retirée.",
+    "Tombe de Volcenay Zitte : confirmée par l'office de tourisme de l'Est et par le site Vivre La Réunion. À retirer si l'on préfère éviter ce sujet.",
+    "Année d'adhésion aux Plus Beaux Villages de France : 1998 selon Wikipédia et un témoignage de l'association locale, non indiquée sur le site de l'association nationale. Non écrite.",
+    "Un blog (marcetsylvie.canalblog.com) attribue à ce cimetière 7 hectares et une création dans les années 1980 : c'est une confusion avec le cimetière paysager du Port. Écarté."
+   ],
+   "sources": [
+    {
+     "titre": "Hell-Bourg, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Auguste Lacaussade, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Lacaussade"
+    },
+    {
+     "titre": "Lacaussade Auguste, Fondation pour la mémoire de l'esclavage",
+     "url": "https://memoire-esclavage.org/biographies/lacaussade-auguste"
+    },
+    {
+     "titre": "Ces personnalités qui ont marqué l'histoire de l'Est de La Réunion, Office de tourisme de l'Est",
+     "url": "https://www.reunionest.fr/blog/2023/11/29/ces-personnalites-qui-ont-marque-lhistoire-de-lest-de-la-reunion"
+    },
+    {
+     "titre": "Cimetière paysager d'Hell-Bourg, Vivre La Réunion",
+     "url": "https://vivrelareunion.com/explorer/cimetiere-paysager-dhell-bourg/"
+    },
+    {
+     "titre": "Piton d'Anchain, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Piton_d%27Anchain"
+    },
+    {
+     "titre": "Auguste Lacaussade, Find a Grave (vu en extrait de recherche)",
+     "url": "https://www.findagrave.com/memorial/208971277/auguste-lacaussade"
+    },
+    {
+     "titre": "Hell-Bourg, Les Plus Beaux Villages de France",
+     "url": "https://www.les-plus-beaux-villages-de-france.org/fr/nos-villages/hell-bourg/"
+    }
+   ]
+  },
+  {
+   "id": "ame",
+   "titre_seo": "L'Âme de la France, monument aux morts de Hell-Bourg",
+   "description": "À Hell-Bourg, le monument aux morts est un bronze de Carlo Sarrabezolles fondu en 1930. Histoire mouvementée et classement monument historique en 2004.",
+   "chapo": "Le monument aux morts de Hell-Bourg est une statue de bronze de 3,20 mètres, signée du sculpteur Carlo Sarrabezolles. Dynamitée en 1941 puis remontée, elle est classée monument historique depuis 2004.",
+   "sections": [
+    {
+     "titre": "Une œuvre de Carlo Sarrabezolles",
+     "paragraphes": [
+      "La statue est l'œuvre du sculpteur Carlo Sarrabezolles, né à Toulouse en 1888. Il en réalise le modèle en plâtre en 1921, puis une version en pierre en 1922. Le bronze visible à Hell-Bourg a été fondu en 1930. Il mesure 3,20 mètres de haut.",
+      "La figure représente une guerrière casquée, la poitrine nue, les deux bras levés vers le ciel. Elle tient un bouquet dans la main droite et porte un bouclier au bras gauche. C'est une allégorie, conçue comme un hommage aux soldats morts pendant la Première Guerre mondiale. Le plâtre d'origine est conservé à l'Historial de la Grande Guerre, à Péronne, dans la Somme. La version en pierre, offerte par l'artiste au musée du Luxembourg, se trouve aujourd'hui au musée Sainte-Croix de Poitiers."
+     ]
+    },
+    {
+     "titre": "De Salazie à Hell-Bourg, une histoire mouvementée",
+     "paragraphes": [
+      "Le bronze arrive dans le cirque au début des années 1930. Il est d'abord installé au bourg de Salazie, près de l'église, en 1931. La nudité de la figure choque une partie des paroissiens, qui y voient une Jeanne d'Arc dénudée, et le curé réclame son retrait.",
+      "En 1941, sous le régime de Vichy, le curé fait abattre la statue à la dynamite. Le bronze est ensuite remisé dans un hangar pendant plusieurs années. Selon la notice du ministère de la Culture, un nouveau maire décide en 1948 de le remonter à Hell-Bourg, devant la mairie annexe."
+     ]
+    },
+    {
+     "titre": "Protection et visite",
+     "paragraphes": [
+      "Le monument est classé au titre des monuments historiques par arrêté du 5 mai 2004. La protection couvre la statue et son socle. Il appartient à la commune de Salazie.",
+      "Il se trouve devant la mairie annexe de Hell-Bourg. On le voit librement depuis l'espace public et quelques minutes suffisent pour en faire le tour."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Sculpteur",
+     "valeur": "Carlo Sarrabezolles (né en 1888 à Toulouse)"
+    },
+    {
+     "label": "Dates de l'œuvre",
+     "valeur": "Plâtre en 1921, pierre en 1922, bronze fondu en 1930"
+    },
+    {
+     "label": "Hauteur",
+     "valeur": "3,20 m"
+    },
+    {
+     "label": "Protection",
+     "valeur": "Classé monument historique par arrêté du 5 mai 2004, socle compris (notice Mérimée PA97400037)"
+    },
+    {
+     "label": "Emplacement",
+     "valeur": "Devant la mairie annexe, Hell-Bourg, 97433 Salazie"
+    },
+    {
+     "label": "Propriétaire",
+     "valeur": "Commune de Salazie"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Base Mérimée (POP, ministère de la Culture), notice PA97400037 : Monument aux morts intitulé l'Âme de la France, Hell-Bourg",
+     "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA97400037"
+    },
+    {
+     "titre": "Wikipédia : L'Âme de la France",
+     "url": "https://fr.wikipedia.org/wiki/L'Âme_de_la_France"
+    },
+    {
+     "titre": "Monumentum : Monument aux morts intitulé l'Âme de la France, situé à Hell-Bourg à Salazie",
+     "url": "https://monumentum.fr/monument-historique/pa97400037/salazie-monument-aux-morts-intitule-lame-de-la-france-situe-a-hell-bourg"
+    },
+    {
+     "titre": "Lonely Planet : L'Âme de la France, Hell-Bourg",
+     "url": "https://www.lonelyplanet.fr/poi/reunion-cirquesdecilaossalazireunioncg-lame-de-la-france"
+    },
+    {
+     "titre": "Wikipédia (en) : Musée Sainte-Croix, Poitiers",
+     "url": "https://en.wikipedia.org/wiki/Mus%C3%A9e_Sainte-Croix"
+    }
+   ],
+   "incertitudes": [
+    "Date de remontage à Hell-Bourg : la notice Mérimée donne 1948 ; Wikipédia et Lonely Planet évoquent plutôt une remise en place dans les années 1960 après une chute due à un cyclone. Le texte s'en tient à la notice officielle, en la citant.",
+    "La date de 1941 pour le dynamitage vient de la notice Mérimée ; Wikipédia confirme le dynamitage sous Vichy sans donner l'année.",
+    "Emplacement initial à Salazie : devant la mairie face à l'église selon Wikipédia, devant l'église selon Mérimée. Le texte dit seulement près de l'église.",
+    "Commande par le député Lucien Gasparin (30 000 francs), noms du curé et du maire, bras brisés puis ressoudés : donnés par Wikipédia seulement, non repris."
+   ]
+  },
+  {
+   "id": "fontaine",
+   "titre_seo": "Fontaine de Hell-Bourg : la légende d'Héva et Anchaing",
+   "description": "Sur la place de Hell-Bourg, un bassin porte la statue d'Héva, sculptée par Gilbert Clain. Elle renvoie à la légende des marrons du Piton d'Anchaing.",
+   "chapo": "Au centre de Hell-Bourg, la fontaine de la place est un bassin surmonté d'une statue de pierre représentant Héva. Elle rappelle la légende d'Héva et Anchaing, deux esclaves en fuite réfugiés sur un piton du cirque de Salazie.",
+   "sections": [
+    {
+     "titre": "Un bassin et une statue au centre du village",
+     "paragraphes": [
+      "Sur la place du centre de Hell-Bourg, un bassin entoure un piédestal qui porte une statue de pierre. Elle représente Héva, personnage féminin d'une légende connue dans toute l'île. L'œuvre est du sculpteur réunionnais Gilbert Clain et date de 2000.",
+      "La statue est tournée vers Grand Îlet, un autre village du cirque de Salazie. Une statue d'Anchaing, du même sculpteur, y a été inaugurée le 20 décembre 2016, entre l'église et la mairie. Une troisième sculpture, Héva et l'enfant, se trouve au Pont de l'Escalier, à l'entrée de Salazie. Les trois œuvres forment un ensemble."
+     ]
+    },
+    {
+     "titre": "La légende d'Héva et Anchaing",
+     "paragraphes": [
+      "Le récit se passe au temps de l'esclavage, quand l'île s'appelait Bourbon. Anchaing et Héva sont esclaves. Pour échapper aux violences de leur maître, ils s'enfuient vers l'intérieur de l'île et s'installent au sommet d'un piton du cirque de Salazie, réputé inaccessible. Ils y vivent libres et y élèvent leurs enfants. On appelle marrons les esclaves qui fuyaient ainsi vers les montagnes.",
+      "La fin change selon les versions. Un chasseur d'esclaves nommé Bronchard finit par retrouver la famille. Dans un récit, il la ramène sur la plantation, où la fille du maître, mort entre-temps, l'affranchit. Dans un autre, Anchaing est tué et Héva retourne en esclavage avec ses enfants. Dans un troisième, Anchaing se jette de la falaise pour laisser Héva s'échapper et se change en papangue, le rapace de La Réunion.",
+      "Il s'agit d'une légende, transmise par la tradition orale et par la littérature. Le poète Auguste Lacaussade évoque le piton dans Les Salaziennes en 1839, et Auguste Vinson lui consacre un poème en 1888."
+     ]
+    },
+    {
+     "titre": "Le Piton d'Anchaing",
+     "paragraphes": [
+      "La montagne de la légende existe bien. Le Piton d'Anchaing culmine à 1 356 mètres au centre du cirque de Salazie. Son nom s'écrit de plusieurs façons, par exemple Anchaine ou Enchaing. Un sentier de randonnée permet d'y monter."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Emplacement",
+     "valeur": "Place du centre de Hell-Bourg, Salazie"
+    },
+    {
+     "label": "Statue",
+     "valeur": "Héva, sculpture en pierre sur piédestal au milieu d'un bassin"
+    },
+    {
+     "label": "Sculpteur",
+     "valeur": "Gilbert Clain"
+    },
+    {
+     "label": "Date",
+     "valeur": "2000"
+    },
+    {
+     "label": "Œuvres liées",
+     "valeur": "Anchaing à Grand Îlet (2016) et Héva et l'enfant au Pont de l'Escalier"
+    },
+    {
+     "label": "Piton d'Anchaing",
+     "valeur": "1 356 m, cirque de Salazie"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Portail de l'esclavage à La Réunion : lieu de mémoire Héva",
+     "url": "https://portail-esclavage-reunion.fr/en/lieux-de-memoire/heva"
+    },
+    {
+     "titre": "Portail de l'esclavage à La Réunion : lieu de mémoire Anchaing",
+     "url": "https://www.portail-esclavage-reunion.fr/en/lieux-de-memoire/Anchaing/"
+    },
+    {
+     "titre": "Portail de l'esclavage à La Réunion : lieu de mémoire Héva et l'enfant",
+     "url": "https://portail-esclavage-reunion.fr/en/lieux-de-memoire/heva-and-the-child"
+    },
+    {
+     "titre": "Wikipédia : Anchaing",
+     "url": "https://fr.wikipedia.org/wiki/Anchaing"
+    },
+    {
+     "titre": "Wikipédia : Piton d'Anchaing",
+     "url": "https://fr.wikipedia.org/wiki/Piton_d'Anchaing"
+    },
+    {
+     "titre": "Île de La Réunion Tourisme : sentier du Piton d'Anchaing",
+     "url": "https://en.reunion.fr/organize/hiking-trails/piton-d-anchaing-575430"
+    },
+    {
+     "titre": "Wikipédia (en) : Gilbert Clain",
+     "url": "https://en.wikipedia.org/wiki/Gilbert_Clain"
+    }
+   ],
+   "incertitudes": [
+    "Le mot fontaine : le Portail de l'esclavage décrit une statue sur piédestal au milieu d'un bassin, sans employer le mot fontaine. À vérifier sur place ou sur le modèle 3D.",
+    "Vérifier que la fontaine modélisée dans la visite 3D est bien le bassin de la statue d'Héva. Le Portail situe la statue sur la place de la mairie de Hell-Bourg.",
+    "Date de 2000 pour la statue d'Héva et date du 20 décembre 2016 pour Anchaing : une seule source (Portail de l'esclavage), Wikipédia confirmant seulement l'année 2016.",
+    "Altitude du piton : 1 356 m selon l'article Wikipédia du piton, Komoot et un guide de randonnée ; l'article Wikipédia sur Anchaing donne 1 351 m et un panneau de sentier 1 350 m."
+   ]
+  },
+  {
+   "id": "office",
+   "titre_seo": "Office de tourisme de Hell-Bourg : infos pratiques Salazie",
+   "description": "Le bureau d'information touristique de Salazie se trouve à Hell-Bourg. On y demande cartes, conseils de randonnée et idées de visite dans le cirque.",
+   "chapo": "Le bureau d'information touristique de Salazie est installé à Hell-Bourg, rue du Général de Gaulle. C'est le point d'accueil des visiteurs pour le village et pour l'ensemble du cirque.",
+   "sections": [
+    {
+     "titre": "Un point d'accueil pour le village et le cirque",
+     "paragraphes": [
+      "Le bureau dépend de l'Office de tourisme intercommunal de l'Est, qui couvre plusieurs communes de l'est de La Réunion. Son nom officiel est Bureau d'information touristique de Salazie, mais il se trouve bien à Hell-Bourg et non au bourg de Salazie.",
+      "Il est situé au 47, rue du Général de Gaulle, la rue principale du village. Il sert aussi de relais d'information pour le Parc national de La Réunion."
+     ]
+    },
+    {
+     "titre": "Ce qu'on peut y demander",
+     "paragraphes": [
+      "C'est l'endroit où passer en arrivant si l'on n'a rien préparé. On peut y demander un plan du village, des idées de visite autour des cases créoles et des renseignements sur les sentiers au départ de Hell-Bourg. Le personnel peut aussi orienter vers les hébergements et les activités du cirque de Salazie.",
+      "Mieux vaut vérifier les jours d'ouverture sur le site officiel du tourisme de La Réunion avant de se déplacer."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Nom officiel",
+     "valeur": "OTI de l'Est, Bureau d'information touristique de Salazie"
+    },
+    {
+     "label": "Adresse",
+     "valeur": "47, rue du Général de Gaulle, Hell-Bourg, 97433 Salazie"
+    },
+    {
+     "label": "Rattachement",
+     "valeur": "Office de tourisme intercommunal de l'Est"
+    },
+    {
+     "label": "Autre rôle",
+     "valeur": "Relais d'information du Parc national de La Réunion"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Île de La Réunion Tourisme : OTI de l'Est, Bureau d'information touristique de Salazie",
+     "url": "https://en.reunion.fr/offers/oti-de-l-est-bureau-d-information-touristique-de-salazie-salazie-en-559444/"
+    },
+    {
+     "titre": "CIREST : annexe à la délibération 2025-C183 (dossier de classement de l'office de tourisme)",
+     "url": "https://www.cirest.fr/wp-content/uploads/2025/12/2025-C183-Annexe.pdf"
+    },
+    {
+     "titre": "Chambres-hotes.fr : Office de Tourisme de l'Est Hell Bourg Salazie (adresse)",
+     "url": "https://www.chambres-hotes.fr/tourisme_proximite_office-de-tourisme-de-l-est-hell-bourg_salazie_22718.html"
+    },
+    {
+     "titre": "OnPiste : Office de Tourisme Intercommunale de l'Est, Hell-Bourg",
+     "url": "https://onpiste.com/en/explorer/service-providers/office-de-tourisme-intercommunale-de-lest-54323"
+    },
+    {
+     "titre": "Routes touristiques : Hell-Bourg",
+     "url": "https://www.routes-touristiques.com/tourisme/visiter-nos-regions/outre-mer/visites-et-a-voir/villes-cites-et-villages/hell-bourg-la-reunion-plus-beau-village.html"
+    }
+   ],
+   "incertitudes": [
+    "Adresse 47, rue du Général de Gaulle : confirmée par un extrait de recherche d'un document CIREST de décembre 2025 et par un annuaire tiers ; le PDF CIREST et la fiche reunion.fr n'ont pas pu être lus en entier. La fiche reunion.fr situe le bureau sur la place artisanale du village.",
+    "Liste précise des services (billetterie, réservations, boutique) : non confirmée. Le paragraphe décrit le rôle habituel d'un bureau d'information touristique.",
+    "Statut ouvert du bureau fin 2026 : présenté comme actif dans le dossier CIREST de décembre 2025, non revérifié depuis."
+   ]
+  },
+  {
+   "id": "marthe",
+   "titre_seo": "Villa Marthe, restaurant à Hell-Bourg (Salazie)",
+   "description": "Villa Marthe est un restaurant de la rue du Général de Gaulle, à Hell-Bourg. Cuisine réunionnaise, asiatique et française, avec une terrasse.",
+   "chapo": "Villa Marthe est un restaurant de Hell-Bourg, dans le cirque de Salazie. Il se trouve rue du Général de Gaulle.",
+   "sections": [
+    {
+     "titre": "Ce que c'est",
+     "paragraphes": [
+      "Villa Marthe est un restaurant de village. Sa carte mêle des plats réunionnais, des plats d'inspiration asiatique et des plats de cuisine française. L'établissement dispose d'une terrasse, ce qui permet de manger dehors quand le temps s'y prête. Hell-Bourg est à environ 930 mètres d'altitude : une petite laine n'est pas de trop."
+     ]
+    },
+    {
+     "titre": "Où le trouver",
+     "paragraphes": [
+      "Le restaurant est situé rue du Général de Gaulle, à Hell-Bourg. Le Relais des Cimes est à quelques numéros de là, dans la même rue.",
+      "Hell-Bourg fait partie de la commune de Salazie et figure depuis 1998 parmi les Plus Beaux Villages de France. Un repas rue du Général de Gaulle se combine facilement avec une promenade dans le village et ses maisons créoles."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Type",
+     "valeur": "Restaurant"
+    },
+    {
+     "label": "Rue",
+     "valeur": "Rue du Général de Gaulle, Hell-Bourg, 97433 Salazie"
+    },
+    {
+     "label": "Cuisine",
+     "valeur": "Réunionnaise, asiatique et française"
+    },
+    {
+     "label": "Extérieur",
+     "valeur": "Terrasse"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Où manger à Hell-Bourg ? (Generation Voyage)",
+     "url": "https://generationvoyage.fr/manger-hell-bourg/"
+    },
+    {
+     "titre": "Hell-Bourg (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Villa Marthe (Around Us)",
+     "url": "https://aroundus.com/p/175323232-villa-marthe"
+    },
+    {
+     "titre": "Villa Marthe (Wanderlog)",
+     "url": "https://wanderlog.com/place/details/2803143"
+    },
+    {
+     "titre": "Villa Marthe, Salazie (Île de la Réunion Tourisme)",
+     "url": "https://en.reunion.fr/offers/villa-marthe-salazie-en-947942"
+    }
+   ],
+   "incertitudes": [
+    "Numéro de rue non tranché : 71 selon Generation Voyage et un annuaire, 73 selon France-Voyage. Le texte ne donne que la rue.",
+    "Aucune source patrimoniale ne mentionne la Villa Marthe : ancienneté et statut du bâtiment non confirmés, rien n'est affirmé à ce sujet.",
+    "Statut ouvert/fermé à la date de relecture non confirmé par une source officielle lisible : la fiche reunion.fr existe mais son contenu n'a pas pu être lu, et la page France-Voyage a renvoyé une erreur 403.",
+    "Vue sur le cirque depuis la terrasse et proximité de la Villa Lucilly : sources uniques, non reprises."
+   ]
+  },
+  {
+   "id": "alice",
+   "titre_seo": "Chez Alice, restaurant créole à Hell-Bourg (Salazie)",
+   "description": "Chez Alice est un restaurant de Hell-Bourg, dans le cirque de Salazie. Cuisine créole, chinoise et française, environ 110 couverts.",
+   "chapo": "Chez Alice est un restaurant de Hell-Bourg, dans le cirque de Salazie. Il peut recevoir environ 110 personnes.",
+   "sections": [
+    {
+     "titre": "Ce que c'est",
+     "paragraphes": [
+      "Chez Alice sert une cuisine créole, complétée par des plats chinois et des plats de cuisine française. La carte fait une place aux légumes et aux fruits de saison. Le chouchou, nom local de la chayote, est la culture emblématique du cirque de Salazie, et Hell-Bourg lui consacre une fête.",
+      "Le restaurant peut recevoir environ 110 personnes. C'est donc une adresse dont la capacité convient aussi aux groupes."
+     ]
+    },
+    {
+     "titre": "Où le trouver",
+     "paragraphes": [
+      "Le restaurant se trouve rue Sanglier, à Hell-Bourg.",
+      "Hell-Bourg dépend de la commune de Salazie et se situe à environ 930 mètres d'altitude. Le village est classé parmi les Plus Beaux Villages de France depuis 1998."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Type",
+     "valeur": "Restaurant"
+    },
+    {
+     "label": "Rue",
+     "valeur": "Rue Sanglier, Hell-Bourg, 97433 Salazie"
+    },
+    {
+     "label": "Cuisine",
+     "valeur": "Créole, chinoise et française"
+    },
+    {
+     "label": "Capacité",
+     "valeur": "Environ 110 couverts"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Où manger à Hell-Bourg ? (Generation Voyage)",
+     "url": "https://generationvoyage.fr/manger-hell-bourg/"
+    },
+    {
+     "titre": "Hell-Bourg (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Chez Alice, 1 rue Sanglier (Eat-List)",
+     "url": "https://www.eat-list.fr/salazie-97433/restaurant-francais-24/chez-alice-264441"
+    },
+    {
+     "titre": "Chez Alice (Wanderlog)",
+     "url": "https://wanderlog.com/place/details/2803245"
+    },
+    {
+     "titre": "Les spécialités culinaires réunionnaises (Generation Voyage), pour le chouchou à Salazie",
+     "url": "https://generationvoyage.fr/specialites-culinaires-reunionnaises/"
+    },
+    {
+     "titre": "Rendez-vous citoyens, commune de Salazie (Département de La Réunion), pour la fête du chouchou",
+     "url": "https://www.departement974.fr/sites/default/files/rdvc_communes_salazie.pdf"
+    }
+   ],
+   "incertitudes": [
+    "Adresse : « 1, rue Sanglier » selon Generation Voyage et Eat-List ; France-Voyage indique « 57, rue du Général de Gaulle ». La rue Sanglier est retenue, sans numéro. À vérifier sur place ou auprès de l'office de tourisme.",
+    "Position de la rue Sanglier par rapport à la rue du Général de Gaulle non vérifiée sur un plan : rien n'est écrit à ce sujet.",
+    "Capacité de 110 personnes : Generation Voyage et un annuaire, pas de source officielle.",
+    "Statut ouvert/fermé à la date de relecture non confirmé : la fiche reunion.fr consultée renvoie une erreur 404 et la page France-Voyage une erreur 403.",
+    "Aucun intérêt patrimonial du bâtiment n'est attesté."
+   ]
+  },
+  {
+   "id": "cimes",
+   "titre_seo": "Le Relais des Cimes, hôtel-restaurant à Hell-Bourg",
+   "description": "Le Relais des Cimes est un hôtel-restaurant situé au 67 rue du Général de Gaulle, à Hell-Bourg, dans le cirque de Salazie.",
+   "chapo": "Le Relais des Cimes est un hôtel avec restaurant, à Hell-Bourg. Il se trouve rue du Général de Gaulle, dans la commune de Salazie.",
+   "sections": [
+    {
+     "titre": "Ce que c'est",
+     "paragraphes": [
+      "Le Relais des Cimes réunit un hôtel et un restaurant à la même adresse. Le restaurant sert une cuisine locale, avec des caris.",
+      "L'accès au bâtiment se fait par des marches, sans rampe. Les personnes à mobilité réduite ont intérêt à se renseigner auprès de l'établissement avant de venir."
+     ]
+    },
+    {
+     "titre": "Où le trouver",
+     "paragraphes": [
+      "L'établissement est au 67 rue du Général de Gaulle, à Hell-Bourg. La Villa Marthe, autre restaurant du village, est à quelques numéros de là dans la même rue.",
+      "Hell-Bourg est à environ 930 mètres d'altitude, dans le cirque de Salazie. Le village est classé parmi les Plus Beaux Villages de France depuis 1998."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Type",
+     "valeur": "Hôtel-restaurant"
+    },
+    {
+     "label": "Adresse",
+     "valeur": "67 rue du Général de Gaulle, Hell-Bourg, 97433 Salazie"
+    },
+    {
+     "label": "Cuisine du restaurant",
+     "valeur": "Locale, créole"
+    },
+    {
+     "label": "Accès",
+     "valeur": "Entrée par des marches, sans rampe"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Relais des Cimes, fiche d'accessibilité (Acceslibre, beta.gouv.fr)",
+     "url": "https://acceslibre.beta.gouv.fr/app/974-salazie/a/hotel/erp/relais-des-cimes/"
+    },
+    {
+     "titre": "Où manger à Hell-Bourg ? (Generation Voyage)",
+     "url": "https://generationvoyage.fr/manger-hell-bourg/"
+    },
+    {
+     "titre": "Hell-Bourg (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Le Relais des Cimes (site officiel)",
+     "url": "https://www.relaisdescimes.com/"
+    }
+   ],
+   "incertitudes": [
+    "Nombre de chambres, classement en étoiles, date d'ouverture et ancienneté du bâtiment (« résidence créole du XIXe siècle » selon des sites de réservation) non confirmés par le site officiel : non repris.",
+    "Le site officiel affiche les logos Qualité Tourisme, mais l'annuaire d'État mnt.entreprises.gouv.fr n'a pas répondu : la validité actuelle du label n'est pas confirmée et il n'est pas mentionné.",
+    "Les informations d'accessibilité viennent d'une fiche Acceslibre mise à jour le 20 décembre 2024 par un contributeur ; elles peuvent avoir évolué.",
+    "Accueil au restaurant de clients qui ne logent pas à l'hôtel : non confirmé, non repris.",
+    "Établissement en activité d'après son site officiel (réservation en ligne, annonce de recrutement), sans date vérifiable."
+   ]
+  },
+  {
+   "id": "heva",
+   "titre_seo": "Les Jardins d'Héva, hôtel-spa à Hell-Bourg (Salazie)",
+   "description": "Les Jardins d'Héva est un hôtel-spa avec restaurant, chemin de Bellevue à Hell-Bourg. Dix chambres en cases créoles et un jardin créole.",
+   "chapo": "Les Jardins d'Héva est un petit hôtel avec spa et restaurant, à Hell-Bourg. Il se trouve dans le quartier de Bellevue.",
+   "sections": [
+    {
+     "titre": "Ce que c'est",
+     "paragraphes": [
+      "L'hôtel compte dix chambres, réparties dans des cases colorées de style créole. Chaque chambre a un décor inspiré d'une des cultures qui composent la population réunionnaise : chinoise, malgache, indienne, française et créole. L'établissement dispose aussi d'un sauna, d'un hammam et d'un spa.",
+      "Le restaurant de l'hôtel sert une cuisine créole."
+     ]
+    },
+    {
+     "titre": "Le jardin",
+     "paragraphes": [
+      "Le jardin créole a été conçu avec un paysagiste réunionnais. Des espèces envahissantes en ont été retirées avec l'appui du Parc national de La Réunion, et les plantations font appel, autant que possible, à des plantes endémiques. L'hébergement porte la marque Esprit parc national, attribuée par les parcs nationaux à des prestataires de leur territoire."
+     ]
+    },
+    {
+     "titre": "Où le trouver",
+     "paragraphes": [
+      "L'adresse est 16 rue Auguste Lacaussade, chemin de Bellevue, à Hell-Bourg, commune de Salazie. Bellevue est l'un des quartiers du village, qui se situe à environ 930 mètres d'altitude."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Type",
+     "valeur": "Hôtel-spa avec restaurant"
+    },
+    {
+     "label": "Adresse",
+     "valeur": "16 rue Auguste Lacaussade, chemin de Bellevue, Hell-Bourg, 97433 Salazie"
+    },
+    {
+     "label": "Chambres",
+     "valeur": "10, dans des cases de style créole"
+    },
+    {
+     "label": "Bien-être",
+     "valeur": "Sauna, hammam, spa"
+    },
+    {
+     "label": "Marque",
+     "valeur": "Esprit parc national (Parc national de La Réunion)"
+    },
+    {
+     "label": "Cuisine du restaurant",
+     "valeur": "Créole"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Hôtel Les Jardins d'Héva (Esprit parc national)",
+     "url": "https://espritparcnational.com/en/prepare-my-stay/lodging/accomodations/hotel-jardins-heva-31420"
+    },
+    {
+     "titre": "Où manger à Hell-Bourg ? (Generation Voyage)",
+     "url": "https://generationvoyage.fr/manger-hell-bourg/"
+    },
+    {
+     "titre": "Hell-Bourg (Wikipédia)",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Jardins d'Héva Hôtel Spa, Salazie (Île de la Réunion Tourisme)",
+     "url": "https://en.reunion.fr/offers/jardins-d-heva-hotel-spa-les-salazie-en-558467/"
+    },
+    {
+     "titre": "Jardins d'Héva (centrale de réservation reunion.fr)",
+     "url": "https://book.reunion.fr/en/accommodation/471622/jardins-dh%c3%a9va/details"
+    }
+   ],
+   "incertitudes": [
+    "Classement : 2 étoiles selon Esprit parc national et la centrale de réservation reunion.fr, 3 étoiles selon des plateformes de réservation. Non mentionné dans le texte.",
+    "Décor des chambres et histoire du jardin : une seule source, la fiche Esprit parc national.",
+    "Cuisine du restaurant : créole en buffet selon Generation Voyage, « locale et internationale » selon des plateformes de réservation. Le buffet, source unique, n'est pas repris.",
+    "Origine du nom « Héva » : aucune source consultée ne l'explique, rien n'est écrit à ce sujet.",
+    "Position dans le village (hauteurs, distance au centre) non vérifiée sur un plan : non reprise.",
+    "La marque Esprit parc national est attribuée pour une durée limitée : la fiche est en ligne à la date de relecture, vérifier qu'elle est toujours en cours."
+   ]
+  }
+ ]
+}

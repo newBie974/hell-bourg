@@ -328,3 +328,8 @@ html.visite #hud, html.visite #touch, html.visite #souv { display:none !importan
 @media (max-height:480px) { .gen { margin-bottom:.5rem; } :is(#fin, #visite .fin) .gen p { margin-bottom:.35rem; } :is(#fin, #visite .fin) .gen .gh { margin-bottom:.5rem; } #fin { padding-bottom:7vh; } }
 @media (prefers-reduced-motion: reduce) { :is(#fin.vu, #visite.fini) .g1 { animation:none; opacity:0; } :is(#fin.vu, #visite.fini) :is(.g2, .ga, .gb) { animation:none; opacity:1; visibility:visible; } }
 :is(#fin, #visite .fin) .gen .gv { font:normal clamp(1rem, 2.2vw, 1.15rem)/1.5 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; margin-bottom:.45rem; }
+/* liens vers les pages de texte (village, cirque, lieux) */
+#start .lire { display:flex; flex-wrap:wrap; gap:4px 16px; align-items:baseline; margin:0 0 20px; font:15px/1.4 "Avenir Next","Gill Sans","Trebuchet MS",sans-serif; }
+#start .lire span { font-weight:600; opacity:.6; }
+#start .lire a { color:var(--encre); padding:6px 0; text-decoration:underline; text-decoration-color:rgba(38,40,42,.35); text-underline-offset:4px; }
+#start .lire a:hover { color:var(--tole); text-decoration-color:var(--tole); }

@@ -7,7 +7,8 @@
     "dev": "vite --port 5174",
     "build": "vite build",
     "deploy": "vite build && npx wrangler deploy",
-    "preview": "vite preview --port 5174"
+    "preview": "vite preview --port 5174",
+    "pages": "node scripts/pages.mjs"
   },
   "dependencies": {
     "n8ao": "^2.1.2",

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hell-bourg.aymericelie-dijoux.workers.dev/sitemap.xml
