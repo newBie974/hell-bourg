@@ -123,7 +123,7 @@ ${recits.length ? `<h2>${hist ? 'Autres légendes et histoires' : 'Légendes et 
 <ul class="autres">${autres.map((q) => `<li><a href="/${q.chemin}">${typo(q.nom)}</a></li>`).join('')}</ul>
 ${t.sources?.length ? `<section class="sources"><h2>Sources</h2><p>Texte rédigé pour ce site à partir des pages suivantes, consultées en ${ech(maj)}.</p><ul>${t.sources.map((s) => `<li><a href="${ech(s.url)}" rel="nofollow noopener">${typo(s.titre)}</a></li>`).join('')}</ul></section>` : ''}
 </main>
-<footer><div>Hell-Bourg, la balade du chat. Projet indépendant, sans lien avec la commune ni les établissements cités. Les images viennent de la reconstitution 3D : façades, jardins et mobilier y sont en partie générés et ne représentent pas fidèlement les lieux réels. <a href="https://github.com/newBie974/hell-bourg" rel="noopener">Code source sur GitHub</a>. <a href="/credits">Crédits et sources des données</a>.</div></footer>
+<footer><div>Hell-Bourg, la balade du chat. Projet indépendant, sans lien avec la commune ni les établissements cités. Les images viennent de la reconstitution 3D : façades, jardins et mobilier y sont en partie générés et ne représentent pas fidèlement les lieux réels. <a href="https://github.com/newBie974/hell-bourg" rel="noopener">Projet open source, code sur GitHub</a>. <a href="/credits">Crédits et sources des données</a>.</div></footer>
 </body>
 </html>
 `;
@@ -183,7 +183,7 @@ ${PLAN.filter((p) => p.genre !== 'village').map(ligne).join('\n')}
 ${PLAN_H.length ? `## Légendes et histoires\n\n${PLAN_H.map(ligne).join('\n')}\n\n` : ''}## Optional
 
 - [Sources des textes, page par page](${SITE}/sources)
-- [Code source (GitHub)](https://github.com/newBie974/hell-bourg)
+- [Code source, licence MIT (GitHub)](https://github.com/newBie974/hell-bourg)
 - [Crédits et sources des données](${SITE}/credits): licences, auteurs des modèles et textures, ce qui est réel et ce qui est généré
 - [Plan du site](${SITE}/sitemap.xml)
 `);

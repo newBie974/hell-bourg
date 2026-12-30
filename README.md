@@ -46,3 +46,7 @@ npm run deploy
 ```
 
 En ligne : https://hell-bourg.aymericelie-dijoux.workers.dev
+
+## Licence
+
+Le code est sous licence [MIT](LICENSE). Les textes (souvenirs, hommage, pages sur le village, les lieux et les légendes) ne sont pas couverts : tous droits réservés. Les données et ressources de tiers gardent leurs propres licences, listées dans les crédits.
