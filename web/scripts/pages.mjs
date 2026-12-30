@@ -126,7 +126,36 @@ for (const p of PLAN) {
 }
 const jour = new Date().toISOString().slice(0, 10);
 writeFileSync(join(PUB, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[{ chemin: '' }, ...PLAN, { chemin: 'credits' }].map((p) => `  <url><loc>${SITE}/${p.chemin}</loc><lastmod>${jour}</lastmod></url>`).join('\n')}\n</urlset>\n`);
-writeFileSync(join(PUB, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// robots.txt : tout est ouvert, y compris aux robots des moteurs IA (nommes pour lever toute ambiguite)
+const IA = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'MistralAI-User'];
+writeFileSync(join(PUB, 'robots.txt'), `User-agent: *\nAllow: /\n\n${IA.map((r) => `User-agent: ${r}\nAllow: /\n`).join('\n')}\nSitemap: ${SITE}/sitemap.xml\n`);
+// llms.txt : resume du site pour les moteurs IA (format llmstxt.org)
+const T = (id) => TEXTES.find((x) => x.id === id);
+const ligne = (p) => `- [${p.nom}](${url(p)}): ${T(p.id)?.description || ''}`;
+writeFileSync(join(PUB, 'llms.txt'), `# Hell-Bourg, la balade du chat
+
+> Visite virtuelle en 3D du village de Hell-Bourg (commune de Salazie, cirque de Salazie, île de La Réunion), jouable dans le navigateur, avec des pages de texte sourcées sur le village, le cirque et treize lieux.
+
+Le village est reconstitué à partir du relief (IGN) et du plan (OpenStreetMap) réels. On s'y promène à hauteur de chat, on peut le survoler, ou suivre une visite guidée. Site en français, gratuit, sans inscription. Projet indépendant, sans lien avec la commune ni les établissements cités. Les images du site viennent de la reconstitution 3D, ce ne sont pas des photographies ; les façades, jardins et mobilier y sont en partie générés.
+
+## La visite en 3D
+
+- [Entrer dans le village](${SITE}/): la balade libre, au clavier ou au toucher
+- [Visite guidée](${SITE}/?visite): la caméra parcourt seule le village, sans jouer
+
+## Le village et le cirque
+
+${PLAN.filter((p) => p.genre === 'village').map(ligne).join('\n')}
+
+## Les lieux de Hell-Bourg
+
+${PLAN.filter((p) => p.genre !== 'village').map(ligne).join('\n')}
+
+## Optional
+
+- [Crédits et sources des données](${SITE}/credits): licences, auteurs des modèles et textures, ce qui est réel et ce qui est généré
+- [Plan du site](${SITE}/sitemap.xml)
+`);
 // liste des pages pour l'accueil (index.html l'inclut tel quel)
 writeFileSync(join(WEB, 'contenu/liens.html'), PLAN.map((p) => `<a href="/${p.chemin}">${typo(p.nom)}</a>`).join('\n'));
-console.log(n + ' pages, sitemap.xml, robots.txt');
+console.log(n + ' pages, sitemap.xml, robots.txt, llms.txt');
