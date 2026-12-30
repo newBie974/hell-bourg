@@ -40,4 +40,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://hell-bourg.aymericelie-dijoux.workers.dev/sitemap.xml
+Sitemap: https://hell-bourg.dijoux.dev/sitemap.xml

@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ICI = dirname(fileURLToPath(import.meta.url)), WEB = join(ICI, '..'), PUB = join(WEB, 'public');
-const SITE = (process.env.SITE || 'https://hell-bourg.aymericelie-dijoux.workers.dev').replace(/\/$/, '');
+const SITE = (process.env.SITE || 'https://hell-bourg.dijoux.dev').replace(/\/$/, '');
 const { maj, pages: TEXTES } = JSON.parse(readFileSync(join(WEB, 'contenu/lieux.json'), 'utf8'));
 
 // adresse de chaque page, nom court, point d'arrivee dans le jeu (x, z, cap) et legende de l'image

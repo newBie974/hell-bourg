@@ -2,5 +2,8 @@
   // Site statique : le dossier dist (npm run build) est servi tel quel par Cloudflare
   "name": "hell-bourg",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist" }
+  "assets": { "directory": "./dist" },
+  // domaine du site ; l'adresse workers.dev reste servie pour les liens deja partages
+  "workers_dev": true,
+  "routes": [{ "pattern": "hell-bourg.dijoux.dev", "custom_domain": true }]
 }

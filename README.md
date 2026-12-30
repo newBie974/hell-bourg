@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://hell-bourg.aymericelie-dijoux.workers.dev"><img src="web/public/apercu.jpg" alt="Hell-Bourg, la balade du chat : un village créole de La Réunion à parcourir à hauteur de chat" width="100%"></a>
+<a href="https://hell-bourg.dijoux.dev"><img src="web/public/apercu.jpg" alt="Hell-Bourg, la balade du chat : un village créole de La Réunion à parcourir à hauteur de chat" width="100%"></a>
 
 # Hell-Bourg, la balade du chat
 
 **Un village créole de La Réunion, reconstruit en 3D à partir de données ouvertes.<br>On s'y promène dans le navigateur, à hauteur de chat.**
 
-[![Jouer](https://img.shields.io/badge/▶_Jouer-dans_le_navigateur-1f7a4d?style=for-the-badge)](https://hell-bourg.aymericelie-dijoux.workers.dev)
-[![Visite guidée](https://img.shields.io/badge/Visite_guidée-sans_jouer-1d4e8f?style=for-the-badge)](https://hell-bourg.aymericelie-dijoux.workers.dev/?visite)
+[![Jouer](https://img.shields.io/badge/▶_Jouer-dans_le_navigateur-1f7a4d?style=for-the-badge)](https://hell-bourg.dijoux.dev)
+[![Visite guidée](https://img.shields.io/badge/Visite_guidée-sans_jouer-1d4e8f?style=for-the-badge)](https://hell-bourg.dijoux.dev/?visite)
 
 ![Licence MIT](https://img.shields.io/badge/licence-MIT-b8322a)
 ![three.js](https://img.shields.io/badge/three.js-0.188-222)
@@ -16,7 +16,7 @@
 
 </div>
 
-<a href="https://hell-bourg.aymericelie-dijoux.workers.dev"><img src="docs/readme/chat.jpg" alt="Le chat dans la rue du Général de Gaulle, face aux remparts du cirque de Salazie" width="100%"></a>
+<a href="https://hell-bourg.dijoux.dev"><img src="docs/readme/chat.jpg" alt="Le chat dans la rue du Général de Gaulle, face aux remparts du cirque de Salazie" width="100%"></a>
 
 ## En deux mots
 
@@ -36,14 +36,14 @@ Aucun téléchargement, aucun compte : on ouvre le lien et on marche.
 
 <table>
 <tr>
-<td width="33%"><a href="https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/maison-folio"><img src="web/public/lieux/img/folio.jpg" alt="Le jardin de la Maison Folio"></a><br><sub><b>Maison Folio</b>, case créole et jardin</sub></td>
-<td width="33%"><a href="https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/cimetiere-paysager"><img src="web/public/lieux/img/cimetiere.jpg" alt="Le cimetière paysager"></a><br><sub><b>Cimetière paysager</b>, face au piton d'Anchaing</sub></td>
-<td width="33%"><a href="https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/ame-de-la-france"><img src="web/public/lieux/img/ame.jpg" alt="Le monument L'Âme de la France"></a><br><sub><b>L'Âme de la France</b>, la statue dynamitée</sub></td>
+<td width="33%"><a href="https://hell-bourg.dijoux.dev/lieux/maison-folio"><img src="web/public/lieux/img/folio.jpg" alt="Le jardin de la Maison Folio"></a><br><sub><b>Maison Folio</b>, case créole et jardin</sub></td>
+<td width="33%"><a href="https://hell-bourg.dijoux.dev/lieux/cimetiere-paysager"><img src="web/public/lieux/img/cimetiere.jpg" alt="Le cimetière paysager"></a><br><sub><b>Cimetière paysager</b>, face au piton d'Anchaing</sub></td>
+<td width="33%"><a href="https://hell-bourg.dijoux.dev/lieux/ame-de-la-france"><img src="web/public/lieux/img/ame.jpg" alt="Le monument L'Âme de la France"></a><br><sub><b>L'Âme de la France</b>, la statue dynamitée</sub></td>
 </tr>
 <tr>
-<td><a href="https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/fontaine-de-la-place"><img src="web/public/lieux/img/fontaine.jpg" alt="La place de la fontaine"></a><br><sub><b>La place</b> et la fontaine d'Héva</sub></td>
-<td><a href="https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/villa-barau-guetali"><img src="web/public/lieux/img/barau.jpg" alt="Le guétali de la villa Barau"></a><br><sub><b>Le guétali</b>, pour voir sans être vu</sub></td>
-<td><a href="https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/eglise"><img src="web/public/lieux/img/eglise.jpg" alt="L'église de Hell-Bourg"></a><br><sub><b>L'église</b>, trois fois rebâtie</sub></td>
+<td><a href="https://hell-bourg.dijoux.dev/lieux/fontaine-de-la-place"><img src="web/public/lieux/img/fontaine.jpg" alt="La place de la fontaine"></a><br><sub><b>La place</b> et la fontaine d'Héva</sub></td>
+<td><a href="https://hell-bourg.dijoux.dev/lieux/villa-barau-guetali"><img src="web/public/lieux/img/barau.jpg" alt="Le guétali de la villa Barau"></a><br><sub><b>Le guétali</b>, pour voir sans être vu</sub></td>
+<td><a href="https://hell-bourg.dijoux.dev/lieux/eglise"><img src="web/public/lieux/img/eglise.jpg" alt="L'église de Hell-Bourg"></a><br><sub><b>L'église</b>, trois fois rebâtie</sub></td>
 </tr>
 </table>
 
@@ -51,7 +51,7 @@ Aucun téléchargement, aucun compte : on ouvre le lien et on marche.
 
 ## Légendes et histoires
 
-Le site raconte aussi le cirque : [la légende du Voile de la Mariée](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/voile-de-la-mariee), [Héva et Anchaing](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/heva-et-anchaing), [la statue qui fit scandale](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/statue-dynamitee), [le poète Auguste Lacaussade](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/lacaussade)… Chaque page distingue la légende du fait attesté et [cite ses sources](https://hell-bourg.aymericelie-dijoux.workers.dev/sources).
+Le site raconte aussi le cirque : [la légende du Voile de la Mariée](https://hell-bourg.dijoux.dev/histoires/voile-de-la-mariee), [Héva et Anchaing](https://hell-bourg.dijoux.dev/histoires/heva-et-anchaing), [la statue qui fit scandale](https://hell-bourg.dijoux.dev/histoires/statue-dynamitee), [le poète Auguste Lacaussade](https://hell-bourg.dijoux.dev/histoires/lacaussade)… Chaque page distingue la légende du fait attesté et [cite ses sources](https://hell-bourg.dijoux.dev/sources).
 
 ## Lancer en local
 
@@ -121,7 +121,7 @@ Si le projet vous plaît, une ⭐ aide d'autres curieux à le trouver.
 
 ## Licence
 
-Le code est sous licence [MIT](LICENSE). Les textes (souvenirs, hommage, pages sur le village, les lieux et les légendes) ne sont pas couverts : tous droits réservés. Les données et ressources de tiers gardent leurs propres licences, listées dans les [crédits](https://hell-bourg.aymericelie-dijoux.workers.dev/credits).
+Le code est sous licence [MIT](LICENSE). Les textes (souvenirs, hommage, pages sur le village, les lieux et les légendes) ne sont pas couverts : tous droits réservés. Les données et ressources de tiers gardent leurs propres licences, listées dans les [crédits](https://hell-bourg.dijoux.dev/credits).
 
 Projet indépendant, sans lien avec la commune de Salazie ni les établissements cités.
 

@@ -6,44 +6,44 @@ Le village est reconstitué à partir du relief (IGN) et du plan (OpenStreetMap)
 
 ## La visite en 3D
 
-- [Entrer dans le village](https://hell-bourg.aymericelie-dijoux.workers.dev/): la balade libre, au clavier ou au toucher
-- [Visite guidée](https://hell-bourg.aymericelie-dijoux.workers.dev/?visite): la caméra parcourt seule le village, sans jouer
+- [Entrer dans le village](https://hell-bourg.dijoux.dev/): la balade libre, au clavier ou au toucher
+- [Visite guidée](https://hell-bourg.dijoux.dev/?visite): la caméra parcourt seule le village, sans jouer
 
 ## Le village et le cirque
 
-- [Visiter Hell-Bourg](https://hell-bourg.aymericelie-dijoux.workers.dev/visiter-hell-bourg): Hell-Bourg, village créole du cirque de Salazie à La Réunion : ancienne station thermale, cases du XIXe siècle, sentiers et accès par la route.
-- [Le cirque de Salazie](https://hell-bourg.aymericelie-dijoux.workers.dev/cirque-de-salazie): Découvrir le cirque de Salazie à La Réunion : Piton d'Anchaing, Voile de la Mariée, villages, climat et randonnées au départ de Hell-Bourg.
+- [Visiter Hell-Bourg](https://hell-bourg.dijoux.dev/visiter-hell-bourg): Hell-Bourg, village créole du cirque de Salazie à La Réunion : ancienne station thermale, cases du XIXe siècle, sentiers et accès par la route.
+- [Le cirque de Salazie](https://hell-bourg.dijoux.dev/cirque-de-salazie): Découvrir le cirque de Salazie à La Réunion : Piton d'Anchaing, Voile de la Mariée, villages, climat et randonnées au départ de Hell-Bourg.
 
 ## Les lieux de Hell-Bourg
 
-- [Maison Folio](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/maison-folio): Maison Folio, villa créole du XIXe siècle à Hell-Bourg : maison, cour, jardin et kiosques, inscrits aux monuments historiques depuis 1989.
-- [Maison Morange](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/maison-morange): La Maison Morange, villa bâtie vers 1940 à Hell-Bourg, a accueilli le musée des musiques de l'océan Indien. Histoire du lieu et situation du musée.
-- [Villa Barau et son guétali](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/villa-barau-guetali): À Hell-Bourg, le guétali de la villa Barau est inscrit aux monuments historiques. Ce qu'est un guétali et où en voir d'autres.
-- [Anciens thermes](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/anciens-thermes): Des sources découvertes en 1831 à l'éboulement de 1948 : l'histoire des anciens thermes de Hell-Bourg, à Salazie, et ce qu'il en reste aujourd'hui.
-- [Église](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/eglise): Paroisse fondée en 1858, églises détruites par les cyclones de 1862 et 1948, édifice actuel en béton : repères sur l'église de Hell-Bourg.
-- [Cimetière paysager](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/cimetiere-paysager): Le cimetière de Hell-Bourg aligne des tombes en pleine terre couvertes de fleurs, face au piton d'Anchaing. Le poète Auguste Lacaussade y repose.
-- [L’Âme de la France](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/ame-de-la-france): À Hell-Bourg, le monument aux morts est un bronze de Carlo Sarrabezolles fondu en 1930. Histoire mouvementée et classement monument historique en 2004.
-- [Fontaine de la place](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/fontaine-de-la-place): Sur la place de Hell-Bourg, un bassin porte la statue d'Héva, sculptée par Gilbert Clain. Elle renvoie à la légende des marrons du Piton d'Anchaing.
-- [Office de tourisme](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/office-de-tourisme): Le bureau d'information touristique de Salazie se trouve à Hell-Bourg. On y demande cartes, conseils de randonnée et idées de visite dans le cirque.
-- [Villa Marthe](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/villa-marthe): Villa Marthe est un restaurant de la rue du Général de Gaulle, à Hell-Bourg. Cuisine réunionnaise, asiatique et française, avec une terrasse.
-- [Chez Alice](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/chez-alice): Chez Alice est un restaurant de Hell-Bourg, dans le cirque de Salazie. Cuisine créole, chinoise et française, environ 110 couverts.
-- [Le Relais des Cimes](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/relais-des-cimes): Le Relais des Cimes est un hôtel-restaurant situé au 67 rue du Général de Gaulle, à Hell-Bourg, dans le cirque de Salazie.
-- [Les Jardins d’Héva](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/jardins-d-heva): Les Jardins d'Héva est un hôtel-spa avec restaurant, chemin de Bellevue à Hell-Bourg. Dix chambres en cases créoles et un jardin créole.
+- [Maison Folio](https://hell-bourg.dijoux.dev/lieux/maison-folio): Maison Folio, villa créole du XIXe siècle à Hell-Bourg : maison, cour, jardin et kiosques, inscrits aux monuments historiques depuis 1989.
+- [Maison Morange](https://hell-bourg.dijoux.dev/lieux/maison-morange): La Maison Morange, villa bâtie vers 1940 à Hell-Bourg, a accueilli le musée des musiques de l'océan Indien. Histoire du lieu et situation du musée.
+- [Villa Barau et son guétali](https://hell-bourg.dijoux.dev/lieux/villa-barau-guetali): À Hell-Bourg, le guétali de la villa Barau est inscrit aux monuments historiques. Ce qu'est un guétali et où en voir d'autres.
+- [Anciens thermes](https://hell-bourg.dijoux.dev/lieux/anciens-thermes): Des sources découvertes en 1831 à l'éboulement de 1948 : l'histoire des anciens thermes de Hell-Bourg, à Salazie, et ce qu'il en reste aujourd'hui.
+- [Église](https://hell-bourg.dijoux.dev/lieux/eglise): Paroisse fondée en 1858, églises détruites par les cyclones de 1862 et 1948, édifice actuel en béton : repères sur l'église de Hell-Bourg.
+- [Cimetière paysager](https://hell-bourg.dijoux.dev/lieux/cimetiere-paysager): Le cimetière de Hell-Bourg aligne des tombes en pleine terre couvertes de fleurs, face au piton d'Anchaing. Le poète Auguste Lacaussade y repose.
+- [L’Âme de la France](https://hell-bourg.dijoux.dev/lieux/ame-de-la-france): À Hell-Bourg, le monument aux morts est un bronze de Carlo Sarrabezolles fondu en 1930. Histoire mouvementée et classement monument historique en 2004.
+- [Fontaine de la place](https://hell-bourg.dijoux.dev/lieux/fontaine-de-la-place): Sur la place de Hell-Bourg, un bassin porte la statue d'Héva, sculptée par Gilbert Clain. Elle renvoie à la légende des marrons du Piton d'Anchaing.
+- [Office de tourisme](https://hell-bourg.dijoux.dev/lieux/office-de-tourisme): Le bureau d'information touristique de Salazie se trouve à Hell-Bourg. On y demande cartes, conseils de randonnée et idées de visite dans le cirque.
+- [Villa Marthe](https://hell-bourg.dijoux.dev/lieux/villa-marthe): Villa Marthe est un restaurant de la rue du Général de Gaulle, à Hell-Bourg. Cuisine réunionnaise, asiatique et française, avec une terrasse.
+- [Chez Alice](https://hell-bourg.dijoux.dev/lieux/chez-alice): Chez Alice est un restaurant de Hell-Bourg, dans le cirque de Salazie. Cuisine créole, chinoise et française, environ 110 couverts.
+- [Le Relais des Cimes](https://hell-bourg.dijoux.dev/lieux/relais-des-cimes): Le Relais des Cimes est un hôtel-restaurant situé au 67 rue du Général de Gaulle, à Hell-Bourg, dans le cirque de Salazie.
+- [Les Jardins d’Héva](https://hell-bourg.dijoux.dev/lieux/jardins-d-heva): Les Jardins d'Héva est un hôtel-spa avec restaurant, chemin de Bellevue à Hell-Bourg. Dix chambres en cases créoles et un jardin créole.
 
 ## Légendes et histoires
 
-- [La légende du Voile de la Mariée](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/voile-de-la-mariee): Une mariée en fuite, un voile accroché au rempart, les larmes d'un père : la légende de la cascade du Voile de la Mariée, sur la route d'Hell-Bourg.
-- [Héva et Anchaing](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/heva-et-anchaing): Un couple d'esclaves en fuite réfugié sur un piton de Salazie : la légende d'Héva et Anchaing, ses variantes et ce qu'en disent les historiens.
-- [Zitte, le bandit enterré à Hell-Bourg](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/zitte): Volcenay Zitte, bandit des Hauts mort vers 1919, repose au cimetière de Hell-Bourg. Ce que disent les sources, et ce qui relève de la rumeur.
-- [Auguste Lacaussade, le poète revenu à Salazie](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/lacaussade): Né à Saint-Denis en 1815, mort à Paris en 1897, le poète des Salaziennes repose depuis 2006 au cimetière de Hell-Bourg, sur son île natale.
-- [Le cyclone de 1948](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/cyclone-1948): Janvier 1948 : un cyclone fait 165 morts à La Réunion. À Hell-Bourg, un éboulement ensevelit les sources thermales et met fin aux cures.
-- [Le chouchou de Salazie](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/chouchou): Venu du Mexique, le chouchou est devenu le légume du cirque de Salazie. Fruit, brèdes, paille tressée : histoire d'une plante et de sa fête.
-- [L'Âme de la France, la statue qui fit scandale](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/statue-dynamitee): À Hell-Bourg, le monument aux morts est une guerrière de bronze jugée indécente, dynamitée en 1941 puis relevée. Les deux versions de son histoire.
-- [D'où viennent les noms du cirque de Salazie](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/noms-du-cirque): Salazie, Hell-Bourg, Bé Maho, Anchaing, Bélouve, Trou de Fer : ce que les sources disent de l'origine de ces noms, entre malgache, marronnage et colonie.
+- [La légende du Voile de la Mariée](https://hell-bourg.dijoux.dev/histoires/voile-de-la-mariee): Une mariée en fuite, un voile accroché au rempart, les larmes d'un père : la légende de la cascade du Voile de la Mariée, sur la route d'Hell-Bourg.
+- [Héva et Anchaing](https://hell-bourg.dijoux.dev/histoires/heva-et-anchaing): Un couple d'esclaves en fuite réfugié sur un piton de Salazie : la légende d'Héva et Anchaing, ses variantes et ce qu'en disent les historiens.
+- [Zitte, le bandit enterré à Hell-Bourg](https://hell-bourg.dijoux.dev/histoires/zitte): Volcenay Zitte, bandit des Hauts mort vers 1919, repose au cimetière de Hell-Bourg. Ce que disent les sources, et ce qui relève de la rumeur.
+- [Auguste Lacaussade, le poète revenu à Salazie](https://hell-bourg.dijoux.dev/histoires/lacaussade): Né à Saint-Denis en 1815, mort à Paris en 1897, le poète des Salaziennes repose depuis 2006 au cimetière de Hell-Bourg, sur son île natale.
+- [Le cyclone de 1948](https://hell-bourg.dijoux.dev/histoires/cyclone-1948): Janvier 1948 : un cyclone fait 165 morts à La Réunion. À Hell-Bourg, un éboulement ensevelit les sources thermales et met fin aux cures.
+- [Le chouchou de Salazie](https://hell-bourg.dijoux.dev/histoires/chouchou): Venu du Mexique, le chouchou est devenu le légume du cirque de Salazie. Fruit, brèdes, paille tressée : histoire d'une plante et de sa fête.
+- [L'Âme de la France, la statue qui fit scandale](https://hell-bourg.dijoux.dev/histoires/statue-dynamitee): À Hell-Bourg, le monument aux morts est une guerrière de bronze jugée indécente, dynamitée en 1941 puis relevée. Les deux versions de son histoire.
+- [D'où viennent les noms du cirque de Salazie](https://hell-bourg.dijoux.dev/histoires/noms-du-cirque): Salazie, Hell-Bourg, Bé Maho, Anchaing, Bélouve, Trou de Fer : ce que les sources disent de l'origine de ces noms, entre malgache, marronnage et colonie.
 
 ## Optional
 
-- [Sources des textes, page par page](https://hell-bourg.aymericelie-dijoux.workers.dev/sources)
+- [Sources des textes, page par page](https://hell-bourg.dijoux.dev/sources)
 - [Code source, licence MIT (GitHub)](https://github.com/newBie974/hell-bourg)
-- [Crédits et sources des données](https://hell-bourg.aymericelie-dijoux.workers.dev/credits): licences, auteurs des modèles et textures, ce qui est réel et ce qui est généré
-- [Plan du site](https://hell-bourg.aymericelie-dijoux.workers.dev/sitemap.xml)
+- [Crédits et sources des données](https://hell-bourg.dijoux.dev/credits): licences, auteurs des modèles et textures, ce qui est réel et ce qui est généré
+- [Plan du site](https://hell-bourg.dijoux.dev/sitemap.xml)
