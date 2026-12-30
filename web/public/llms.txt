@@ -44,5 +44,6 @@ Le village est reconstitué à partir du relief (IGN) et du plan (OpenStreetMap)
 ## Optional
 
 - [Sources des textes, page par page](https://hell-bourg.aymericelie-dijoux.workers.dev/sources)
+- [Code source (GitHub)](https://github.com/newBie974/hell-bourg)
 - [Crédits et sources des données](https://hell-bourg.aymericelie-dijoux.workers.dev/credits): licences, auteurs des modèles et textures, ce qui est réel et ce qui est généré
 - [Plan du site](https://hell-bourg.aymericelie-dijoux.workers.dev/sitemap.xml)

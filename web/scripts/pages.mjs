@@ -123,7 +123,7 @@ ${recits.length ? `<h2>${hist ? 'Autres légendes et histoires' : 'Légendes et 
 <ul class="autres">${autres.map((q) => `<li><a href="/${q.chemin}">${typo(q.nom)}</a></li>`).join('')}</ul>
 ${t.sources?.length ? `<section class="sources"><h2>Sources</h2><p>Texte rédigé pour ce site à partir des pages suivantes, consultées en ${ech(maj)}.</p><ul>${t.sources.map((s) => `<li><a href="${ech(s.url)}" rel="nofollow noopener">${typo(s.titre)}</a></li>`).join('')}</ul></section>` : ''}
 </main>
-<footer><div>Hell-Bourg, la balade du chat. Projet indépendant, sans lien avec la commune ni les établissements cités. Les images viennent de la reconstitution 3D : façades, jardins et mobilier y sont en partie générés et ne représentent pas fidèlement les lieux réels. <a href="/credits">Crédits et sources des données</a>.</div></footer>
+<footer><div>Hell-Bourg, la balade du chat. Projet indépendant, sans lien avec la commune ni les établissements cités. Les images viennent de la reconstitution 3D : façades, jardins et mobilier y sont en partie générés et ne représentent pas fidèlement les lieux réels. <a href="https://github.com/newBie974/hell-bourg" rel="noopener">Code source sur GitHub</a>. <a href="/credits">Crédits et sources des données</a>.</div></footer>
 </body>
 </html>
 `;
@@ -147,7 +147,7 @@ if (PLAN_H.length) {      // la page qui rassemble les recits
   const tous = [...PLAN, ...PLAN_H], uniques = new Set(tous.flatMap((q) => (TEXTES.find((x) => x.id === q.id)?.sources || []).map((s) => s.url)));
   const t = { titre_seo: 'Sources des textes sur Hell-Bourg et Salazie', description: 'Toutes les sources consultées pour rédiger les pages de ce site sur Hell-Bourg et le cirque de Salazie, classées page par page.',
     chapo: `Les textes de ce site ont été rédigés à partir de ${uniques.size} pages publiques, consultées en ${maj}, puis relus fait par fait. Les voici, classées par page.`, sections: [], sources: [] };
-  const corps = `<p>Chaque texte a été écrit pour ce site, sans reprendre les phrases des sources. Un fait qui n’était pas confirmé par deux sources a été retiré ; quand les sources se contredisent, la page le dit. Les légendes sont racontées comme des légendes. Une erreur ? Les textes se corrigent : écrivez à l’auteur depuis la page des <a href="/credits">crédits</a>.</p>
+  const corps = `<p>Chaque texte a été écrit pour ce site, sans reprendre les phrases des sources. Un fait qui n’était pas confirmé par deux sources a été retiré ; quand les sources se contredisent, la page le dit. Les légendes sont racontées comme des légendes. Une erreur ? Les textes se corrigent : signalez-la sur <a href="https://github.com/newBie974/hell-bourg/issues" rel="noopener">GitHub</a> ou écrivez à l’auteur depuis la page des <a href="/credits">crédits</a>.</p>
 <p>Les données du village en 3D (plan, relief, textures, sons) ont leurs propres sources et licences, détaillées dans les <a href="/credits">crédits</a>.</p>
 ${tous.map((q) => { const x = TEXTES.find((y) => y.id === q.id); return x?.sources?.length ? `<section class="sources"><h2><a href="/${q.chemin}">${typo(q.nom)}</a></h2><ul>${x.sources.map((s) => `<li><a href="${ech(s.url)}" rel="nofollow noopener">${typo(s.titre)}</a></li>`).join('')}</ul></section>` : ''; }).join('\n')}`;
   const h = page(SRC, t).replace(/<figure>.*?<\/figure>\n?/s, '').replace('<section class="jeu">', corps + '\n<section class="jeu">');
@@ -183,6 +183,7 @@ ${PLAN.filter((p) => p.genre !== 'village').map(ligne).join('\n')}
 ${PLAN_H.length ? `## Légendes et histoires\n\n${PLAN_H.map(ligne).join('\n')}\n\n` : ''}## Optional
 
 - [Sources des textes, page par page](${SITE}/sources)
+- [Code source (GitHub)](https://github.com/newBie974/hell-bourg)
 - [Crédits et sources des données](${SITE}/credits): licences, auteurs des modèles et textures, ce qui est réel et ce qui est généré
 - [Plan du site](${SITE}/sitemap.xml)
 `);
