@@ -6,7 +6,7 @@ export const SOUVENIRS = [
   { id: 'feu', titre: 'Le feu de bois', texte: 'Elle cuisinait au feu de bois. Un carry poulet, un rôti de porc. Ça prenait le temps qu’il fallait.' },
   { id: 'grains', titre: 'Les grains', texte: 'Des lentilles de Cilaos ou des grains rouges. Il y en avait toujours assez pour tout le monde.' },
   { id: 'mercredi', titre: 'Le mercredi', texte: 'Le mercredi, c’était des pâtes au beurre, pour nous, ses petits-enfants.' },
-  { id: 'chaises', titre: 'Les chaises', texte: 'La maison était petite. On y tenait tous. Elle nous a appris que la famille, c’est important.' },
+  { id: 'chaises', titre: 'Les chaises', texte: 'Elle a élevé ses cinq enfants dans l’amour. La maison était petite, on y tenait tous. La famille, c’est important.' },
   { id: 'jouets', titre: 'Les petits-enfants', texte: 'Elle nous aimait avant tout le reste.' },
   { id: 'terre', titre: 'La terre', texte: 'Elle travaillait souvent la terre, toujours à faire quelque chose. Sa petite pelle au manche de bois.' },
   { id: 'chapelet', titre: 'Le chapelet', texte: 'Elle priait tous les jours, son chapelet entre les doigts. Elle nous a appris qu’il faut pardonner.' },
