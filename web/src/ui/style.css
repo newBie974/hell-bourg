@@ -327,3 +327,4 @@ html.visite #hud, html.visite #touch, html.visite #souv { display:none !importan
 @keyframes gen-vient { from { opacity:0; visibility:visible; } to { opacity:1; visibility:visible; } }
 @media (max-height:480px) { .gen { margin-bottom:.5rem; } :is(#fin, #visite .fin) .gen p { margin-bottom:.35rem; } :is(#fin, #visite .fin) .gen .gh { margin-bottom:.5rem; } #fin { padding-bottom:7vh; } }
 @media (prefers-reduced-motion: reduce) { :is(#fin.vu, #visite.fini) .g1 { animation:none; opacity:0; } :is(#fin.vu, #visite.fini) :is(.g2, .ga, .gb) { animation:none; opacity:1; visibility:visible; } }
+:is(#fin, #visite .fin) .gen .gv { font:normal clamp(1rem, 2.2vw, 1.15rem)/1.5 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; margin-bottom:.45rem; }
