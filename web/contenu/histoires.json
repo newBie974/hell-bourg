@@ -1,0 +1,920 @@
+{
+ "pages": [
+  {
+   "id": "voile-de-la-mariee",
+   "nom": "La légende du Voile de la Mariée",
+   "nature": "légende",
+   "titre_seo": "Voile de la Mariée à Salazie : la légende de la cascade",
+   "description": "Une mariée en fuite, un voile accroché au rempart, les larmes d'un père : la légende de la cascade du Voile de la Mariée, sur la route d'Hell-Bourg.",
+   "chapo": "Sur la route qui monte du bourg de Salazie vers Hell-Bourg, une cascade descend le rempart en longs filets blancs. On raconte qu'elle est née d'un mariage interdit et du chagrin d'un père.",
+   "sections": [
+    {
+     "titre": "La légende",
+     "paragraphes": [
+      "On raconte qu'autrefois, à Salazie, un père veillait de très près sur sa fille. Dans plusieurs versions, il s'appelle monsieur Armand et sa fille Amanda. La jeune fille s'éprend du jardinier de la maison, que ces récits nomment Henrio. Le père refuse cette union, renvoie le jeune homme et enferme sa fille.",
+      "Amanda s'échappe. Le couple se marie en secret, de bon matin, dans une église. Le père trouve la chambre vide, court jusqu'à l'église et surgit devant l'autel, un sabre à la main selon certains conteurs. Les mariés s'enfuient vers la montagne. Dans sa course, la jeune femme glisse et tombe dans le précipice. Il ne reste d'elle que son voile, accroché à la paroi.",
+      "Le père comprend alors ce qu'il a provoqué. Selon la légende, il pleure jour et nuit en haut du rempart, et ce sont ses larmes qui coulent depuis sur le voile de sa fille."
+     ]
+    },
+    {
+     "titre": "Un récit, plusieurs versions",
+     "paragraphes": [
+      "L'histoire change d'un conteur à l'autre. La version publiée par le site touristique de l'île inverse les conditions : un homme riche aime une jeune fille modeste, et c'est le père de celle-ci qui s'y oppose. Aucun prénom n'y figure.",
+      "Ailleurs, le jardinier Henrio est en réalité un propriétaire aisé, venu se faire embaucher sans dire qui il était. Cette version place le récit après l'abolition de l'esclavage en 1848, chez un petit propriétaire dont l'épouse, Amélia, lui a fait promettre avant de mourir de veiller sur leur fille. Le voile reste accroché tantôt au rocher, tantôt à une branche.",
+      "Il existe aussi une explication sans drame : l'eau tombait autrefois avec tant de force que sa vapeur faisait penser à un voile. Aucune des sources consultées ne rattache ces personnages à des personnes ayant existé."
+     ]
+    },
+    {
+     "titre": "La cascade réelle",
+     "paragraphes": [
+      "Le Voile de la Mariée n'est pas une chute unique. Ce sont plusieurs chutes qui descendent le rempart séparant le cirque de Salazie du plateau de la forêt de Bélouve. Le site se trouve à environ 500 mètres d'altitude.",
+      "Le haut de la paroi est souvent pris dans les nuages."
+     ]
+    },
+    {
+     "titre": "Où la voir",
+     "paragraphes": [
+      "La cascade se regarde depuis la route départementale 48, qui relie le bourg de Salazie à Hell-Bourg. Elle se trouve à la sortie du village de Salazie, peu avant l'embranchement vers Grand Îlet. Quelques places de stationnement permettent de s'arrêter au bord de la route.",
+      "En venant de la côte, on la voit donc avant d'arriver à Hell-Bourg. Un sentier s'approche du pied de la chute, mais les pierres y sont très glissantes et des fermetures ont été signalées : mieux vaut se renseigner sur place avant de s'y engager."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Commune",
+     "valeur": "Salazie, cirque de Salazie, La Réunion"
+    },
+    {
+     "label": "Altitude",
+     "valeur": "Environ 500 m"
+    },
+    {
+     "label": "Paroi",
+     "valeur": "Rempart entre le cirque et le plateau de Bélouve"
+    },
+    {
+     "label": "Point de vue",
+     "valeur": "Depuis la route D48 Salazie - Hell-Bourg, à la sortie du village de Salazie"
+    },
+    {
+     "label": "Nature du récit",
+     "valeur": "Légende, sans personnage historique identifié"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Île de La Réunion Tourisme (reunion.fr) - Voile de la Mariée waterfall: the legend of the star-crossed lovers",
+     "url": "https://en.reunion.fr/discover/stories-fables/the-voile-de-la-mariee-a-mysterious-waterfall/"
+    },
+    {
+     "titre": "Wikipédia - Voile de la Mariée (Salazie)",
+     "url": "https://fr.wikipedia.org/wiki/Voile_de_la_Mari%C3%A9e_(Salazie)"
+    },
+    {
+     "titre": "Wikipedia - Bridal Veil Falls (Salazie)",
+     "url": "https://en.wikipedia.org/wiki/Bridal_Veil_Falls_(Salazie)"
+    },
+    {
+     "titre": "Daily Geek Show - La légende de la cascade du Voile de la Mariée",
+     "url": "https://dailygeekshow.com/cascade-legende-reunion/"
+    },
+    {
+     "titre": "VVA Nature - Le Voile de la Mariée à Salazie : histoire, légende et beauté naturelle",
+     "url": "https://vvanat.fr/blog/sur-la-route-du-voile-salazie/"
+    },
+    {
+     "titre": "Visorando - Le Voile de la Mariée au départ de Salazie",
+     "url": "https://www.visorando.com/randonnee-le-voile-de-la-mariee-au-depart-de-salaz/"
+    },
+    {
+     "titre": "Routard - Grand-Îlet (cirque de Salazie)",
+     "url": "https://www.routard.com/fr/guide/afrique/reunion/cirques-et-hautes-plaines/cirque-de-salazie/grand-ilet"
+    }
+   ],
+   "incertitudes": [
+    "Embranchement vers Grand Îlet : confirmé par vvanat.fr (page lue) et par un extrait de moteur de recherche citant un guide (Lonely Planet), dont la page elle-même n'a pas pu être ouverte (erreur 403).",
+    "Distance « environ 1 km après le village de Salazie » : une seule source (vvanat.fr), retirée du texte.",
+    "Variation du débit selon la saison : une seule source (vvanat.fr), retirée du texte.",
+    "Hauteur de la chute : aucune source lue ne donne de chiffre fiable. Largeur d'environ 100 m : une seule source lue (vvanat.fr), non reprise.",
+    "Prénoms Armand, Amanda, Henrio, Amélia : présents sur des sites de vulgarisation (Daily Geek Show, vvanat.fr), absents de la version de reunion.fr. Origine écrite de ces prénoms non identifiée. Amélia et la date de 1848 ne figurent que chez Daily Geek Show.",
+    "Sabre : présent chez reunion.fr et vvanat.fr, absent chez Daily Geek Show.",
+    "Arrêté municipal d'octobre 2014 interdisant le sentier d'accès au pied de la cascade : une seule source (vvanat.fr). Les fermetures évoquées par Visorando proviennent d'avis de randonneurs (mai 2024, avril 2025). Etat actuel du sentier non vérifié.",
+    "Résurgences et aquifère perché (fiche HAL hal-01588898) : document non lu, rien n'en est repris.",
+    "La page française de reunion.fr n'a pas été trouvée ; c'est la version anglaise qui a été lue."
+   ]
+  },
+  {
+   "id": "heva-et-anchaing",
+   "nom": "Héva et Anchaing",
+   "nature": "légende",
+   "titre_seo": "Héva et Anchaing : la légende des marrons de Salazie",
+   "description": "Un couple d'esclaves en fuite réfugié sur un piton de Salazie : la légende d'Héva et Anchaing, ses variantes et ce qu'en disent les historiens.",
+   "chapo": "Un piton du cirque de Salazie porte le nom d'un esclave en fuite, Anchaing, que la tradition fait vivre là-haut avec sa compagne Héva. Le récit est une légende, mais il parle d'une réalité : le marronnage, la fuite des esclaves vers les montagnes.",
+   "sections": [
+    {
+     "titre": "La légende",
+     "paragraphes": [
+      "On raconte qu'au temps de l'esclavage, Anchaing aimait une jeune esclave nommée Héva. Leur maître était brutal. Pour la mettre à l'abri, Anchaing s'enfuit avec elle vers l'intérieur de l'île. Ils grimpent au sommet d'un piton du cirque de Salazie que l'on croyait inaccessible. Dans une autre version, Héva s'enfuit seule après avoir été fouettée, et c'est Anchaing, déjà installé sur le piton, qui la recueille.",
+      "Là-haut, la vie est rude mais libre. Selon la tradition orale, Anchaing cultive un champ et trouve sur place du miel et des palmistes. Héva fabrique des vêtements avec de l'écorce pour habiller leurs enfants. Les versions parlent de sept enfants, ou de huit filles.",
+      "Comme tous les marrons, ils sont recherchés. Un chasseur d'esclaves finit par retrouver leur trace. Une version diffusée aujourd'hui l'appelle Bronchard."
+     ]
+    },
+    {
+     "titre": "Plusieurs fins",
+     "paragraphes": [
+      "La suite dépend de qui raconte. Dans une version, le chasseur capture toute la famille et la ramène en servitude. Dans une autre, le maître est mort entre-temps et sa fille leur rend la liberté. Ailleurs, Anchaing est tué et Héva retourne en esclavage avec ses enfants. Une variante précise que c'est la fumée d'un feu allumé sur le piton qui les a trahis.",
+      "Dans une dernière version, Anchaing attire les chasseurs, puis saute du haut du piton plutôt que de se rendre. Il se change alors en papangue, un rapace de La Réunion."
+     ]
+    },
+    {
+     "titre": "Ce que disent les textes et l'histoire",
+     "paragraphes": [
+      "Aucun document d'archives ne mentionne ce couple. Le premier grand texte est un poème d'Auguste Lacaussade, dans Les Salaziennes (1839) : il y montre un fugitif seul sur son piton et en fait un héros de la liberté. Héva n'y apparaît pas. Eugène Dayot évoque aussi Anchaing dans Bourbon pittoresque, roman inachevé paru en feuilleton dans les années 1840 et raconté surtout du point de vue des chasseurs. Auguste Vinson lui consacre un livre en 1888. Dans le résumé que l'historien Prosper Ève tire de ces auteurs, le chasseur est François Mussard et la famille finit libre.",
+      "Le marronnage, lui, est bien attesté. Des esclaves, en majorité malgaches au XVIIIe siècle, ont fui vers les Hauts, et des détachements de chasseurs étaient envoyés à leur poursuite. François Mussard, chef de détachement du XVIIIe siècle, figure dans les archives. Plusieurs sommets de l'île portent des noms de marrons."
+     ]
+    },
+    {
+     "titre": "Sur place",
+     "paragraphes": [
+      "À Hell-Bourg, une statue d'Héva en pierre, œuvre du sculpteur réunionnais Gilbert Clain, se dresse sur la place du village, au milieu d'un bassin. À Grand Îlet, une statue d'Anchaing du même sculpteur est installée entre l'église et la mairie. Une troisième sculpture, Héva et l'enfant, se trouve au pont de l'Escalier. Le piton d'Anchaing, environ 1 350 mètres, s'élève au centre du cirque ; un sentier raide mène à son sommet."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Nature du récit",
+     "valeur": "Légende ; aucun document d'archives ne mentionne le couple"
+    },
+    {
+     "label": "Premier texte littéraire",
+     "valeur": "Auguste Lacaussade, Les Salaziennes, 1839"
+    },
+    {
+     "label": "Piton d'Anchaing",
+     "valeur": "Sommet du cirque de Salazie, environ 1 350 m"
+    },
+    {
+     "label": "Statue d'Héva",
+     "valeur": "Place d'Hell-Bourg, par Gilbert Clain"
+    },
+    {
+     "label": "Statue d'Anchaing",
+     "valeur": "Grand Îlet, par Gilbert Clain, inaugurée en 2016"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Wikipédia - Anchaing",
+     "url": "https://fr.wikipedia.org/wiki/Anchaing"
+    },
+    {
+     "titre": "Prosper Ève - Le marronnage à Bourbon / La Réunion (Portail esclavage Réunion, PDF)",
+     "url": "https://www.portail-esclavage-reunion.fr/wp-content/uploads/2024/03/Le-marronnage-a-Bourbon-La-Reunion.pdf"
+    },
+    {
+     "titre": "Marie-Ange Payet - Women fugitives in Reunion (Portail esclavage Réunion)",
+     "url": "https://www.portail-esclavage-reunion.fr/en/documentaires/slavery/resistance-to-slavery/women-fugitives-in-reunion/"
+    },
+    {
+     "titre": "Carpanin Marimoutou - The literature of slavery and maroonage on Reunion Island (Portail esclavage Réunion)",
+     "url": "https://portail-esclavage-reunion.fr/en/documentaires/memory-of-slavery/artistic-works/the-literature-of-slavery-and-maroonage-on-reunion-island"
+    },
+    {
+     "titre": "Wikisource - Auguste Lacaussade, Les Salaziennes, cinquième Salazienne : Le lac des gouyaviers et le Piton d'Anchaine",
+     "url": "https://fr.wikisource.org/wiki/Les_Salaziennes/05"
+    },
+    {
+     "titre": "Wikipédia - Bourbon pittoresque",
+     "url": "https://fr.wikipedia.org/wiki/Bourbon_pittoresque"
+    },
+    {
+     "titre": "Wikipédia - François Mussard",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mussard"
+    },
+    {
+     "titre": "Wikipédia - Marronnage à Bourbon",
+     "url": "https://fr.wikipedia.org/wiki/Marronnage_%C3%A0_Bourbon"
+    },
+    {
+     "titre": "Wikipédia - Piton d'Anchaing",
+     "url": "https://fr.wikipedia.org/wiki/Piton_d%27Anchaing"
+    },
+    {
+     "titre": "Wikipédia - Hell-Bourg",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Portail esclavage Réunion - Lieu de mémoire : Héva (Hell-Bourg)",
+     "url": "https://portail-esclavage-reunion.fr/en/lieux-de-memoire/heva"
+    },
+    {
+     "titre": "Fondation pour la mémoire de l'esclavage - Statue d'Héva",
+     "url": "https://memoire-esclavage.org/statue-dheva"
+    },
+    {
+     "titre": "Portail esclavage Réunion - Lieu de mémoire : Anchaing (Grand Îlet)",
+     "url": "https://www.portail-esclavage-reunion.fr/en/lieux-de-memoire/Anchaing/"
+    },
+    {
+     "titre": "Portail esclavage Réunion - Lieu de mémoire : Héva et l'enfant (pont de l'Escalier)",
+     "url": "https://www.portail-esclavage-reunion.fr/en/lieux-de-memoire/heva-and-the-child/"
+    },
+    {
+     "titre": "Journal.re - Anchaing et Héva, les amants marrons du Piton de Salazie",
+     "url": "https://www.journal.re/histoire/anchaing-et-heva-les-amants-marrons-du-piton-de-salazie.html"
+    },
+    {
+     "titre": "Nofi - Anchaing and Héva: the odyssey of a marron love",
+     "url": "https://www.nofi.media/en/2025/05/anchaing-heva-the-odyssey-of-marron/95074"
+    },
+    {
+     "titre": "Wikipédia - Gilbert Clain",
+     "url": "https://fr.wikipedia.org/wiki/Gilbert_Clain"
+    },
+    {
+     "titre": "Decathlon Outdoor - Randonnées dans le cirque de Salazie",
+     "url": "https://www.decathlon-outdoor.com/fr-fr/inspire/france/randonnee-cirque-de-salazie-la-reunion"
+    }
+   ],
+   "incertitudes": [
+    "Nom du chasseur : « Bronchard » vient de Wikipédia, de Nofi et de Journal.re, sites grand public qui peuvent dépendre les uns des autres. Chez Prosper Ève, le chasseur est François Mussard, et « le Bronchard » désigne un sommet de Mafate. Selon Wikipédia (Bourbon pittoresque), chez Dayot c'est le vieux Touchard qui tue Anchaing. Aucune source savante lue ne confirme un chasseur nommé Bronchard.",
+    "Date de Bourbon pittoresque : début 1848 selon Prosper Ève et Carpanin Marimoutou, 1844 ou 1843-1848 selon Wikipédia. Le texte dit « années 1840 ». Le roman de Dayot n'a pas été lu directement.",
+    "Vinson : titre donné « Salazie ou le Piton d'Anchaine » (Delagrave, 1888) par Wikipédia et la bibliographie d'Ève ; Marie-Ange Payet donne 1833, date isolée. Journal.re affirme que Vinson est le premier à nommer Héva : une seule source, non repris.",
+    "Version Mussard : Ève la rapporte dans un passage qui cite ensemble Dayot, Vinson et Leal, sans dire lequel la raconte. Elle inclut un épisode avec le naturaliste Commerson (outils et sauf-conduit), non repris faute de recoupement.",
+    "Ève signale en note un esclave malgache nommé Anchengue recensé en 1751 à Sainte-Suzanne (ADR, C°976). Source unique, et rien ne le relie au personnage de la légende : non repris.",
+    "Nombre d'enfants : sept (Ève), huit filles mariées à des chefs marrons (Payet), sept ou huit filles (Journal.re). Origine malgache d'Anchaing : affirmée par plusieurs sources, mais légendaire ; origine d'Héva inconnue.",
+    "Altitude du piton : 1 351 m (Wikipédia, article Anchaing), 1 356 m (Wikipédia, article Piton d'Anchaing, d'après l'IGN), 1 352 m (Decathlon). Arrondi à environ 1 350 m.",
+    "Dates des statues : Héva à Hell-Bourg en 2000 selon le Portail esclavage Réunion et la Fondation pour la mémoire de l'esclavage, mais Journal.re date les trois statues de 2016 ; date non reprise. Héva et l'enfant : créée en 1999, installée en 2008-2009 selon le portail seul. Anchaing : 20 décembre 2016 selon le portail, 2016 selon Wikipédia.",
+    "Matériau : pierre (portail), basalte (Fondation pour la mémoire de l'esclavage), bronze (Nofi, isolé). « Pierre » a été retenu.",
+    "La statue d'Héva tournée vers Grand Îlet et la localisation du pont de l'Escalier « à l'entrée de Salazie » ne figurent que sur le portail : retirées du texte.",
+    "Rémunération des détachements (soldes et primes par marron repris) : détaillée par Ève seul ; le texte dit seulement que des détachements étaient envoyés à leur poursuite.",
+    "Point de départ du sentier du piton d'Anchaing (Îlet à Vidot) : une seule source lue (Decathlon), non repris.",
+    "Variante de la tradition orale rapportée par Ève : Anchaing se serait livré avec les siens huit ans après l'abolition. Non reprise, car isolée et incohérente avec les autres versions."
+   ]
+  },
+  {
+   "id": "zitte",
+   "nom": "Zitte, le bandit enterré à Hell-Bourg",
+   "nature": "histoire",
+   "titre_seo": "Zitte, le bandit enterré à Hell-Bourg (Salazie)",
+   "description": "Volcenay Zitte, bandit des Hauts mort vers 1919, repose au cimetière de Hell-Bourg. Ce que disent les sources, et ce qui relève de la rumeur.",
+   "chapo": "Au cimetière de Hell-Bourg, une grosse pierre surmontée d'une croix marque la tombe de Volcenay Zitte, bandit des Hauts mort vers 1919 ou 1920. Son histoire tient pour une part aux faits, pour une autre à ce que l'on se raconte depuis un siècle.",
+   "sections": [
+    {
+     "titre": "Un bandit des Hauts",
+     "paragraphes": [
+      "Vers 1919 ou 1920, selon les récits, un homme nommé Volcenay Zitte fait peur dans les Hauts de l'île. On lui attribue des vols, des incendies de cases et des meurtres, surtout dans les hauts de Saint-Paul. Certains textes citent aussi La Possession et Saint-Denis. L'île se souvenait encore de Sitarane, guillotiné en 1911, et la peur s'installe vite.",
+      "Il faut le dire clairement : les textes accessibles aujourd'hui reposent sur des témoignages recueillis longtemps après les faits et sur des ouvrages de patrimoine. Aucun de ceux que nous avons lus ne cite un jugement ou un journal de l'époque. Le détail de ses actes reste donc celui de la mémoire orale."
+     ]
+    },
+    {
+     "titre": "L'embuscade de Marla",
+     "paragraphes": [
+      "Traqué, Zitte se cache dans les cirques. Il a une sœur à Marla, dans Mafate, et vient la voir de nuit. Les récits s'accordent sur la suite : les gendarmes l'apprennent, la sœur accepte de les aider et une embuscade est montée chez elle. Des coups de feu partent, une balle atteint Zitte au ventre.",
+      "On l'emporte sur un brancard par les sentiers, en direction de Salazie. Là, les versions divergent. On raconte qu'il a tenté de faire basculer le brancard pour entraîner ses porteurs dans le vide, puis qu'il a aggravé lui-même sa blessure. Pour les uns, il meurt à Grand Sable. Un autre récit le fait arriver vivant à Salazie, où il meurt."
+     ]
+    },
+    {
+     "titre": "Le corps ici, la tête à Saint-Denis",
+     "paragraphes": [
+      "Le corps est autopsié, puis enterré au cimetière de Hell-Bourg. La tête, elle, est séparée du corps et envoyée à Saint-Denis pour que l'identité soit confirmée. Plusieurs textes affirment qu'elle a été enterrée près du cimetière de l'Est, dans l'espace réservé aux condamnés. L'auteur qui a recueilli les témoignages rapporte seulement qu'on la dit enterrée à Saint-Denis, sans que l'on sache à quel endroit.",
+      "De cette séparation est née une légende : on dit que l'âme de Zitte erre tant que sa tête n'a pas rejoint son corps. Un récit, donné par une seule source, veut aussi que les sentinelles qui veillaient le mort à la mairie de Salazie, trompées par l'ombre d'une branche que le vent faisait bouger, aient tiré sur le corps couvert d'un drap. Aujourd'hui encore, des offrandes sont parfois déposées sur la tombe : un verre de rhum, des cigarettes, de l'encens. L'historien Prosper Ève, cité par l'un de ces textes, rapproche ces croyances du culte des ancêtres."
+     ]
+    },
+    {
+     "titre": "Sur place",
+     "paragraphes": [
+      "La tombe se trouve dans le cimetière de Hell-Bourg, dans le village même. C'est une grosse pierre surmontée d'une croix. Le poète Auguste Lacaussade repose dans le même cimetière. Le lieu reste un cimetière où des familles viennent se recueillir : on y passe en silence, et on ne touche pas à ce qui est déposé."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Nom",
+     "valeur": "Volcenay Zitte"
+    },
+    {
+     "label": "Époque",
+     "valeur": "1919 ou 1920 selon les sources"
+    },
+    {
+     "label": "Arrestation",
+     "valeur": "Embuscade chez sa sœur à Marla (Mafate), blessé d'une balle au ventre"
+    },
+    {
+     "label": "Sépulture du corps",
+     "valeur": "Cimetière de Hell-Bourg, sous une grosse pierre surmontée d'une croix"
+    },
+    {
+     "label": "Tête",
+     "valeur": "Envoyée à Saint-Denis pour identification"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "7 Lames la Mer, « Volcenay Zitte, le corps à Salazie, la tête à Saint-Denis » (Jean-Claude Legros, d'après le Mémorial de La Réunion)",
+     "url": "https://7lameslamer.net/volcenay-zitte-le-corps-a-salazie-1125/"
+    },
+    {
+     "titre": "DPR974, « Histoire du bandit Zitte » (d'après Prosper Ève et Le Patrimoine des communes de La Réunion, Flohic)",
+     "url": "https://dpr974.wordpress.com/2011/10/29/histoire-du-bandit-zitte/"
+    },
+    {
+     "titre": "Office de tourisme de l'Est, « Ces personnalités qui ont marqué l'histoire de l'Est de La Réunion »",
+     "url": "https://www.reunionest.fr/blog/2023/11/29/ces-personnalites-qui-ont-marque-lhistoire-de-lest-de-la-reunion"
+    },
+    {
+     "titre": "Vivre La Réunion, « Cimetière paysager d'Hell-Bourg »",
+     "url": "https://vivrelareunion.com/explorer/cimetiere-paysager-dhell-bourg/"
+    },
+    {
+     "titre": "Blog Marc et Sylvie, « Hell-Bourg, cimetière paysager »",
+     "url": "https://marcetsylvie.canalblog.com/2025/10/hell-bourg-ile-de-la-reunion-cimetiere-paysager.html"
+    },
+    {
+     "titre": "Wikipédia, « Sitarane » (exécution le 20 juin 1911)",
+     "url": "https://fr.wikipedia.org/wiki/Sitarane"
+    }
+   ],
+   "incertitudes": [
+    "Aucune source primaire (presse de 1919-1920, archives judiciaires ou de gendarmerie, état civil) n'a été trouvée en ligne : tout repose sur des témoignages oraux tardifs (7 Lames la Mer, qui renvoie au Mémorial de La Réunion) et sur des ouvrages de patrimoine repris par les sites touristiques. La page de l'office de tourisme et les blogs reprennent visiblement le même texte que DPR974 : ce ne sont pas des recoupements indépendants.",
+    "Date : 1919 pour DPR974 et l'office de tourisme, « vers 1920 » pour 7 Lames la Mer. Aucune date de naissance ni de mort précise.",
+    "Lieux des méfaits : les hauts de Saint-Paul sont cités par les deux familles de sources ; La Possession et Saint-Denis seulement par DPR974 et ses reprises. 7 Lames la Mer cite aussi Saint-Gilles, Marla et Grand Îlet.",
+    "Viol : un seul cas, rapporté par un seul témoignage oral (7 Lames la Mer). Retiré du texte.",
+    "Lieu de la mort : Grand Sable (DPR974, office de tourisme) ou arrivée vivant à Salazie (7 Lames la Mer). Le geste par lequel il se serait donné la mort n'est rapporté que par tradition orale ; il est formulé sobrement.",
+    "Noms des victimes, du garde forestier et du médecin : donnés par une seule source (7 Lames la Mer), donc non repris dans le texte.",
+    "Sort de la tête : espace des condamnés près du cimetière de l'Est à Saint-Denis selon DPR974 et l'office de tourisme ; 7 Lames la Mer dit seulement qu'elle serait enterrée à Saint-Denis, sans lieu connu.",
+    "Sentinelles tirant sur le corps à la mairie de Salazie : une seule source (7 Lames la Mer). Présenté comme un récit.",
+    "Aspect de la tombe : « pierre blanche » pour Vivre La Réunion seulement ; « croix imposante » pour DPR974. Couleur et taille de la croix retirées. Emplacement exact (« à gauche, juste derrière la croix centrale ») : 7 Lames la Mer seulement, retiré du texte ; à vérifier sur place.",
+    "Proximité avec la tombe de Lacaussade : une seule source (Vivre La Réunion). Le texte dit seulement que les deux tombes sont dans le même cimetière.",
+    "Origine de Zitte (Bellemène) : une seule source ; non reprise."
+   ]
+  },
+  {
+   "id": "lacaussade",
+   "nom": "Auguste Lacaussade, le poète revenu à Salazie",
+   "nature": "histoire",
+   "titre_seo": "Auguste Lacaussade, le poète revenu à Salazie",
+   "description": "Né à Saint-Denis en 1815, mort à Paris en 1897, le poète des Salaziennes repose depuis 2006 au cimetière de Hell-Bourg, sur son île natale.",
+   "chapo": "Auguste Lacaussade a donné à son premier recueil le nom du cirque de Salazie, puis il a passé l'essentiel de sa vie en France hexagonale. Plus d'un siècle après sa mort, ses restes ont été ramenés au cimetière de Hell-Bourg.",
+   "sections": [
+    {
+     "titre": "Un enfant de Bourbon tenu à l'écart",
+     "paragraphes": [
+      "Auguste Lacaussade naît à Saint-Denis le 8 février 1815. Son père est un avocat d'origine bordelaise. Sa mère, métisse, est une ancienne esclave affranchie. Les parents ne sont pas mariés et, dans la colonie esclavagiste, cette naissance ferme des portes : le Collège royal refuse l'enfant.",
+      "À dix ans, il part étudier à Nantes. Un autre Réunionnais, Leconte de Lisle, l'y rejoindra quelques années plus tard. Lacaussade revient dans l'île après ses études, mais il n'y trouve pas sa place et repart pour la France."
+     ]
+    },
+    {
+     "titre": "Le poète et l'abolitionniste",
+     "paragraphes": [
+      "En 1839 paraît son premier recueil, Les Salaziennes, qui porte le nom du cirque. Installé à Paris, il traduit en 1842 les poèmes d'Ossian, publiés au siècle précédent par l'Écossais James Macpherson. À partir de 1844, il est le secrétaire du critique Sainte-Beuve.",
+      "Il se rapproche des abolitionnistes réunis autour de Victor Schœlcher et écrit contre l'esclavage. Il accueille favorablement la révolution de 1848. L'abolition, décrétée le 27 avril 1848, s'applique à La Réunion le 20 décembre de la même année. Son recueil Poèmes et paysages paraît en 1852. Il lui vaut le prix Bordin en 1862."
+     ]
+    },
+    {
+     "titre": "De Paris à Hell-Bourg",
+     "paragraphes": [
+      "Sous le Second Empire, Lacaussade dirige des revues. En 1872, il devient bibliothécaire du Sénat et le reste jusqu'à la fin de sa vie. Il meurt à Paris le 31 juillet 1897, à 82 ans. On l'enterre au cimetière du Montparnasse.",
+      "Dans un poème intitulé La Mer, il avait dit son souhait de reposer sur sa terre natale. Ce vœu a été exaucé en février 2006 : ses restes ont quitté Montparnasse pour le cimetière de Hell-Bourg, dans le cirque qui avait donné son titre à son premier recueil.",
+      "Le cimetière abriterait aussi la tombe d'un William Falconer, présenté comme un poète écossais et un ami de Lacaussade, qui a dédié un poème à sa mémoire. L'identité de cet homme n'est pas établie. Le poète écossais connu sous ce nom a disparu en mer vers 1769 ou 1770, bien avant la naissance de Lacaussade : il ne peut donc pas être l'ami en question, et l'on sait peu de chose sur celui qui reposerait ici."
+     ]
+    },
+    {
+     "titre": "Sur place",
+     "paragraphes": [
+      "La tombe d'Auguste Lacaussade se trouve dans le cimetière de Hell-Bourg, dans le village même. C'est une sépulture simple. Celle du bandit Zitte se trouve dans le même cimetière. Le lieu sert au recueillement des familles du village : on le visite avec discrétion."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Naissance",
+     "valeur": "8 février 1815, Saint-Denis (île Bourbon)"
+    },
+    {
+     "label": "Premier recueil",
+     "valeur": "Les Salaziennes, 1839"
+    },
+    {
+     "label": "À Paris",
+     "valeur": "Traducteur d'Ossian (1842), secrétaire de Sainte-Beuve à partir de 1844, bibliothécaire du Sénat à partir de 1872"
+    },
+    {
+     "label": "Distinction",
+     "valeur": "Prix Bordin en 1862 pour Poèmes et paysages (paru en 1852)"
+    },
+    {
+     "label": "Décès",
+     "valeur": "31 juillet 1897 à Paris, inhumé au cimetière du Montparnasse"
+    },
+    {
+     "label": "Retour",
+     "valeur": "Restes transférés au cimetière de Hell-Bourg en février 2006"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Wikipédia, « Auguste Lacaussade »",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Lacaussade"
+    },
+    {
+     "titre": "Fondation pour la mémoire de l'esclavage, biographie « Lacaussade Auguste »",
+     "url": "https://memoire-esclavage.org/biographies/lacaussade-auguste"
+    },
+    {
+     "titre": "Wikipédia, « Hell-Bourg » (section cimetière)",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Office de tourisme de l'Est, « Ces personnalités qui ont marqué l'histoire de l'Est de La Réunion »",
+     "url": "https://www.reunionest.fr/blog/2023/11/29/ces-personnalites-qui-ont-marque-lhistoire-de-lest-de-la-reunion"
+    },
+    {
+     "titre": "Wikisource, « Ossian, Œuvres complètes », traduction d'Auguste Lacaussade, Delloye, 1842",
+     "url": "https://fr.wikisource.org/wiki/Ossian_(Lacaussade)"
+    },
+    {
+     "titre": "Poetica, « Biographie d'Auguste Lacaussade »",
+     "url": "https://www.poetica.fr/biographie-auguste-lacaussade/"
+    },
+    {
+     "titre": "Françoise Gomarin, « Hommes célèbres de la Réunion (1) : Lacaussade »",
+     "url": "https://www.francoisegomarin.fr/2012/10/09/hommes-celebres-de-la-reunion-1/"
+    },
+    {
+     "titre": "Wikipédia, Oracle, semaine 46 de 2005 (discussion sur l'identité de William Falconer)",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Oracle/semaine_46_2005"
+    },
+    {
+     "titre": "Vivre La Réunion, « Cimetière paysager d'Hell-Bourg »",
+     "url": "https://vivrelareunion.com/explorer/cimetiere-paysager-dhell-bourg/"
+    },
+    {
+     "titre": "Blog Marc et Sylvie, « Hell-Bourg, cimetière paysager »",
+     "url": "https://marcetsylvie.canalblog.com/2025/10/hell-bourg-ile-de-la-reunion-cimetiere-paysager.html"
+    },
+    {
+     "titre": "Wikipedia (en), « Prix Bordin » (lauréats de l'Académie française, 1862)",
+     "url": "https://en.wikipedia.org/wiki/Prix_Bordin"
+    },
+    {
+     "titre": "Wikipedia (en), « William Falconer (poet) »",
+     "url": "https://en.wikipedia.org/wiki/William_Falconer_(poet)"
+    }
+   ],
+   "incertitudes": [
+    "Année de naissance : 1815 pour toutes les sources lues ; une brochure du Sénat, non ouverte, donnerait 1817.",
+    "Jour exact de l'inhumation à Hell-Bourg : 8 février 2006 selon la page Wikipédia de Hell-Bourg et un blog ; un article de Témoignages, non consulté, annoncerait le 18 février 2006. Le texte dit seulement « février 2006 ». Certaines sources parlent de « cendres », d'autres de « restes » ou de « dépouille ».",
+    "Bibliothécaire du Sénat : 1872 selon Wikipédia et le blog de Françoise Gomarin ; la Fondation pour la mémoire de l'esclavage mentionne d'abord, en 1870, la bibliothèque du ministère de l'Instruction publique. Qu'il ait gardé ce poste jusqu'à sa mort vient de Poetica.",
+    "Prix Bordin : 1862 selon Wikipédia et Poetica ; rattaché à Poèmes et paysages par la liste Wikipédia du prix et par le blog de Françoise Gomarin. Le palmarès 1862 de l'Académie française (PDF) n'a pas pu être lu.",
+    "Leconte de Lisle à Nantes : Wikipédia et un blog qui en dépend probablement. Recoupement faible.",
+    "Poème La Mer et vœu d'être enterré dans l'île : les deux pages Wikipédia et un blog ; le poème lui-même n'a pas été lu en entier.",
+    "William Falconer : son identité, ses dates et son amitié avec Lacaussade ne sont pas établies. Une discussion entre contributeurs de Wikipédia évoque un poème de Lacaussade dédié à sa mémoire (« Une voix lointaine »), un décès en 1852 d'après un article de presse non retrouvé, et qualifie la tombe de « supposée ». À ne pas présenter comme un fait.",
+    "Contenu de Poèmes et paysages (condamnation de l'esclavage et du racisme) : non vérifié dans les sources relues, retiré.",
+    "Statut de la mère : « affranchie » ou « ancienne esclave » selon la Fondation pour la mémoire de l'esclavage, Poetica et l'office de tourisme ; un blog la dit « métisse libre ». Son nom varie selon les sources : non repris.",
+    "Non repris faute de recoupement : la dédicace des Salaziennes, la signature d'un texte collectif de jeunes créoles en 1848 (Fondation seule), le titre des revues dirigées (Revue européenne pour Wikipédia, autre titre pour un blog), la Légion d'honneur et le prix Maillé-Latour-Landry (Wikipédia seule), la proximité exacte avec la tombe de Zitte (une seule source), la date de création du cimetière."
+   ]
+  },
+  {
+   "id": "cyclone-1948",
+   "nom": "Le cyclone de 1948",
+   "nature": "histoire",
+   "titre_seo": "Cyclone de 1948 à Hell-Bourg : la fin des thermes",
+   "description": "Janvier 1948 : un cyclone fait 165 morts à La Réunion. À Hell-Bourg, un éboulement ensevelit les sources thermales et met fin aux cures.",
+   "chapo": "Fin janvier 1948, La Réunion subit un cyclone qui fait 165 morts, un bilan qu'aucun autre n'a atteint depuis sur l'île. À Hell-Bourg, il emporte ce qui avait fait naître le village : les sources thermales.",
+   "sections": [
+    {
+     "titre": "Une nuit de janvier sur toute l'île",
+     "paragraphes": [
+      "Le cyclone touche La Réunion les 26 et 27 janvier 1948, à une époque où la météorologie ne dispose pas encore de satellites. Le bilan le plus souvent cité est de 165 morts. Aucun cyclone n'a fait autant de victimes sur l'île depuis.",
+      "Les cultures vivrières sont perdues et les dégâts sont considérables. Les vitesses de vent que l'on lit parfois sont des estimations faites après coup, faute de mesures."
+     ]
+    },
+    {
+     "titre": "L'éboulement sur les sources",
+     "paragraphes": [
+      "Hell-Bourg doit son existence à l'eau chaude. Des sources sont repérées dans le cirque en 1831, un établissement thermal est créé en 1852 et le village vit pendant des décennies au rythme des curistes. Au milieu du XXe siècle, la station a déjà perdu de son attrait : l'eau s'est refroidie et Cilaos attire davantage.",
+      "En 1948, le cyclone déclenche un éboulement qui recouvre les thermes. Selon la version la plus souvent rapportée, on tente ensuite de dégager les sources à l'explosif, et ces travaux finissent de les boucher. Une autre version évoque une tentative à la dynamite sans la dater. Dans tous les cas, l'eau ne revient pas : le thermalisme s'arrête là, et Hell-Bourg perd l'activité qui l'avait fait vivre."
+     ]
+    },
+    {
+     "titre": "La statue : deux versions pour une même année",
+     "paragraphes": [
+      "L'année 1948 revient aussi dans l'histoire de L'Âme de la France, le bronze de Carlo Sarrabezolles qui sert de monument aux morts. Vers 1941, le curé avait fait abattre la statue à la dynamite, et elle avait été remisée dans un hangar. La notice des Monuments historiques indique qu'en 1948 le nouveau maire décide de la remonter devant la mairie annexe de Hell-Bourg.",
+      "Une autre version, donnée par Wikipédia d'après la presse locale, raconte que le cyclone de 1948 l'a renversée peu après son installation et qu'elle est restée couchée une vingtaine d'années, jusqu'à ce que des ouvriers communaux la retrouvent en 1968. Les deux récits ne s'excluent pas forcément, mais aucune source lue ne les relie clairement. Ils sont donc présentés ici côte à côte."
+     ]
+    },
+    {
+     "titre": "Sur place",
+     "paragraphes": [
+      "Les vestiges des anciens thermes se trouvent en contrebas du village, près de la ravine Bras-Sec. On y descend à pied depuis Hell-Bourg par un sentier ; il reste quelques pans de murs. Renseignez-vous sur l'état du chemin avant de partir, surtout après de fortes pluies.",
+      "L'Âme de la France se dresse sur la place de la mairie annexe de Hell-Bourg. Le monument est classé au titre des Monuments historiques depuis le 5 mai 2004."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Date du cyclone",
+     "valeur": "26 et 27 janvier 1948"
+    },
+    {
+     "label": "Bilan sur l'île",
+     "valeur": "165 morts"
+    },
+    {
+     "label": "Création de l'établissement thermal",
+     "valeur": "1852"
+    },
+    {
+     "label": "Fin des thermes de Hell-Bourg",
+     "valeur": "1948, après un éboulement sur les sources"
+    },
+    {
+     "label": "L'Âme de la France",
+     "valeur": "Bronze de Carlo Sarrabezolles, classé le 5 mai 2004"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Futura-Sciences : le jour où un cyclone a fait 165 morts à La Réunion",
+     "url": "https://www.futura-sciences.com/planete/actualites/meteorologie-jour-cyclone-fait-165-morts-reunion-120007/"
+    },
+    {
+     "titre": "Wikipédia : Cyclone de 1948",
+     "url": "https://fr.wikipedia.org/wiki/Cyclone_de_1948"
+    },
+    {
+     "titre": "Wikipedia (en) : Tropical cyclones in the Mascarene Islands",
+     "url": "https://en.wikipedia.org/wiki/Tropical_cyclones_in_the_Mascarene_Islands"
+    },
+    {
+     "titre": "Wikipédia : Hell-Bourg",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Wikipedia (en) : Hell-Bourg",
+     "url": "https://en.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Wikipédia : Salazie",
+     "url": "https://fr.wikipedia.org/wiki/Salazie"
+    },
+    {
+     "titre": "Base Mérimée (POP), notice PA97400037 : monument aux morts L'Âme de la France",
+     "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA97400037"
+    },
+    {
+     "titre": "Monumentum : monument aux morts L'Âme de la France à Hell-Bourg",
+     "url": "https://monumentum.fr/monument-historique/pa97400037/salazie-monument-aux-morts-intitule-lame-de-la-france-situe-a-hell-bourg"
+    },
+    {
+     "titre": "Wikipédia : L'Âme de la France",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%82me_de_la_France"
+    },
+    {
+     "titre": "Journée mondiale : ce village dont un cyclone a fait taire les sources",
+     "url": "https://www.journee-mondiale.com/ce-village-aux-150-cases-cr-oles-dont-un-cyclone-a-fait-taire-les-sources-13648.htm"
+    },
+    {
+     "titre": "Komoot : anciens thermes de Hell-Bourg",
+     "url": "https://www.komoot.com/highlight/176660"
+    }
+   ],
+   "incertitudes": [
+    "Bilan de 165 morts : confirmé par Futura-Sciences et par la liste Wikipédia anglaise des cyclones des Mascareignes ; les documents officiels (tableau DEAL, DICRIM de Saint-Leu) n'ont été vus qu'en extraits de recherche (403 ou PDF illisible).",
+    "Date exacte du passage : 26 janvier selon Wikipédia anglais et le tableau de la DEAL (extrait), 27 janvier selon Futura-Sciences, 26 et 27 selon le rapport météorologique d'époque cité par Wikipédia.",
+    "Absence d'alerte, population surprise, ouest de l'île le plus touché, crues et coulées de boue : source unique (Futura-Sciences), retirés du texte.",
+    "Découverte des sources : 1831 selon Wikipédia Hell-Bourg (lieu-dit Bémaho), Wikipédia Salazie (Bras-Sec, puis Bé-Mahot en 1832) et Komoot ; 1830 selon Wikipédia anglais. Le texte donne 1831.",
+    "1852 : création de l'établissement le 13 juillet 1852 selon Wikipédia Hell-Bourg, fondation de la société thermale en 1852 selon Wikipédia anglais. La date d'ouverture effective aux curistes n'est pas établie.",
+    "Dégagement des sources à l'explosif après 1948 : Wikipédia Hell-Bourg et un site qui en dépend probablement. Wikipédia anglais mentionne une tentative à la dynamite, non datée, qui aurait endommagé les thermes et détruit le casino. Aucune source d'archive lue.",
+    "Statue : la notice Mérimée (reprise par Monumentum) dit « vers 1941 » ou « 1941 » pour la destruction et parle d'une décision du maire en 1948 ; Wikipédia (d'après Le Quotidien, non lu) dit que le cyclone l'a renversée et qu'elle est restée au sol jusqu'en 1968. Contradiction non tranchée.",
+    "Emplacement de la statue : place de la mairie annexe selon Mérimée ; Wikipédia la situe à l'entrée du village. La mention « au centre du village » a été retirée.",
+    "Accès aux vestiges des thermes : sentier depuis la rue principale et passerelle sur le Bras-Sec d'après un extrait Lonely Planet (page en 403) ; restes de murs d'après des commentaires Komoot. État actuel du sentier non vérifié.",
+    "Église renversée par le cyclone : une seule mention (Geneawiki, non lue), non reprise.",
+    "Pages non lisibles : tableau DEAL (403), archeologie.culture.gouv.fr (page vide), Lonely Planet (403), DICRIM Géorisques (PDF illisible), DDRM ac-reunion.fr (403)."
+   ]
+  },
+  {
+   "id": "chouchou",
+   "nom": "Le chouchou de Salazie",
+   "nature": "histoire",
+   "titre_seo": "Le chouchou de Salazie : histoire d'un légume créole",
+   "description": "Venu du Mexique, le chouchou est devenu le légume du cirque de Salazie. Fruit, brèdes, paille tressée : histoire d'une plante et de sa fête.",
+   "chapo": "Dans le cirque de Salazie, le chouchou court sur les treilles et pousse aussi à l'état sauvage. Cette plante venue du Mexique est devenue le légume du cirque, et sa tige a servi à tresser des chapeaux.",
+   "sections": [
+    {
+     "titre": "Une plante venue du Mexique",
+     "paragraphes": [
+      "Le chouchou est le nom réunionnais de la chayote, appelée christophine aux Antilles. C'est une cucurbitacée grimpante et vivace, originaire du Mexique. Son fruit, vert ou jaune pâle, lisse ou épineux, ne contient qu'une seule graine, ce qui le distingue des autres courges.",
+      "Elle arrive à La Réunion au XIXe siècle. Les sources ne s'accordent pas sur l'année : 1834 pour l'Agence régionale de santé, 1840 pour Wikipédia, qui attribue son introduction à Jacques Sully Brunet."
+     ]
+    },
+    {
+     "titre": "Pourquoi Salazie",
+     "paragraphes": [
+      "Salazie est le plus humide des trois cirques de l'île, et le chouchou y est la culture la plus associée au lieu. On le trouve aussi à l'état sauvage dans l'est de La Réunion, notamment dans le cirque. Wikipédia le range d'ailleurs parmi les plantes considérées comme envahissantes sur l'île.",
+      "Les agriculteurs le conduisent sur des treilles : la liane court sur un support et les fruits pendent en dessous."
+     ]
+    },
+    {
+     "titre": "Du fruit à la paille",
+     "paragraphes": [
+      "Le fruit se cuisine le plus souvent en gratin ou farci ; on le prépare aussi en cari ou en daube. Les jeunes pousses et les feuilles donnent les brèdes chouchou. Wikipédia signale que la racine, riche en amidon, se mange également.",
+      "La tige a eu une autre vie. Séchée, elle fournit une paille que l'on tressait pour en faire des paniers et des chapeaux, une spécialité de Salazie. Selon Wikipédia, ces chapeaux ont été vendus en Europe au début du XXe siècle sous le nom de chapeaux de paille d'Italie ; aucune source primaire ne vient l'appuyer. Le tressage de la paille de chouchou se découvre encore dans le cirque."
+     ]
+    },
+    {
+     "titre": "Sur place",
+     "paragraphes": [
+      "Des treilles de chouchou se voient dans le cirque, notamment le long des sentiers. Hell-Bourg accueille la fête du chouchou sur son champ de foire, où de nouveaux emplacements ont été aménagés pour les forains. Le Département de La Réunion la présente comme une fête de terroir très suivie. Vérifiez les dates auprès de la mairie de Salazie ou de l'office de tourisme avant de monter."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Nom botanique",
+     "valeur": "Chayote (Sechium edule), famille des cucurbitacées"
+    },
+    {
+     "label": "Origine",
+     "valeur": "Mexique"
+    },
+    {
+     "label": "Parties consommées",
+     "valeur": "Fruit, jeunes pousses et feuilles (brèdes chouchou)"
+    },
+    {
+     "label": "Artisanat",
+     "valeur": "Chapeaux et paniers en paille de chouchou, spécialité de Salazie"
+    },
+    {
+     "label": "Fête du chouchou",
+     "valeur": "Champ de foire de Hell-Bourg"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Wikipédia : Chayote",
+     "url": "https://fr.wikipedia.org/wiki/Chayote"
+    },
+    {
+     "titre": "Wikipédia : Salazie",
+     "url": "https://fr.wikipedia.org/wiki/Salazie"
+    },
+    {
+     "titre": "Wikipédia : Jacques Sully Brunet",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Sully_Brunet"
+    },
+    {
+     "titre": "ARS La Réunion : fiche Le chouchou (PDF)",
+     "url": "https://www.lareunion.ars.sante.fr/system/files/2021-11/recette-chouchou.pdf"
+    },
+    {
+     "titre": "Département de La Réunion : Salazie, un nouveau champ de foire pour la fête du chouchou (PDF)",
+     "url": "https://www.departement974.fr/sites/default/files/rdvc_communes_salazie.pdf"
+    },
+    {
+     "titre": "Routard : cirque de Salazie",
+     "url": "https://www.routard.com/fr/guide/afrique/reunion/cirques-et-hautes-plaines/cirque-de-salazie"
+    },
+    {
+     "titre": "UICN, Global Invasive Species Database : Sechium edule",
+     "url": "https://iucngisd.org/gisd/species.php?sc=1305"
+    }
+   ],
+   "incertitudes": [
+    "Date d'introduction : 1834 selon la fiche de l'ARS La Réunion (sans nom d'introducteur), 1840 selon Wikipédia Salazie. Sully Brunet est cité par trois pages Wikipédia (Chayote, Salazie, Jacques Sully Brunet), sans source d'archive lue ; le texte l'attribue donc explicitement à Wikipédia.",
+    "Statut envahissant : affirmé par Wikipédia Chayote. La base de l'UICN classe seulement l'espèce comme introduite à La Réunion, sans évaluation d'impact ; l'ARS la dit observée à l'état sauvage à Salazie. Statut réglementaire local non vérifié.",
+    "Saisonnalité (production toute l'année, pics de mai à août et de novembre à janvier) : source unique, la fiche ARS. Retirée du texte.",
+    "Racine comestible : Wikipédia seulement. Le nom « patate chouchou » n'a été retrouvé dans aucune source lue et a été retiré.",
+    "Cari et daube : cités par Wikipédia Chayote ; gratin et farci confirmés par la fiche ARS.",
+    "Nom mauricien « sousou » : Wikipédia seulement, retiré.",
+    "Chapeaux vendus en Europe comme paille d'Italie, au début du XXe siècle : Wikipédia Chayote et Wikipédia Salazie, sans source primaire. Formulé avec réserve.",
+    "Tressage encore pratiqué : Routard et un atelier à Hell-Bourg signalé par reunion.fr (vu seulement en extrait de recherche, la page ne renvoie que son menu).",
+    "Treilles : confirmées par deux extraits de recherche (Cirad, « cultivé sous tonnelle » ; légende photo reunion.fr), pages non lues en entier. Hauteur et détails de conduite retirés.",
+    "Fête du chouchou : lieu confirmé par le document du Département ; le mois de juin n'apparaît que dans un extrait France-Voyage (page en 403). Périodicité annuelle et année de la première édition non confirmées : le texte ne donne ni mois ni fréquence.",
+    "Part de Salazie dans la production de l'île (environ 90 % dans un extrait de recherche) : non vérifiée, non reprise."
+   ]
+  },
+  {
+   "id": "statue-dynamitee",
+   "nom": "L'Âme de la France, la statue qui fit scandale",
+   "nature": "histoire",
+   "titre_seo": "L'Âme de la France, statue dynamitée de Hell-Bourg",
+   "description": "À Hell-Bourg, le monument aux morts est une guerrière de bronze jugée indécente, dynamitée en 1941 puis relevée. Les deux versions de son histoire.",
+   "chapo": "Le monument aux morts de Hell-Bourg est une guerrière de bronze aux bras levés, la poitrine nue. Elle a été abattue à la dynamite pendant la guerre, puis remise debout, et les sources ne racontent pas la suite de la même façon.",
+   "sections": [
+    {
+     "titre": "Une guerrière de bronze pour les morts de 14-18",
+     "paragraphes": [
+      "Le sculpteur Carlo Sarrabezolles modèle L'Âme de la France en plâtre en 1921, puis la reprend en pierre en 1922. Le bronze date de 1930. La figure est une femme casquée, un bouclier au bras, de longues nattes dans le dos. Elle lève les deux bras vers le ciel et elle a la poitrine nue.",
+      "L'œuvre sert de monument aux morts de la Grande Guerre. D'après l'article que Wikipédia lui consacre, qui renvoie à un dossier du Quotidien de La Réunion paru en 2007, elle est offerte en 1931 à la commune de Salazie par un député de l'île et dressée au centre du bourg, devant la mairie, en face de l'église. La notice des Monuments historiques dit de son côté qu'elle était destinée à être placée devant l'église."
+     ]
+    },
+    {
+     "titre": "Le scandale, puis la dynamite",
+     "paragraphes": [
+      "Une femme à demi nue en face de l'église : selon le récit de Wikipédia, le curé de la paroisse juge le monument choquant et mobilise des fidèles pour le faire retirer. Toujours selon cet article, des habitants proposent d'habiller la statue et le maire refuse.",
+      "Tout bascule sous le régime de Vichy. La notice Mérimée est brève : en 1941, le curé dynamite l'œuvre. Wikipédia ajoute que des cordes n'avaient pas suffi à la faire tomber, que l'explosion lui brise les bras et que les morceaux sont gardés dans un hangar, derrière un salon de coiffure. Le passage par un hangar figure dans les deux sources."
+     ]
+    },
+    {
+     "titre": "Deux récits pour la suite",
+     "paragraphes": [
+      "Pour la notice Mérimée, le bronze reste dans un hangar jusqu'en 1946, et en 1948 le nouveau maire le fait remonter devant la mairie annexe de Hell-Bourg.",
+      "Pour Wikipédia, les bras sont ressoudés après la guerre et la statue est déplacée à Hell-Bourg. Peu après, le cyclone de 1948 l'arrache de son socle. Elle reste une vingtaine d'années face contre terre, jusqu'à ce que des ouvriers communaux la retrouvent en 1968 sous les herbes et les gravats.",
+      "Les deux versions ne s'accordent pas : 1948 est l'année du remontage pour l'une, celle de la chute pour l'autre. La notice Mérimée est une source officielle, rédigée par le service des Monuments historiques, mais elle tient en quelques lignes. Le récit du cyclone et de la redécouverte repose sur Wikipédia et sur le dossier de presse de 2007 qu'il cite, que nous n'avons pas pu lire directement. Il est possible que chacune garde une part de vrai, mais aucune source consultée ne le dit.",
+      "Autre nuance : la notice indique que les paroissiens ont assimilé la guerrière à Jeanne d'Arc, sans préciser quand. Wikipédia situe cette adoption après la remise en place. Sur la protection, les sources concordent : une première inscription le 22 octobre 1998, puis le classement du monument avec son socle le 5 mai 2004, qui l'a remplacée."
+     ]
+    },
+    {
+     "titre": "Où la voir",
+     "paragraphes": [
+      "La statue se trouve dans le village même de Hell-Bourg, place de la mairie annexe, sur son socle. Elle sert toujours de monument aux morts. Le plâtre de 1921 est conservé loin de là, à l'Historial de la Grande Guerre de Péronne, dans la Somme."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Sculpteur",
+     "valeur": "Carlo (Charles) Sarrabezolles"
+    },
+    {
+     "label": "Versions",
+     "valeur": "Plâtre en 1921, pierre en 1922, bronze en 1930"
+    },
+    {
+     "label": "Destruction",
+     "valeur": "1941, à la dynamite (notice Mérimée)"
+    },
+    {
+     "label": "Protection",
+     "valeur": "Inscrite le 22 octobre 1998, puis classée le 5 mai 2004 avec son socle"
+    },
+    {
+     "label": "Emplacement",
+     "valeur": "Place de la mairie annexe, Hell-Bourg"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Base Mérimée (POP), notice PA97400037 : Monument aux morts intitulé l'Âme de la France",
+     "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA97400037"
+    },
+    {
+     "titre": "Base Mérimée (POP), notice d'inventaire IA00040692 : monument, place de la Mairie, Hell-Bourg",
+     "url": "https://www.pop.culture.gouv.fr/notice/merimee/IA00040692"
+    },
+    {
+     "titre": "Monumentum : Monument aux morts intitulé l'Âme de la France, Hell-Bourg",
+     "url": "https://monumentum.fr/monument-historique/pa97400037/salazie-monument-aux-morts-intitule-lame-de-la-france-situe-a-hell-bourg"
+    },
+    {
+     "titre": "Wikipédia (fr) : L'Âme de la France",
+     "url": "https://fr.wikipedia.org/wiki/L'Âme_de_la_France"
+    },
+    {
+     "titre": "Wikipedia (en) : L'Âme de la France",
+     "url": "https://en.wikipedia.org/wiki/L'Âme_de_la_France"
+    },
+    {
+     "titre": "Wikipédia (fr) : Hell-Bourg",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    }
+   ],
+   "incertitudes": [
+    "Le cyclone de 1948 et la redécouverte de 1968 ne figurent que dans Wikipédia (articles sur la statue et sur Hell-Bourg), qui cite un dossier du Quotidien de La Réunion du 25 novembre 2007 (« Les seins nus de Salazie » et deux autres articles) que personne n'a pu lire ici. La notice Mérimée donne à la place : hangar jusqu'en 1946, remontage en 1948 par le nouveau maire. Un extrait de recherche de Lonely Planet (page inaccessible, 403) parle d'une statue oubliée puis réapparue devant la mairie de Hell-Bourg dans les années 1960 : non lu, non repris.",
+    "Remontage de 1948 et hangar jusqu'en 1946 : notice Mérimée seule (Monumentum en est une copie). Conservés dans le texte uniquement comme version attribuée à cette notice.",
+    "Le scandale avant-guerre (curé, fidèles, proposition d'habiller la statue, refus du maire), les cordes, les bras brisés et le salon de coiffure viennent de Wikipédia seulement (fr et en, même origine). Ils sont gardés avec attribution explicite. Seuls le rôle du curé, la dynamite et le hangar sont recoupés par Mérimée.",
+    "Les noms du curé (père Gabriel Bourasseau), du maire (Didier Fontaine) et du député donateur (Lucien Gasparin) viennent uniquement de Wikipédia : non écrits dans le texte.",
+    "L'année 1931 pour l'arrivée à Salazie vient de Wikipédia (un extrait de recherche Lonely Planet la donne aussi, page non lue). Le montant de la commande est contradictoire entre les versions française (trente mille francs) et anglaise (trente millions) : non repris.",
+    "Emplacement d'origine : devant la mairie, en face de l'église selon Wikipédia ; destinée à être placée devant l'église selon Mérimée. Pas forcément contradictoire.",
+    "Protection : la notice PA97400037 indique que l'inscription du 22 octobre 1998 est « annulée », ce qui correspond à son remplacement par le classement du 5 mai 2004.",
+    "Matériau du socle : la notice d'inventaire IA00040692 mentionne « lave ; pierre de taille ; bronze » pour l'ensemble, sans attribuer la lave au socle ; aucune seconde source. Retiré du texte. Propriété communale : notice Mérimée seule, retirée.",
+    "Hauteur de 3,20 m, version en pierre aujourd'hui au musée Sainte-Croix de Poitiers, hommage du 14 juillet 1974 : Wikipédia seulement, non repris.",
+    "Le site de la famille Sarrabezolles n'a pas été consulté et aucun article de presse réunionnaise sur la statue n'a pu être lu."
+   ]
+  },
+  {
+   "id": "noms-du-cirque",
+   "nom": "D'où viennent les noms du cirque de Salazie",
+   "nature": "histoire",
+   "titre_seo": "Noms du cirque de Salazie : origines et hypothèses",
+   "description": "Salazie, Hell-Bourg, Bé Maho, Anchaing, Bélouve, Trou de Fer : ce que les sources disent de l'origine de ces noms, entre malgache, marronnage et colonie.",
+   "chapo": "Dans le cirque de Salazie, les noms de lieux gardent la trace de ceux qui y sont passés : esclaves en fuite, puis colons et curistes. Certaines origines sont établies, d'autres restent des hypothèses, et quelques-unes sont introuvables.",
+   "sections": [
+    {
+     "titre": "Salazie : plusieurs pistes, aucune certitude",
+     "paragraphes": [
+      "Pour le nom du cirque, les explications se concurrencent. L'une le rattache aux Salazes, trois rochers du massif du piton des Neiges, dont le nom viendrait d'un mot malgache désignant un trépied de marmite, ou un mât. Une autre propose un mot malgache traduit par « bon campement ». Une troisième y voit le nom d'un esclave marron. Aucune des sources lues ne tranche et aucune ne cite d'étude linguistique : ce sont des hypothèses.",
+      "Un point est sûr : avant d'être colonisé, le cirque a servi de refuge à des esclaves en fuite. Le Parc national le rappelle, et plusieurs noms du cirque sont d'origine malgache."
+     ]
+    },
+    {
+     "titre": "Les noms laissés par le malgache et le marronnage",
+     "paragraphes": [
+      "Bé Maho, écrit aussi Bémaho ou Bé-Mahot, est le nom du site de la source thermale près de laquelle Hell-Bourg s'est bâti. Le Parc national le traduit par « aux nombreux mahots », le mahot étant un arbre. Le « bé » malgache, souvent traduit par « grand », se retrouve dans Bélouve. Pour ce dernier, l'origine malgache est avancée, mais le sens exact n'est pas établi : la traduction par « riche patrimoine » circule sans référence.",
+      "Le piton d'Anchaing porte le nom du marron de la légende, réfugié au sommet avec Héva. C'est une légende, et il en existe plusieurs versions. Pour le nom lui-même, le Parc national signale deux lectures : celui d'un grand esclave marron, ou le malgache « an tsaina », « chez Saina ». Le nom s'est transmis à l'oral, si bien que le Parc lui compte au moins treize orthographes, dont Anchain, Encheine et Ant Siny. Le poète Auguste Lacaussade, dans son recueil Les Salaziennes, a fait d'Anchaing un esclave marron, figure reprise ensuite par la littérature de l'île."
+     ]
+    },
+    {
+     "titre": "Les noms venus de la colonie et du relief",
+     "paragraphes": [
+      "Hell-Bourg honore Anne Chrétien Louis de Hell, gouverneur de Bourbon de 1838 à 1841. Le même homme a donné son nom à Hell-Ville, sur l'île de Nosy Be, à Madagascar.",
+      "Un îlet, à La Réunion, est un lieu habité de petite taille, isolé et difficile d'accès. Grand Îlet se comprend donc tout seul. Pour Îlet à Vidot, nous n'avons trouvé aucune source expliquant le nom. Mare à Poule d'Eau paraît décrire le lieu : le Parc national la cite parmi les mares apparues sur les replats du cirque, là où des habitants se sont installés, sans commenter le nom lui-même.",
+      "Le Trou de Fer est aussi appelé Trou d'Enfer. Un guide de voyage avance que le nom viendrait du bruit métallique des cascades contre la roche. C'est la seule explication rencontrée, et elle n'est pas étayée."
+     ]
+    },
+    {
+     "titre": "Sur place",
+     "paragraphes": [
+      "Le piton d'Anchaing se dresse au milieu du cirque. On le voit depuis le sentier qui monte de Hell-Bourg vers Bélouve, au départ du parking de Bellevue, après le village. Ce sentier grimpe le rempart sur environ 520 m de dénivelé. Le plateau de Bélouve se trouve en haut de ce rempart, au-dessus de Hell-Bourg. Le Trou de Fer s'ouvre au nord de ce plateau, et son point de vue se rejoint à pied depuis le gîte de Bélouve."
+     ]
+    }
+   ],
+   "reperes": [
+    {
+     "label": "Hell-Bourg",
+     "valeur": "Du nom d'Anne Chrétien Louis de Hell, gouverneur de Bourbon (1838-1841)"
+    },
+    {
+     "label": "Nom malgache du site",
+     "valeur": "Bé Maho ou Bémaho, « aux nombreux mahots » selon le Parc national"
+    },
+    {
+     "label": "Piton d'Anchaing",
+     "valeur": "Environ 1 350 m, au moins treize orthographes selon le Parc national"
+    },
+    {
+     "label": "Trou de Fer",
+     "valeur": "Aussi appelé Trou d'Enfer, au nord du plateau de Bélouve"
+    },
+    {
+     "label": "Premier usage du cirque",
+     "valeur": "Refuge d'esclaves marrons avant la colonisation"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Parc national de La Réunion : Découvrir Salazie depuis le sentier d'Hell-Bourg / Bélouve (Histoires de paysages, vol. 2, PDF)",
+     "url": "https://reunion-parcnational.fr/sites/reunion-parcnational.fr/files/2025-03/Vol2-Salazie-depuis-le-sentier-d-Hellbourg-B%C3%A9louve%20light.pdf"
+    },
+    {
+     "titre": "Wikipédia (fr) : Salazie",
+     "url": "https://fr.wikipedia.org/wiki/Salazie"
+    },
+    {
+     "titre": "Wikipédia (fr) : Hell-Bourg",
+     "url": "https://fr.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Wikipedia (en) : Hell-Bourg",
+     "url": "https://en.wikipedia.org/wiki/Hell-Bourg"
+    },
+    {
+     "titre": "Wikipédia (fr) : Anne Chrétien Louis de Hell",
+     "url": "https://fr.wikipedia.org/wiki/Anne_Chrétien_Louis_de_Hell"
+    },
+    {
+     "titre": "Wikipedia (en) : Anne Chrétien Louis de Hell",
+     "url": "https://en.wikipedia.org/wiki/Anne_Chrétien_Louis_de_Hell"
+    },
+    {
+     "titre": "Wikipédia (fr) : Anchaing",
+     "url": "https://fr.wikipedia.org/wiki/Anchaing"
+    },
+    {
+     "titre": "Portail Esclavage Réunion : lieu de mémoire Anchaing",
+     "url": "https://portail-esclavage-reunion.fr/en/lieux-de-memoire/anchaing"
+    },
+    {
+     "titre": "Wikipédia (fr) : Forêt de Bélouve",
+     "url": "https://fr.wikipedia.org/wiki/Forêt_de_Bélouve"
+    },
+    {
+     "titre": "Wikipédia (fr) : Trou de Fer",
+     "url": "https://fr.wikipedia.org/wiki/Trou_de_Fer"
+    },
+    {
+     "titre": "Le Routard : Cascade du Trou de Fer",
+     "url": "https://www.routard.com/fr/guide/afrique/reunion/cirques-et-hautes-plaines/cirque-de-salazie/trou-de-fer"
+    }
+   ],
+   "incertitudes": [
+    "Salazie : toutes les étymologies (salazhon « trépied pour marmite », Salaza/Salazana « mât », Saolozy ou soalazy « bon campement », nom d'un esclave marron) viennent de Wikipédia et de sites qui le reprennent, sans référence savante. Elles sont présentées comme hypothèses. La reconnaissance officielle du nom en 1835 n'est pas reprise.",
+    "Sens de « bé » : « grand » selon Wikipédia, « nombreux » dans la traduction du Parc national.",
+    "Bélouve : le « Belova, héritage important ou riche patrimoine » de Wikipédia n'a aucune référence. Aucune source institutionnelle lue ne donne le sens.",
+    "Bé Maho : Wikipédia (Hell-Bourg) en fait un lieu-dit entre le plateau de Hell-Bourg et l'Îlet à Vidot ; la version anglaise parle de l'ancien nom du village ; le Parc national parle de la source thermale de Bé Maho. Le texte s'en tient au site de la source.",
+    "Altitude du piton d'Anchaing : 1 351 m selon Wikipédia, 1 352 m ou 1 356 m selon d'autres sites vus en recherche. Le texte donne « environ 1 350 m ». À vérifier sur la carte IGN.",
+    "Les treize orthographes d'Anchaing viennent du seul document du Parc national (source officielle), d'où l'attribution explicite.",
+    "Date du baptême de Hell-Bourg (1841 selon Wikipédia) et date de découverte des sources (1830, 1831 ou 1832 selon les pages) : non écrites.",
+    "Définition d'« îlet » : appuyée sur l'usage du Parc national et sur une étude de l'Université de La Réunion vue seulement en extrait de recherche (lieu isolé, peu accessible, de faibles dimensions).",
+    "Îlet à Vidot : aucune étymologie trouvée ; l'idée d'un nom de famille a été retirée faute de source.",
+    "Trou de Fer : l'explication par le son métallique des cascades vient du seul Routard, au conditionnel. Sa situation sur la limite de Salazie et de Bras-Panon vient de Wikipédia seulement : retirée.",
+    "Anchaing : personnage légendaire pour Wikipédia et le Portail Esclavage Réunion ; la page Salazie de Wikipédia dit « réels ou légendaires ».",
+    "Travaux universitaires non consultés : la thèse de Jean-Cyrille Notter sur la toponymie (HAL, 2018) reste bloquée par une protection anti-robots. Ce serait la meilleure source pour vérifier cette page."
+   ]
+  }
+ ]
+}

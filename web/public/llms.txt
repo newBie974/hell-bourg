@@ -30,6 +30,17 @@ Le village est reconstitué à partir du relief (IGN) et du plan (OpenStreetMap)
 - [Le Relais des Cimes](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/relais-des-cimes): Le Relais des Cimes est un hôtel-restaurant situé au 67 rue du Général de Gaulle, à Hell-Bourg, dans le cirque de Salazie.
 - [Les Jardins d’Héva](https://hell-bourg.aymericelie-dijoux.workers.dev/lieux/jardins-d-heva): Les Jardins d'Héva est un hôtel-spa avec restaurant, chemin de Bellevue à Hell-Bourg. Dix chambres en cases créoles et un jardin créole.
 
+## Légendes et histoires
+
+- [La légende du Voile de la Mariée](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/voile-de-la-mariee): Une mariée en fuite, un voile accroché au rempart, les larmes d'un père : la légende de la cascade du Voile de la Mariée, sur la route d'Hell-Bourg.
+- [Héva et Anchaing](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/heva-et-anchaing): Un couple d'esclaves en fuite réfugié sur un piton de Salazie : la légende d'Héva et Anchaing, ses variantes et ce qu'en disent les historiens.
+- [Zitte, le bandit enterré à Hell-Bourg](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/zitte): Volcenay Zitte, bandit des Hauts mort vers 1919, repose au cimetière de Hell-Bourg. Ce que disent les sources, et ce qui relève de la rumeur.
+- [Auguste Lacaussade, le poète revenu à Salazie](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/lacaussade): Né à Saint-Denis en 1815, mort à Paris en 1897, le poète des Salaziennes repose depuis 2006 au cimetière de Hell-Bourg, sur son île natale.
+- [Le cyclone de 1948](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/cyclone-1948): Janvier 1948 : un cyclone fait 165 morts à La Réunion. À Hell-Bourg, un éboulement ensevelit les sources thermales et met fin aux cures.
+- [Le chouchou de Salazie](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/chouchou): Venu du Mexique, le chouchou est devenu le légume du cirque de Salazie. Fruit, brèdes, paille tressée : histoire d'une plante et de sa fête.
+- [L'Âme de la France, la statue qui fit scandale](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/statue-dynamitee): À Hell-Bourg, le monument aux morts est une guerrière de bronze jugée indécente, dynamitée en 1941 puis relevée. Les deux versions de son histoire.
+- [D'où viennent les noms du cirque de Salazie](https://hell-bourg.aymericelie-dijoux.workers.dev/histoires/noms-du-cirque): Salazie, Hell-Bourg, Bé Maho, Anchaing, Bélouve, Trou de Fer : ce que les sources disent de l'origine de ces noms, entre malgache, marronnage et colonie.
+
 ## Optional
 
 - [Crédits et sources des données](https://hell-bourg.aymericelie-dijoux.workers.dev/credits): licences, auteurs des modèles et textures, ce qui est réel et ce qui est généré
